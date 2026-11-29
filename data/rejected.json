@@ -56,6 +56,27 @@
    "location": "Emeryville, California",
    "reason": "excluded word in title: software",
    "url": "https://job-boards.greenhouse.io/ginkgobioworks/jobs/5033167007"
+  },
+  "SC Johnson::31801": {
+   "company": "SC Johnson",
+   "title": "Intern, HRIS",
+   "location": "Philippines - Makati",
+   "reason": "not US",
+   "url": "https://scj.wd5.myworkdayjobs.com/External_Career_Site/job/Philippines---Makati/Intern--HRIS_31801"
+  },
+  "SC Johnson::34211": {
+   "company": "SC Johnson",
+   "title": "Intern, Supply Chain",
+   "location": "Malaysia - Kuala Lumpur",
+   "reason": "not US",
+   "url": "https://scj.wd5.myworkdayjobs.com/External_Career_Site/job/Malaysia---Kuala-Lumpur/Intern-Supply-Chain_34211"
+  },
+  "SC Johnson::34481": {
+   "company": "SC Johnson",
+   "title": "Intern, Transportation and Logistics",
+   "location": "Italy - Arese Milan",
+   "reason": "not US",
+   "url": "https://scj.wd5.myworkdayjobs.com/External_Career_Site/job/Italy---Arese-Milan/Intern--Supply-Chain_34481"
   }
  }
 }
