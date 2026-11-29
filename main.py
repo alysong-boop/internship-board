@@ -22,7 +22,7 @@ import merge
 import notify
 from fetchers import FETCHERS, simplify
 from fetchers.base import Http
-from filter import evaluate, title_precheck
+from filter import evaluate, location_tier, title_precheck
 
 ROOT = Path(__file__).parent
 REJECTS = ROOT / "data" / "rejected.json"   # cache of postings already read and rejected (also handy for tuning)
@@ -30,7 +30,7 @@ SUMMARY = ROOT / ".run" / "summary.json"
 
 
 def load_rejects(config_hash, refresh):
-    """Returns (cached rejects, use_cache). The cache is ignored when keywords.yaml has changed."""
+    """Returns (cached rejects, use_cache). The cache is ignored when either config file has changed."""
     if refresh:
         return {}, False
     if not REJECTS.exists():
@@ -55,11 +55,12 @@ def main():
     ap.add_argument("--only", help="run a single company (name as in companies.yaml)")
     args = ap.parse_args()
 
-    kw_text = (ROOT / "keywords.yaml").read_text()
+    kw_text, co_text = (ROOT / "keywords.yaml").read_text(), (ROOT / "companies.yaml").read_text()
     cfg = yaml.safe_load(kw_text)
-    sources = yaml.safe_load((ROOT / "companies.yaml").read_text())
+    sources = yaml.safe_load(co_text)
     companies = sources["companies"]
-    config_hash = hashlib.sha256(kw_text.encode()).hexdigest()[:12]
+    local_only = {c["name"] for c in companies if c.get("only_priority_locations")}
+    config_hash = hashlib.sha256((kw_text + co_text).encode()).hexdigest()[:12]
     now = datetime.now(ZoneInfo("America/New_York"))
     today = now.date().isoformat()
 
@@ -80,7 +81,8 @@ def main():
     simp = (sources.get("supplementary") or {}).get("simplifyjobs")
     if simp and not args.only:
         feeds[simplify.FEED_NAME] = lambda: simplify.fetch(
-            simp, Http(), companies, cfg.get("simplify_only_listed_companies", True), cfg["profile"]["target_term"])
+            simp, Http(), companies, cfg.get("simplify_only_listed_companies", True), cfg["profile"]["target_term"],
+            in_area=lambda loc: bool(location_tier(loc, cfg)))
 
     print(f"Fetching {len(feeds)} sources...", flush=True)
     with ThreadPoolExecutor(max_workers=6) as pool:
@@ -106,6 +108,8 @@ def main():
                     rejects[key] = old_rejects[key]
                 continue
             res = evaluate(p, cfg)
+            if res["keep"] and p["company"] in local_only and not res["priority"]:
+                res = {"keep": False, "reason": "outside Louisiana area (company tracked for its local sites only)"}
             if res["keep"]:
                 kept.append({**p, **res})
                 n_kept += 1
@@ -146,7 +150,8 @@ def report(kept, filtered, per_feed, failed):
         print(f"  {name:42} {n:5} -> {k}")
     print(f"\n=== KEPT ({len(kept)}) ===")
     for p in sorted(kept, key=lambda p: (-p["score"], p["company"])):
-        print(f"  [{p['score']:2}] {p['company'][:18]:18} | {p['title'][:62]:62} | {p['location'][:28]:28} | "
+        star = {"priority": "★", "nearby": "☆"}.get(p["priority"], " ")
+        print(f"  {star}[{p['score']:2}] {p['company'][:18]:18} | {p['title'][:62]:62} | {p['location'][:28]:28} | "
               f"{p['term']:11} | {p['eligibility_flag']:16} | {', '.join(p['matched'][:3])}")
     print(f"\n=== FILTERED OUT ({len(filtered)}) ===")
     reasons = Counter(r for _, r in filtered)

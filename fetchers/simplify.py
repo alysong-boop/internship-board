@@ -1,7 +1,8 @@
 """SimplifyJobs community list (supplementary). No descriptions, so only titles are filtered.
 
-Used for companies in companies.yaml that have no direct feed; companies with a working
-feed are skipped here so postings are not listed twice.
+Used for companies in companies.yaml that have no direct feed, plus any company's posting in
+the New Orleans / Baton Rouge area. Companies with a working feed are skipped here so postings
+are not listed twice.
 """
 import re
 from datetime import datetime, timezone
@@ -15,7 +16,7 @@ def _norm(s):
     return re.sub(r"[^a-z0-9]", "", (s or "").lower())
 
 
-def fetch(source, http, companies, only_listed, target_term):
+def fetch(source, http, companies, only_listed, target_term, in_area=lambda loc: False):
     data = http.get(source["url"])
     lookup = {}
     for c in companies:
@@ -30,13 +31,14 @@ def fetch(source, http, companies, only_listed, target_term):
         company = lookup.get(_norm(j.get("company_name")))
         if company and company.get("ats") != "manual":
             continue  # already covered by its own feed
+        location = "; ".join(j.get("locations") or [])
         if not company:
-            if only_listed:
+            if only_listed and not in_area(location):
                 continue
             company = {"name": j.get("company_name", "?"), "industry": "adjacent"}
         ts = j.get("date_posted")
         posted = datetime.fromtimestamp(ts, timezone.utc).date().isoformat() if ts else None
-        p = posting(company, j["id"], j.get("title"), "; ".join(j.get("locations") or []), j.get("url", ""), posted,
+        p = posting(company, j["id"], j.get("title"), location, j.get("url", ""), posted,
                     term_hint=target_term, _detail=True)
         p["source"] = "simplify"
         out.append(p)

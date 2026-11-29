@@ -34,6 +34,76 @@ include:
   - sensory
   - nutrition science
 
+# ── Location priority ──────────────────────────────────────────────────────────────
+# Postings in these places get a ★ badge, sort to the top of the board and lead the daily
+# email. They are also kept with a looser keyword test: a word from priority_extra_include in
+# the title, or one R&D keyword in the description, is enough.
+# A place in another state ("Norco, CA", "Covington, KY") does not count.
+priority_locations:      # New Orleans metro and the river parishes around it
+  - New Orleans
+  - Metairie
+  - Kenner
+  - Harahan
+  - Elmwood
+  - Jefferson Parish
+  - Gretna
+  - Harvey
+  - Marrero
+  - Westwego
+  - Avondale
+  - Waggaman
+  - Belle Chasse
+  - Chalmette
+  - Meraux
+  - Arabi
+  - Destrehan
+  - St. Rose
+  - Saint Rose
+  - Norco
+  - Luling
+  - Hahnville
+  - Taft
+  - Montz
+  - Boutte
+  - LaPlace
+  - Reserve
+  - Garyville
+  - Mandeville
+  - Covington
+  - Slidell
+
+nearby_locations:        # Baton Rouge chemical corridor: a smaller boost. Delete these to ignore it.
+  - Baton Rouge
+  - Geismar
+  - Plaquemine
+  - St. Gabriel
+  - Gonzales
+  - Donaldsonville
+  - Convent
+  - St. James
+  - Uncle Sam
+  - Darrow
+  - Gramercy
+  - Lutcher
+  - Port Allen
+  - Addis
+
+priority_extra_include:  # for ★ postings only: any of these in the TITLE also counts
+  - process
+  - chemical
+  - chemist
+  - chemistry
+  - laboratory
+  - lab
+  - quality
+  - manufacturing
+  - production
+  - environmental
+  - technical
+  - scientist
+  - science
+  - food
+
 # 3. Dropped if the TITLE contains any of these.
 exclude_title:
   - sales

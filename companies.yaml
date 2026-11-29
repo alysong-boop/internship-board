@@ -7,6 +7,9 @@
 #                            centers were returning HTTP 521 for every company that day
 # Workday endpoint = https://{tenant}.{dc}.myworkdayjobs.com/wday/cxs/{tenant}/{site}/jobs  (POST)
 # manual = no usable public feed; the board just links careers_url.
+# area: new_orleans | nearby   marks a manual-check company with a local site (listed first, with a ★).
+# only_priority_locations: true   keep only this company's postings in the New Orleans / Baton Rouge
+#                                 area (keywords.yaml); used for the plants added for their local sites.
 
 supplementary:
   simplifyjobs:
@@ -67,7 +70,7 @@ companies:
   - {name: Givaudan, industry: food, ats: manual, careers_url: "https://careers.givaudan.com/global/en", note: Phenom front end with no public feed}
   - {name: Kerry, aliases: [Kerry Group], industry: food, ats: manual, careers_url: "https://jobs.kerry.com/", note: SAP SuccessFactors}
   - {name: Tate & Lyle, industry: food, ats: workday, tenant: tateandlyle, dc: wd3, site: TLCareers, verified: live}
-  - {name: McCormick, aliases: [McCormick & Company], industry: food, ats: manual, careers_url: "https://careers.mccormick.com/search-jobs", note: SAP SuccessFactors}
+  - {name: McCormick, aliases: [McCormick & Company, Zatarain's], industry: food, ats: manual, area: new_orleans, careers_url: "https://careers.mccormick.com/search-jobs", note: "Zatarain's plant in Gretna; SAP SuccessFactors"}
   - {name: Danone, aliases: [Danone North America], industry: food, ats: manual, careers_url: "https://careers.danone.com/en-global/jobs.html", note: custom careers site}
   - {name: Post Holdings, aliases: [Post Consumer Brands], industry: food, ats: manual, careers_url: "https://jobs.postholdings.com/jobs", note: iCIMS}
   # Added by Claude (functional beverage, public Greenhouse board)
@@ -94,3 +97,26 @@ companies:
   - {name: Church & Dwight, industry: adjacent, ats: workday, tenant: churchdwight, dc: wd1, site: chdcareers, verified: live-2026-11-10, careers_url: "https://careers.churchdwight.com/jobs/"}
   - {name: SC Johnson, industry: adjacent, ats: workday, tenant: scj, dc: wd5, site: External_Career_Site, verified: live-2026-11-10, added: true}
   - {name: Clorox, industry: adjacent, ats: workday, tenant: clorox, dc: wd1, site: InviteClorox, verified: live-2026-11-10, added: true}
+
+  # ───────────── Louisiana: chemical plants and local food companies ─────────────
+  # Added 2026-11-28 for New Orleans priority. Feeds checked live that day. The chemical companies
+  # are tracked ONLY for their Louisiana sites (only_priority_locations), so their Texas and
+  # overseas internships stay off the board.
+  - {name: Dow, industry: chemicals, ats: workday, tenant: dow, dc: wd1, site: ExternalCareers, only_priority_locations: true, verified: live, note: "St. Charles Operations, Hahnville/Taft; Plaquemine"}
+  - {name: Shell, industry: chemicals, ats: workday, tenant: shell, dc: wd3, site: ShellCareers, only_priority_locations: true, verified: live, note: Norco}
+  - {name: Marathon Petroleum, industry: chemicals, ats: workday, tenant: mpc, dc: wd1, site: MPCCareers, only_priority_locations: true, verified: live, note: Garyville refinery}
+  - {name: Chevron, industry: chemicals, ats: workday, tenant: chevron, dc: wd5, site: jobs, only_priority_locations: true, verified: live, note: "Chevron Oronite, Belle Chasse"}
+  - {name: PBF Energy, industry: chemicals, ats: workday, tenant: pbfenergy, dc: wd1, site: PBF, only_priority_locations: true, verified: live, note: Chalmette refinery}
+  - {name: Occidental (OxyChem), industry: chemicals, ats: workday, tenant: oxy, dc: wd5, site: Corporate, only_priority_locations: true, verified: live, note: "Taft, Convent"}
+  - {name: Air Products, industry: chemicals, ats: workday, tenant: airproducts, dc: wd5, site: AP0001, only_priority_locations: true, verified: live}
+  - {name: Mosaic, industry: chemicals, ats: workday, tenant: mosaic, dc: wd5, site: Mosaic, only_priority_locations: true, verified: live, note: "Uncle Sam, Faustina"}
+  - {name: Westlake, industry: chemicals, ats: workday, tenant: westlake, dc: wd1, site: Westlake, only_priority_locations: true, verified: live, note: "Plaquemine, Geismar"}
+  - {name: Huntsman, industry: chemicals, ats: workday, tenant: huntsman, dc: wd1, site: Huntsman, only_priority_locations: true, verified: live, note: Geismar}
+  - {name: Albemarle, industry: chemicals, ats: workday, tenant: albemarle, dc: wd5, site: External, only_priority_locations: true, verified: live, note: Baton Rouge process development center}
+  - {name: Valero, industry: chemicals, ats: manual, area: new_orleans, careers_url: "https://www.valero.com/careers", note: "St. Charles (Norco) and Meraux refineries; Taleo"}
+  - {name: Evonik, industry: chemicals, ats: manual, area: new_orleans, careers_url: "https://www.evonik.com/en/careers.html", note: "Reserve; SAP SuccessFactors"}
+  - {name: ExxonMobil, industry: chemicals, ats: manual, area: nearby, careers_url: "https://jobs.exxonmobil.com/", note: "Baton Rouge complex; SAP SuccessFactors"}
+  - {name: Sazerac, industry: food, ats: manual, area: new_orleans, careers_url: "https://www.sazerac.com/careers/", note: "New Orleans HQ; iCIMS"}
+  - {name: Reily Foods, industry: food, ats: manual, area: new_orleans, careers_url: "https://reilyproducts.com/careers/", note: "New Orleans HQ (coffee, tea, Blue Plate)"}
+  - {name: Domino Sugar (ASR Group), aliases: [ASR Group, Domino Foods], industry: food, ats: manual, area: new_orleans, careers_url: "https://www.asr-group.com/careers", note: Chalmette refinery}
+  - {name: Community Coffee, industry: food, ats: manual, area: nearby, careers_url: "https://www.communitycoffee.com/pages/careers", note: "Baton Rouge; Dayforce"}

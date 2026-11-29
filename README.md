@@ -40,6 +40,30 @@ How a posting is kept:
 - no excluded word is in the title, and it is not PhD-only;
 - it does not clearly target a different term than `profile.target_term`.
 
+## New Orleans priority
+
+Postings in the places listed under `priority_locations` in `keywords.yaml` (New Orleans metro and
+the river parishes) get a ★, sort to the top of the board ("New Orleans first" is the default
+sort), and lead the daily email. `nearby_locations` (the Baton Rouge corridor) gets a smaller boost.
+These postings also pass with a looser keyword test: a word from `priority_extra_include`
+("process", "chemistry", "quality"...) in the title is enough.
+
+In `companies.yaml`:
+
+- `only_priority_locations: true` keeps only that company's Louisiana postings. The chemical
+  plants (Dow, Shell, Marathon, Chevron and others) use it, so their Texas jobs stay off the board.
+- `area: new_orleans` (or `nearby`) on a `manual` company lists it first, with a ★, under Manual check.
+
+The SimplifyJobs list also adds any company's posting in these areas, even companies not in
+`companies.yaml`.
+
+## Workday rate limit
+
+All Workday companies share one rate limit per network, so Workday requests go out one at a time
+with retries (`WORKDAY_*` settings at the top of `fetchers/base.py`). If Workday keeps refusing,
+the run skips the remaining Workday companies, lists them as failed, and leaves their postings as
+they were.
+
 `data/rejected.json` lists postings that were read and rejected, with the reason. It is the best
 place to look when tuning.
 

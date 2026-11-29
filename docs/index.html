@@ -10,6 +10,7 @@
     --accent: #1f5f4a; --accent-soft: #e3efe9;
     --food: #9a5b00; --food-bg: #fbefd8; --pharma: #2a4d8f; --pharma-bg: #e3ebf9; --adjacent: #6b3f8f; --adjacent-bg: #efe5f7;
     --ok: #17663a; --ok-bg: #dff3e6; --warn: #8a3b12; --warn-bg: #fbe6da; --new: #b3261e;
+    --chemicals: #0d5e6b; --chemicals-bg: #dcf0f2; --star: #8a5a00; --star-bg: #fdf0c4;
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -17,6 +18,7 @@
       --accent: #7fd1b0; --accent-soft: #1d3a31;
       --food: #f0c078; --food-bg: #3a2c12; --pharma: #a9c3f5; --pharma-bg: #1c2a45; --adjacent: #d3b3ee; --adjacent-bg: #30213f;
       --ok: #8ddba8; --ok-bg: #173524; --warn: #f2b192; --warn-bg: #40241a; --new: #ff8a80;
+      --chemicals: #8fd6e0; --chemicals-bg: #153a40; --star: #f5cf6b; --star-bg: #3d3010;
     }
   }
   * { box-sizing: border-box; }
@@ -30,6 +32,10 @@
   .pill { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12.5px; font-weight: 600; white-space: nowrap; }
   .food { color: var(--food); background: var(--food-bg); } .pharma { color: var(--pharma); background: var(--pharma-bg); }
   .adjacent { color: var(--adjacent); background: var(--adjacent-bg); }
+  .chemicals { color: var(--chemicals); background: var(--chemicals-bg); }
+  .star { color: var(--star); background: var(--star-bg); }
+  .row.prio { box-shadow: inset 0 0 0 1px var(--star); }
+  .manual a.prio { border-color: var(--star); }
   .ok { color: var(--ok); background: var(--ok-bg); } .warn { color: var(--warn); background: var(--warn-bg); }
   .plain { color: var(--muted); background: transparent; border: 1px solid var(--line); }
   .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; padding: 12px;
@@ -78,17 +84,18 @@
       <option value="interested">Interested</option><option value="applied">Applied</option><option value="notfit">Not a fit</option>
     </select>
     <select id="sort" aria-label="Sort">
-      <option value="new">Newest first</option><option value="score">Best match first</option><option value="company">Company A–Z</option>
+      <option value="nola">New Orleans first</option><option value="new">Newest first</option><option value="score">Best match first</option><option value="company">Company A–Z</option>
     </select>
     <label class="check"><input type="checkbox" id="remote"> Remote only</label>
     <label class="check"><input type="checkbox" id="week"> New in last 7 days</label>
+    <label class="check"><input type="checkbox" id="nola"> New Orleans area only</label>
   </div>
 
   <div class="sub" id="summary"></div>
   <div id="list"></div>
 
   <h2>Manual check</h2>
-  <div class="sub">These companies have no public job feed, so they are not tracked automatically. Check their careers pages directly.</div>
+  <div class="sub">These companies have no public job feed, so they are not tracked automatically. Check their careers pages directly. ★ = has a site in or near New Orleans.</div>
   <div class="manual" id="manual"></div>
   <div class="sub" id="failed" style="margin-top:28px"></div>
 </main>
@@ -98,6 +105,8 @@ const $ = id => document.getElementById(id);
 const KEY = "internship-status-v1";
 const DAY = 86400000;
 let DATA = { postings: [], manual: [], counts: {} };
+const TIER = { priority: 2, nearby: 1 };
+const TIER_LABEL = { priority: "★ New Orleans area", nearby: "☆ Baton Rouge area" };
 
 // Per-posting status lives only in this browser. Private mode / blocked storage must not break the page.
 function loadStatus() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
@@ -115,7 +124,8 @@ function fill(sel, values) {
 function render() {
   const q = $("q").value.trim().toLowerCase();
   const f = { industry: $("industry").value, company: $("company").value, elig: $("elig").value,
-              state: $("state").value, mine: $("mine").value, remote: $("remote").checked, week: $("week").checked };
+              state: $("state").value, mine: $("mine").value, remote: $("remote").checked, week: $("week").checked,
+              nola: $("nola").checked };
   let rows = DATA.postings.filter(p => {
     if (f.industry && p.industry !== f.industry) return false;
     if (f.company && p.company !== f.company) return false;
@@ -123,6 +133,7 @@ function render() {
     if (f.state && p.status !== f.state) return false;
     if (f.remote && !p.remote) return false;
     if (f.week && ageDays(p.first_seen) > 7) return false;
+    if (f.nola && !p.priority) return false;
     const mine = STATUS[p.id] || "none";
     if (f.mine && mine !== f.mine) return false;
     if (q) {
@@ -133,6 +144,7 @@ function render() {
   });
   const sort = $("sort").value;
   rows.sort((a, b) =>
+    sort === "nola" ? (TIER[b.priority] || 0) - (TIER[a.priority] || 0) || b.first_seen.localeCompare(a.first_seen) || (b.score || 0) - (a.score || 0) :
     sort === "score" ? (b.score || 0) - (a.score || 0) :
     sort === "company" ? a.company.localeCompare(b.company) || a.title.localeCompare(b.title) :
     b.first_seen.localeCompare(a.first_seen) || (b.score || 0) - (a.score || 0));
@@ -146,11 +158,12 @@ function card(p) {
   const eligClass = p.eligibility_flag === "rising junior OK" ? "ok" : p.eligibility_flag === "seniors only" ? "warn" : "plain";
   const isNew = p.status === "open" && ageDays(p.first_seen) < 3;
   const opt = (v, label) => `<option value="${v}"${mine === v ? " selected" : ""}>${label}</option>`;
-  return `<div class="row ${p.status === "closed" ? "closed" : ""} ${mine ? "s-" + mine : ""}">
+  return `<div class="row ${p.status === "closed" ? "closed" : ""} ${mine ? "s-" + mine : ""} ${p.priority ? "prio" : ""}">
     <div>
       ${isNew ? '<span class="new">NEW</span>' : ""}<a class="title" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">${esc(p.title)}</a>
       <div class="meta">${esc(p.company)} · ${esc(p.location || "Location not listed")}</div>
       <div class="tags">
+        ${p.priority ? `<span class="pill star">${TIER_LABEL[p.priority] || ""}</span>` : ""}
         <span class="pill ${esc(p.industry)}">${esc(p.industry)}</span>
         <span class="pill ${eligClass}">${esc(p.eligibility_flag)}</span>
         <span class="pill plain">${esc(p.term)}</span>
@@ -174,7 +187,7 @@ $("list").addEventListener("change", e => {
   saveStatus(STATUS);
   render();
 });
-for (const id of ["q", "industry", "company", "elig", "state", "mine", "sort", "remote", "week"]) {
+for (const id of ["q", "industry", "company", "elig", "state", "mine", "sort", "remote", "week", "nola"]) {
   $(id).addEventListener(id === "q" ? "input" : "change", render);
 }
 
@@ -185,13 +198,16 @@ fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => {
     ? "Last updated " + when.toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) + " · refreshes daily around 6 AM Eastern"
     : "Not updated yet";
   const open = d.postings.filter(p => p.status === "open").length;
-  $("counts").innerHTML = `<span class="pill plain">${open} open</span>` +
+  const local = d.postings.filter(p => p.status === "open" && p.priority).length;
+  $("counts").innerHTML = `<span class="pill plain">${open} open</span><span class="pill star">★ ${local} near New Orleans</span>` +
     Object.entries(d.counts || {}).sort().map(([k, v]) => `<span class="pill ${esc(k)}">${esc(k)} ${v}</span>`).join("");
   fill($("industry"), [...new Set(d.postings.map(p => p.industry))].sort());
   fill($("company"), [...new Set(d.postings.map(p => p.company))].sort());
   fill($("elig"), ["rising junior OK", "unclear", "seniors only"]);
-  $("manual").innerHTML = (d.manual || []).map(m =>
-    `<a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">${esc(m.name)}<small>${esc(m.industry)}${m.note ? " · " + esc(m.note) : ""}</small></a>`).join("");
+  const areaRank = { new_orleans: 2, nearby: 1 };
+  const manual = (d.manual || []).slice().sort((a, b) => (areaRank[b.area] || 0) - (areaRank[a.area] || 0));
+  $("manual").innerHTML = manual.map(m =>
+    `<a class="${m.area ? "prio" : ""}" href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">${m.area ? "★ " : ""}${esc(m.name)}<small>${esc(m.industry)}${m.note ? " · " + esc(m.note) : ""}</small></a>`).join("");
   if ((d.failed || []).length) {
     $("failed").textContent = "Sources that failed on the last run: " + d.failed.map(f => f.split(":")[0]).join(", ");
   }

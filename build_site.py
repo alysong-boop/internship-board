@@ -12,7 +12,8 @@ OUT = ROOT / "docs" / "data.json"
 def build(store, companies, failed=()):
     open_posts = [p for p in store["postings"] if p.get("status") == "open"]
     manual = [
-        {"name": c["name"], "industry": c.get("industry"), "url": c.get("careers_url"), "note": c.get("note", "")}
+        {"name": c["name"], "industry": c.get("industry"), "url": c.get("careers_url"), "note": c.get("note", ""),
+         "area": c.get("area", "")}
         for c in companies if c.get("ats") == "manual"
     ]
     data = {

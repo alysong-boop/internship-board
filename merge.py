@@ -5,7 +5,7 @@ from pathlib import Path
 
 STORE = Path(__file__).parent / "data" / "postings.json"
 FIELDS = ("company", "title", "industry", "location", "remote", "url", "posted", "term",
-          "eligibility_flag", "source", "feed", "matched", "score")
+          "eligibility_flag", "priority", "source", "feed", "matched", "score")
 
 
 def key_of(p):
@@ -55,5 +55,7 @@ def merge(store, kept, still_seen_keys, feeds_ok, today):
             rec["last_seen"], rec["status"] = today, "open"
         elif rec.get("status") != "closed" and rec.get("feed") in feeds_ok:
             rec["status"] = "closed"  # gone from its source; last_seen keeps the last day it was listed
-    postings = sorted(by_key.values(), key=lambda r: (r["first_seen"], r.get("score") or 0), reverse=True)
+    tier_rank = {"priority": 2, "nearby": 1}
+    postings = sorted(by_key.values(), reverse=True,
+                      key=lambda r: (tier_rank.get(r.get("priority"), 0), r["first_seen"], r.get("score") or 0))
     return {"updated": store.get("updated"), "postings": postings}, new

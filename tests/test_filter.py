@@ -9,7 +9,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from filter import evaluate, hits, is_us, parse_eligibility, parse_term  # noqa: E402
+from filter import evaluate, hits, is_us, location_tier, parse_eligibility, parse_term  # noqa: E402
 import merge  # noqa: E402
 
 CFG = yaml.safe_load((ROOT / "keywords.yaml").read_text())
@@ -84,6 +84,48 @@ class Locations(unittest.TestCase):
         for loc in ["Toronto, Canada", "Basel", "Dublin, Ireland"]:
             self.assertFalse(is_us(loc, None, tuple(CFG["non_us_hints"])), loc)
         self.assertFalse(is_us("Cambridge", "United Kingdom"))
+
+
+class NewOrleansPriority(unittest.TestCase):
+    def test_location_tier(self):
+        cases = {
+            "New Orleans, LA": "priority",
+            "Hahnville (LA, USA)": "priority",
+            "US - Louisiana - Norco": "priority",
+            "Belle Chasse, Louisiana, United States": "priority",
+            "Chicago, IL; New Orleans, LA": "priority",
+            "Baton Rouge, Louisiana": "nearby",
+            "US - Geismar, LA": "nearby",
+            "Norco, CA": "",
+            "Covington, KY": "",
+            "Orleans, France": "",
+            "Houston, TX": "",
+        }
+        for loc, expected in cases.items():
+            self.assertEqual(location_tier(loc, CFG), expected, loc)
+
+    def test_looser_keywords_and_boost_near_new_orleans(self):
+        posting = {"title": "Quality Intern", "description": "Support the plant team this summer."}
+        kept = evaluate({**posting, "location": "Chalmette, LA"}, CFG)
+        self.assertTrue(kept["keep"])
+        self.assertEqual(kept["priority"], "priority")
+        self.assertGreaterEqual(kept["score"], 15)
+        dropped = evaluate({**posting, "location": "Chicago, IL"}, CFG)
+        self.assertEqual(dropped["reason"], "no R&D keywords")
+
+    def test_exclusions_still_apply_near_new_orleans(self):
+        result = evaluate({"title": "Marketing Intern", "location": "New Orleans, LA", "description": ""}, CFG)
+        self.assertFalse(result["keep"])
+
+    def test_email_puts_new_orleans_first(self):
+        import notify
+        base = {"location": "x", "eligibility_flag": "unclear", "url": "https://example.com"}
+        summary = {"date": "2026-11-28", "failed": [], "new": [
+            {**base, "company": "A", "title": "R&D Intern", "industry": "food", "priority": ""},
+            {**base, "company": "B", "title": "Process Intern", "industry": "chemicals", "priority": "priority"}]}
+        subject, text, _ = notify.compose(summary, "https://board")
+        self.assertTrue(subject.startswith("★ 1 near New Orleans"))
+        self.assertLess(text.index("NEW ORLEANS AREA"), text.index("FOOD"))
 
 
 class Merge(unittest.TestCase):

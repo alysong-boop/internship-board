@@ -14,6 +14,11 @@ US_STATE_NAMES = ("alabama|alaska|arizona|arkansas|california|colorado|connectic
 _US_EXPLICIT = re.compile(r"united states|\bU\.S\.|(?<![A-Za-z])USA?(?![A-Za-z])")
 _US_ABBR = re.compile(r"(?:,|-|/|\s)\s*(?:%s)(?![A-Za-z])" % "|".join(US_STATES))
 _US_NAME = re.compile(r"\b(?:%s)\b" % US_STATE_NAMES, re.I)
+_LOUISIANA = re.compile(r"louisiana|(?<![A-Za-z])LA(?![A-Za-z])", re.I)
+_OTHER_STATE = re.compile(
+    r"(?:(?:,|-|/|\(|\s)\s*(?:%s)(?![A-Za-z]))|\b(?:%s)\b" % (
+        "|".join(s for s in US_STATES if s != "LA"),
+        "|".join(n for n in US_STATE_NAMES.split("|") if n != "louisiana")))
 
 
 @lru_cache(maxsize=None)
@@ -39,6 +44,20 @@ def is_us(location, country=None, non_us_hints=()):
     if any(re.search(r"\b%s\b" % re.escape(h), loc.lower()) for h in non_us_hints):
         return False
     return bool(_US_ABBR.search(loc) or _US_NAME.search(loc) or "remote" in loc.lower())
+
+
+def location_tier(location, cfg):
+    """"priority" (New Orleans area), "nearby" (Baton Rouge corridor) or "" for everywhere else.
+
+    A place only counts when its part of the location string names Louisiana or no other state,
+    so "Norco, CA" and "Covington, KY" do not match.
+    """
+    segments = re.split(r";|\n|\|", location or "")
+    for tier, key in (("priority", "priority_locations"), ("nearby", "nearby_locations")):
+        for seg in segments:
+            if hits(seg, cfg.get(key)) and (_LOUISIANA.search(seg) or not _OTHER_STATE.search(seg)):
+                return tier
+    return ""
 
 
 def _term_pairs(text):
@@ -126,19 +145,26 @@ def evaluate(p, cfg):
         return {"keep": False, "reason": "different term"}
     if hits(desc, cfg.get("phd_only_phrases")) and not hits(desc, cfg.get("undergrad_words")):
         return {"keep": False, "reason": "PhD-only"}
+    loc = p.get("location", "")
+    tier = location_tier(loc, cfg)
     title_hits, desc_hits = hits(title, cfg["include"]), hits(desc, cfg["include"])
     if not title_hits and len(desc_hits) < int(cfg.get("description_min_hits", 1)):
-        return {"keep": False, "reason": "no R&D keywords"}
+        # New Orleans-area postings get a looser test: a technical word in the title, or any one
+        # R&D keyword in the description, is enough.
+        title_hits = hits(title, cfg.get("priority_extra_include")) if tier else []
+        if not (tier and (title_hits or desc_hits)):
+            return {"keep": False, "reason": "no R&D keywords"}
     flag = parse_eligibility(f"{title}\n{desc}", cfg)
-    loc = p.get("location", "")
     score = 3 * len(title_hits) + min(len(desc_hits), 5) + (1 if term == target else 0)
     score += {"rising junior OK": 2, "seniors only": -2}.get(flag, 0)
+    score += {"priority": 15, "nearby": 6}.get(tier, 0)
     return {
         "keep": True,
         "reason": "kept",
         "term": term,
         "eligibility_flag": flag,
         "remote": bool(p.get("remote_hint")) or "remote" in f"{title} {loc}".lower(),
+        "priority": tier,
         "matched": list(dict.fromkeys(title_hits + desc_hits))[:6],
         "score": score,
     }

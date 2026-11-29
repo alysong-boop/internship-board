@@ -1,6 +1,426 @@
 {
- "updated": "2026-11-29T13:40-05:00",
+ "updated": "2026-11-28T20:33-05:00",
  "postings": [
+  {
+   "id": "Takeda::R0193790",
+   "job_id": "R0193790",
+   "first_seen": "2026-11-28",
+   "company": "Takeda",
+   "title": "2027 Summer Internship Program: Global Regulatory Affairs CMC Intern",
+   "industry": "pharma",
+   "location": "Boston, MA",
+   "remote": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/External/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program--Global-Regulatory-Affairs-CMC-Intern_R0193790",
+   "posted": "2026-11-23",
+   "term": "Summer 2027",
+   "eligibility_flag": "rising junior OK",
+   "priority": "",
+   "source": "workday",
+   "feed": "Takeda",
+   "matched": [
+    "CMC",
+    "R&D",
+    "product development",
+    "analytical"
+   ],
+   "score": 10,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "Takeda::R0193797",
+   "job_id": "R0193797",
+   "first_seen": "2026-11-28",
+   "company": "Takeda",
+   "title": "2027 Summer Internship Program: Global Regulatory Affairs CMC Intern",
+   "industry": "pharma",
+   "location": "Boston, MA",
+   "remote": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/External/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program--Global-Regulatory-Affairs-CMC-Intern_R0193797",
+   "posted": "2026-11-23",
+   "term": "Summer 2027",
+   "eligibility_flag": "rising junior OK",
+   "priority": "",
+   "source": "workday",
+   "feed": "Takeda",
+   "matched": [
+    "CMC",
+    "R&D",
+    "product development",
+    "analytical"
+   ],
+   "score": 10,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "Takeda::R0193683",
+   "job_id": "R0193683",
+   "first_seen": "2026-11-28",
+   "company": "Takeda",
+   "title": "2027 Summer Internship Program: R&D Strategic Planning & Enablement AI, Analytic & Operational Excellence Intern",
+   "industry": "pharma",
+   "location": "Boston, MA",
+   "remote": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/External/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program--R-D-Strategic-Planning---Enablement-AI--Analytic---Operational-Excellence-Intern_R0193683",
+   "posted": "2026-11-23",
+   "term": "Summer 2027",
+   "eligibility_flag": "rising junior OK",
+   "priority": "",
+   "source": "workday",
+   "feed": "Takeda",
+   "matched": [
+    "R&D",
+    "research"
+   ],
+   "score": 8,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "CSL::Intern (Fixed Term) (Trainee)",
+   "job_id": "Intern (Fixed Term) (Trainee)",
+   "first_seen": "2026-11-28",
+   "company": "CSL",
+   "title": "Process Engineering Summer Intern",
+   "industry": "pharma",
+   "location": "Seqirus USA - NC - Holly Springs",
+   "remote": false,
+   "url": "https://csl.wd1.myworkdayjobs.com/CSL_External/job/Seqirus-USA---NC---Holly-Springs/Process-Engineering-Summer-Intern_R-296562",
+   "posted": "2026-11-24",
+   "term": "unspecified",
+   "eligibility_flag": "rising junior OK",
+   "priority": "",
+   "source": "workday",
+   "feed": "CSL",
+   "matched": [
+    "process engineering",
+    "analytical",
+    "chemical engineering"
+   ],
+   "score": 8,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "Takeda::R0193726",
+   "job_id": "R0193726",
+   "first_seen": "2026-11-28",
+   "company": "Takeda",
+   "title": "2027 Summer Internship Program: Computational Biology – Agentic AI for Disease Biology Intern",
+   "industry": "pharma",
+   "location": "Boston, MA",
+   "remote": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/External/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program--Computational-Biology---Agentic-AI-for-Disease-Biology-Intern_R0193726",
+   "posted": "2026-11-23",
+   "term": "Summer 2027",
+   "eligibility_flag": "rising junior OK",
+   "priority": "",
+   "source": "workday",
+   "feed": "Takeda",
+   "matched": [
+    "R&D",
+    "research",
+    "analytical"
+   ],
+   "score": 6,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "Takeda::R0194452",
+   "job_id": "R0194452",
+   "first_seen": "2026-11-28",
+   "company": "Takeda",
+   "title": "2027 Summer Internship Program:  AI/ML Digital Pathology Imaging Intern",
+   "industry": "pharma",
+   "location": "Boston, MA",
+   "remote": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/External/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program---AI-ML-Digital-Pathology-Imaging-Intern--_R0194452",
+   "posted": "2026-11-23",
+   "term": "Summer 2027",
+   "eligibility_flag": "rising junior OK",
+   "priority": "",
+   "source": "workday",
+   "feed": "Takeda",
+   "matched": [
+    "research",
+    "analytical",
+    "downstream"
+   ],
+   "score": 6,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "Takeda::R0193715",
+   "job_id": "R0193715",
+   "first_seen": "2026-11-28",
+   "company": "Takeda",
+   "title": "2027 Summer Internship Program: US Medical Affairs Oncology Strategy: Medical Capabilities & Innovation Intern",
+   "industry": "pharma",
+   "location": "Boston, MA",
+   "remote": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/External/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program--US-Medical-Affairs-Oncology-Strategy--Medical-Capabilities---Innovation-Intern_R0193715",
+   "posted": "2026-11-23",
+   "term": "Summer 2027",
+   "eligibility_flag": "rising junior OK",
+   "priority": "",
+   "source": "workday",
+   "feed": "Takeda",
+   "matched": [
+    "research",
+    "analytical"
+   ],
+   "score": 5,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "Takeda::R0193510",
+   "job_id": "R0193510",
+   "first_seen": "2026-11-28",
+   "company": "Takeda",
+   "title": "2027 Summer Internship Program: AI/ML for Drug Discovery Intern",
+   "industry": "pharma",
+   "location": "Boston, MA",
+   "remote": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/External/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program--AI-ML-for-Drug-Discovery-Intern_R0193510",
+   "posted": "2026-11-23",
+   "term": "Summer 2027",
+   "eligibility_flag": "rising junior OK",
+   "priority": "",
+   "source": "workday",
+   "feed": "Takeda",
+   "matched": [
+    "research",
+    "analytical"
+   ],
+   "score": 5,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "Takeda::R0193880",
+   "job_id": "R0193880",
+   "first_seen": "2026-11-28",
+   "company": "Takeda",
+   "title": "2027 Summer Internship Program: Agentic AI for Drug Discovery Intern",
+   "industry": "pharma",
+   "location": "Boston, MA",
+   "remote": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/External/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program--Agentic-AI-for-Drug-Discovery-Intern_R0193880",
+   "posted": "2026-11-23",
+   "term": "Summer 2027",
+   "eligibility_flag": "rising junior OK",
+   "priority": "",
+   "source": "workday",
+   "feed": "Takeda",
+   "matched": [
+    "research",
+    "chemical engineering"
+   ],
+   "score": 5,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "Takeda::R0193651",
+   "job_id": "R0193651",
+   "first_seen": "2026-11-28",
+   "company": "Takeda",
+   "title": "2027 Summer Internship Program: AI/ML in Quantitative Clinical Pharmacology Intern",
+   "industry": "pharma",
+   "location": "Boston, MA",
+   "remote": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/External/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program--AI-ML-in-Quantitative-Clinical-Pharmacology-Intern_R0193651",
+   "posted": "2026-11-23",
+   "term": "Summer 2027",
+   "eligibility_flag": "rising junior OK",
+   "priority": "",
+   "source": "workday",
+   "feed": "Takeda",
+   "matched": [
+    "research",
+    "analytical"
+   ],
+   "score": 5,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "Takeda::R0193954",
+   "job_id": "R0193954",
+   "first_seen": "2026-11-28",
+   "company": "Takeda",
+   "title": "2027 Summer Internship Program: Global Patient Access Strategy and Operations",
+   "industry": "pharma",
+   "location": "USA - MA - Cambridge - Kendall Square - 500",
+   "remote": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/External/job/USA---MA---Cambridge---Kendall-Square---500/XMLNAME-2027-Summer-Internship-Program--Global-Patient-Access-Strategy-and-Operations_R0193954",
+   "posted": "2026-11-23",
+   "term": "Summer 2027",
+   "eligibility_flag": "rising junior OK",
+   "priority": "",
+   "source": "workday",
+   "feed": "Takeda",
+   "matched": [
+    "research",
+    "analytical"
+   ],
+   "score": 5,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "Takeda::R0193744",
+   "job_id": "R0193744",
+   "first_seen": "2026-11-28",
+   "company": "Takeda",
+   "title": "2027 Summer Internship Program: Intern, Human Genetics",
+   "industry": "pharma",
+   "location": "Boston, MA",
+   "remote": false,
+   "url": "https://takeda.wd502.myworkdayjobs.com/External/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program--Intern--Human-Genetics_R0193744",
+   "posted": "2026-11-23",
+   "term": "Summer 2027",
+   "eligibility_flag": "rising junior OK",
+   "priority": "",
+   "source": "workday",
+   "feed": "Takeda",
+   "matched": [
+    "research",
+    "analytical"
+   ],
+   "score": 5,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "Vertex::REQ-31421",
+   "job_id": "REQ-31421",
+   "first_seen": "2026-11-28",
+   "company": "Vertex",
+   "title": "Summer Intern 2027, Digital Pathology and AI Validation",
+   "industry": "pharma",
+   "location": "Boston, MA",
+   "remote": false,
+   "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421-1",
+   "posted": "2026-11-25",
+   "term": "Summer 2027",
+   "eligibility_flag": "rising junior OK",
+   "priority": "",
+   "source": "workday",
+   "feed": "Vertex",
+   "matched": [
+    "research",
+    "analytical"
+   ],
+   "score": 5,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "IFF::R23225",
+   "job_id": "R23225",
+   "first_seen": "2026-11-28",
+   "company": "IFF",
+   "title": "Intern",
+   "industry": "food",
+   "location": "South Brunswick, NJ, USA",
+   "remote": false,
+   "url": "https://iff.wd5.myworkdayjobs.com/IFF_Careers/job/South-Brunswick-NJ-USA/Intern_R23225",
+   "posted": "2026-11-17",
+   "term": "Summer 2027",
+   "eligibility_flag": "unclear",
+   "priority": "",
+   "source": "workday",
+   "feed": "IFF",
+   "matched": [
+    "research",
+    "product development",
+    "food science",
+    "sensory"
+   ],
+   "score": 5,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "IFF::R23238",
+   "job_id": "R23238",
+   "first_seen": "2026-11-28",
+   "company": "IFF",
+   "title": "Intern",
+   "industry": "food",
+   "location": "Carrollton (CoE), TX, USA",
+   "remote": false,
+   "url": "https://iff.wd5.myworkdayjobs.com/IFF_Careers/job/Carrollton-CoE-TX-USA/Intern_R23238",
+   "posted": "2026-11-23",
+   "term": "Summer 2027",
+   "eligibility_flag": "unclear",
+   "priority": "",
+   "source": "workday",
+   "feed": "IFF",
+   "matched": [
+    "research",
+    "product development",
+    "food science",
+    "sensory"
+   ],
+   "score": 5,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "Eli Lilly::R-110876",
+   "job_id": "R-110876",
+   "first_seen": "2026-11-28",
+   "company": "Eli Lilly",
+   "title": "Customer Insights & Analytics Data Engineering Intern",
+   "industry": "pharma",
+   "location": "US, Indianapolis IN",
+   "remote": false,
+   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/Business-Insights---Analytics-Data-Engineering-Intern_R-110876",
+   "posted": "2026-11-18",
+   "term": "unspecified",
+   "eligibility_flag": "seniors only",
+   "priority": "",
+   "source": "workday",
+   "feed": "Eli Lilly",
+   "matched": [
+    "research",
+    "analytical",
+    "downstream"
+   ],
+   "score": 1,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
+  {
+   "id": "Eli Lilly::R-110878",
+   "job_id": "R-110878",
+   "first_seen": "2026-11-28",
+   "company": "Eli Lilly",
+   "title": "Customer Insights & Analytics Intern",
+   "industry": "pharma",
+   "location": "US, Indianapolis IN",
+   "remote": false,
+   "url": "https://lilly.wd115.myworkdayjobs.com/CMP/job/US-Indianapolis-IN/Business-Insights---Analytics-Intern_R-110878",
+   "posted": "2026-11-18",
+   "term": "unspecified",
+   "eligibility_flag": "seniors only",
+   "priority": "",
+   "source": "workday",
+   "feed": "Eli Lilly",
+   "matched": [
+    "research",
+    "analytical"
+   ],
+   "score": 0,
+   "last_seen": "2026-11-28",
+   "status": "open"
+  },
   {
    "id": "Takeda::R0193569",
    "job_id": "R0193569",
@@ -23,8 +443,9 @@
     "drug product"
    ],
    "score": 10,
-   "last_seen": "2026-11-22",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Amgen::R-259434",
@@ -521,7 +942,7 @@
    ],
    "score": 11,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Ingredion::Req-39908",
@@ -547,7 +968,7 @@
    ],
    "score": 11,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Procter & Gamble::R000157846",
@@ -626,8 +1047,9 @@
     "analytical"
    ],
    "score": 9,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Merck::R413123",
@@ -652,7 +1074,7 @@
    ],
    "score": 8,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Zoetis::JR00021828",
@@ -704,7 +1126,7 @@
    ],
    "score": 8,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Ingredion::Req-40181",
@@ -727,7 +1149,7 @@
    ],
    "score": 8,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Ingredion::Req-40124",
@@ -753,7 +1175,7 @@
    ],
    "score": 8,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "IFF::R23234",
@@ -779,8 +1201,9 @@
     "analytical"
    ],
    "score": 8,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "IFF::R22871",
@@ -805,8 +1228,9 @@
     "bioprocess"
    ],
    "score": 8,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Land O'Lakes::R-40232",
@@ -828,8 +1252,9 @@
     "product development"
    ],
    "score": 8,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Merck::R415231",
@@ -851,7 +1276,7 @@
    ],
    "score": 7,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Merck::R414395",
@@ -873,7 +1298,7 @@
    ],
    "score": 7,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Campbell's::Req-67554",
@@ -898,7 +1323,7 @@
    ],
    "score": 7,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Abbott::31162891",
@@ -922,8 +1347,9 @@
     "analytical"
    ],
    "score": 7,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Procter & Gamble::R000157841",
@@ -972,7 +1398,7 @@
    ],
    "score": 6,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Moderna::Norwood, Massachusetts",
@@ -1119,7 +1545,7 @@
    ],
    "score": 5,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Merck::R422540",
@@ -1144,7 +1570,7 @@
    ],
    "score": 5,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Elanco::R0027464",
@@ -1239,7 +1665,7 @@
    ],
    "score": 5,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "IFF::R21843",
@@ -1265,8 +1691,9 @@
     "chemical engineering"
    ],
    "score": 5,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "IFF::R21623",
@@ -1292,8 +1719,9 @@
     "chemical engineering"
    ],
    "score": 5,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "IFF::R23279",
@@ -1318,8 +1746,9 @@
     "sensory"
    ],
    "score": 5,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "IFF::R21728",
@@ -1341,8 +1770,9 @@
     "analytical"
    ],
    "score": 5,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "IFF::R21727",
@@ -1364,8 +1794,9 @@
     "analytical"
    ],
    "score": 5,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "IFF::R23136",
@@ -1391,8 +1822,9 @@
     "chemical engineering"
    ],
    "score": 5,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "IFF::R21052",
@@ -1415,8 +1847,9 @@
     "analytical"
    ],
    "score": 5,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Land O'Lakes::R-36773",
@@ -1428,7 +1861,7 @@
    "location": "Arden Hills, MN (USA)",
    "remote": false,
    "url": "https://landolakes.wd1.myworkdayjobs.com/landolakes/job/Arden-Hills-MN-USA/Supply-Chain-Intern-Summer-2027_R-36773",
-   "posted": "2026-08-26",
+   "posted": "2026-11-24",
    "term": "Summer 2027",
    "eligibility_flag": "rising junior OK",
    "source": "workday",
@@ -1438,8 +1871,9 @@
     "analytical"
    ],
    "score": 5,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Procter & Gamble::R000157840",
@@ -1484,8 +1918,9 @@
     "analytical"
    ],
    "score": 5,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Merck::R392762",
@@ -1511,7 +1946,7 @@
    ],
    "score": 4,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Zoetis::JR00021812",
@@ -1651,7 +2086,7 @@
    ],
    "score": 4,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Ingredion::Req-40220",
@@ -1674,7 +2109,7 @@
    ],
    "score": 4,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Land O'Lakes::R-40719",
@@ -1695,8 +2130,9 @@
     "research"
    ],
    "score": 4,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Land O'Lakes::R-40734",
@@ -1717,8 +2153,9 @@
     "research"
    ],
    "score": 4,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Merck::R413309",
@@ -1741,7 +2178,7 @@
    ],
    "score": 3,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Merck::R424008",
@@ -1764,7 +2201,7 @@
    ],
    "score": 3,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Merck::R412942",
@@ -1787,7 +2224,7 @@
    ],
    "score": 3,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Merck::R418834",
@@ -1810,7 +2247,7 @@
    ],
    "score": 3,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Merck::R415969",
@@ -1833,7 +2270,7 @@
    ],
    "score": 3,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Merck::R417059",
@@ -1856,7 +2293,7 @@
    ],
    "score": 3,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Merck::R422300",
@@ -1879,7 +2316,7 @@
    ],
    "score": 3,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Merck::R413880",
@@ -1902,7 +2339,7 @@
    ],
    "score": 3,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Bristol Myers Squibb::R1608267",
@@ -2109,8 +2546,9 @@
     "analytical"
    ],
    "score": 3,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "J.M. Smucker::115735",
@@ -2132,8 +2570,9 @@
     "food science"
    ],
    "score": 3,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Abbott::31163482",
@@ -2156,7 +2595,7 @@
    ],
    "score": 3,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Procter & Gamble::R000157504",
@@ -2294,8 +2733,9 @@
     "research"
    ],
    "score": 2,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Campbell's::Req-65846",
@@ -2317,8 +2757,9 @@
     "analytical"
    ],
    "score": 2,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Campbell's::Req-65847",
@@ -2340,8 +2781,9 @@
     "analytical"
    ],
    "score": 2,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "IFF::R22215",
@@ -2353,7 +2795,7 @@
    "location": "Madison, WI, USA",
    "remote": false,
    "url": "https://iff.wd5.myworkdayjobs.com/IFF_Careers/job/Madison-WI-USA/Intern---Application-Technologist_R22215",
-   "posted": "2026-10-02",
+   "posted": "2026-11-18",
    "term": "unspecified",
    "eligibility_flag": "unclear",
    "source": "workday",
@@ -2363,8 +2805,9 @@
     "analytical"
    ],
    "score": 2,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "IFF::R22921",
@@ -2386,8 +2829,9 @@
     "chemical engineering"
    ],
    "score": 2,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Procter & Gamble::R000157808",
@@ -2502,7 +2946,7 @@
    ],
    "score": 1,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Procter & Gamble::R000157696",
@@ -2549,7 +2993,7 @@
    ],
    "score": 1,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Church & Dwight::R2026-15686",
@@ -2571,8 +3015,9 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Bristol Myers Squibb::R1608049",
@@ -2697,8 +3142,9 @@
     "drug product"
    ],
    "score": 9,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "AstraZeneca::R-264277",
@@ -2897,8 +3343,9 @@
     "chemical engineering"
    ],
    "score": 6,
-   "last_seen": "2026-11-29",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "AstraZeneca::R-264093",
@@ -2945,7 +3392,7 @@
    ],
    "score": 6,
    "last_seen": "2026-11-24",
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "Mondelez::R-175409",
@@ -3015,8 +3462,9 @@
     "CMC"
    ],
    "score": 4,
-   "last_seen": "2026-11-29",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "AstraZeneca::R-263845",
@@ -3061,8 +3509,9 @@
     "drug substance"
    ],
    "score": 4,
-   "last_seen": "2026-11-15",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Genentech / Roche::202611-128790",
@@ -3108,8 +3557,9 @@
     "analytical"
    ],
    "score": 3,
-   "last_seen": "2026-11-29",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "AbbVie::3743990016416086",
@@ -3133,8 +3583,9 @@
     "bioprocess"
    ],
    "score": 3,
-   "last_seen": "2026-11-29",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Mars::R166740",
@@ -3248,8 +3699,9 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-11-29",
-   "status": "open"
+   "last_seen": "2026-11-28",
+   "status": "open",
+   "priority": ""
   },
   {
    "id": "Biogen::REQ24427",

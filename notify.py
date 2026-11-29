@@ -11,18 +11,22 @@ from email.message import EmailMessage
 from pathlib import Path
 
 SUMMARY = Path(__file__).parent / ".run" / "summary.json"
-ORDER = ["food", "pharma", "adjacent"]
+ORDER = ["food", "pharma", "adjacent", "chemicals"]
 
 
 def compose(summary, board_url):
     new, failed = summary["new"], summary.get("failed", [])
     text, parts = [], []
-    for industry in ORDER + sorted({p["industry"] for p in new} - set(ORDER)):
-        group = [p for p in new if p["industry"] == industry]
+    local = [p for p in new if p.get("priority")]
+    groups = [("★ New Orleans area", sorted(local, key=lambda p: p.get("priority") != "priority"))]
+    rest = [p for p in new if not p.get("priority")]
+    for industry in ORDER + sorted({p["industry"] for p in rest} - set(ORDER)):
+        groups.append((industry.title(), [p for p in rest if p["industry"] == industry]))
+    for label, group in groups:
         if not group:
             continue
-        text.append(f"\n{industry.upper()} ({len(group)})")
-        parts.append(f"<h3 style='margin:18px 0 6px'>{industry.title()} ({len(group)})</h3><ul style='padding-left:18px'>")
+        text.append(f"\n{label.upper()} ({len(group)})")
+        parts.append(f"<h3 style='margin:18px 0 6px'>{html.escape(label)} ({len(group)})</h3><ul style='padding-left:18px'>")
         for p in group:
             text.append(f"- {p['company']}: {p['title']} | {p['location']} | {p['eligibility_flag']}\n  {p['url']}")
             parts.append(
@@ -37,6 +41,8 @@ def compose(summary, board_url):
         parts.append("<p style='color:#777;font-size:13px'>Sources that failed today:<br>"
                      + "<br>".join(html.escape(f) for f in failed) + "</p>")
     subject = f"{len(new)} new internship posting{'s' if len(new) != 1 else ''} ({summary['date']})"
+    if local:
+        subject = f"★ {len(local)} near New Orleans · " + subject
     return subject, "\n".join(text).strip(), "<div style='font-family:sans-serif;font-size:15px'>%s</div>" % "".join(parts)
 
 
