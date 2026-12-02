@@ -1,0 +1,20 @@
+# profile_private.example.yaml: copy to profile_private.yaml and fill in what you want matched.
+#   cp profile_private.example.yaml profile_private.yaml
+# profile_private.yaml is gitignored and never published. In GitHub Actions the same content is loaded
+# from the secret PROFILE_PRIVATE_YAML (see README).
+#
+# Leave a field blank (or delete it) when you don't want to say. Awards that depend on a blank field are
+# marked "Check" instead of being hidden. The board and email never show these values or which one
+# caused a match.
+
+gpa:                      # cumulative, 4.0 scale, e.g. 3.49. Compared with each award's stated GPA floor.
+citizenship:              # us_citizen | permanent_resident | other
+financial_need:           # true | false   (demonstrated need / FAFSA need)
+pell_grant:               # true | false
+woman:                    # true | false   (awards limited to women)
+italian_heritage:         # true | false
+southern_italian_heritage:   # true | false  (a parent from Abruzzo, Basilicata, Campania, Calabria, Latium, Molise, Puglia, Sardinia or Sicily)
+golden_key_member:        # true | false
+tau_beta_pi_member:       # true | false
+age_13_to_22:             # true | false
+other_notes:              # free text for yourself; never read by the matcher

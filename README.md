@@ -1,7 +1,10 @@
-# Summer 2027 R&D internship board
+# Summer 2027 R&D internship board + scholarships
 
 Every morning a GitHub Action pulls internship postings from public company job feeds, keeps the
 US R&D ones, updates `data/postings.json`, rebuilds the page in `docs/`, and emails the new ones.
+The same Action also runs the **Scholarships** tab (`docs/scholarships.html`, next to Internships):
+it re-checks every tracked award page, matches awards to your profile, and adds deadline reminders to
+the same daily email. Details are in the [Scholarships](#scholarships) section below.
 
 ## Add a company
 
@@ -111,3 +114,91 @@ place to look when tuning.
 | `.github/workflows/daily.yml` | the daily schedule |
 
 Statuses you set on the board (Interested / Applied / Not a fit) are saved in your browser only.
+
+
+---
+
+# Scholarships
+
+A second tab on the same site (`docs/scholarships.html`), the same daily Action, and one combined email.
+
+## What it does each day (`python scholarship_main.py`)
+
+1. **Re-checks every award page** in `scholarships/scholarships.yaml`. It pulls out the dates and dollar amounts on the page and compares them with yesterday's. A changed deadline or amount is reported in the email. When it is unambiguous (the old date left the page and exactly one new future date appeared, on a page that belongs to one award), the new value is shown on the board as "auto-updated, verify". `scholarships.yaml` itself is never edited by the job.
+2. **Rolls expired deadlines:** an annual award whose deadline passed shows `Closed (reopens ~Mar)`, using the month of the old deadline unless the award has a `reopens:` field.
+3. **Flags pages that 404** (or stop resolving) two runs in a row. A page that answers 403 or errors is just "could not check today", not flagged.
+4. **Watches index pages** (`role: index` in `scholarships/sources.yaml`). Newly linked scholarship-looking links go to `scholarships/review_queue.yaml` as **Needs review**. They are never published or emailed as awards. The first run only records a baseline.
+5. **Matches awards to you** and writes `docs/scholarships.json` for the board.
+6. **Email** (sent by `notify.py`, combined with the internship digest): new scholarships, changed deadlines, pages that disappeared, a count of review-queue leads, and reminders **30, 14 and 3 days** before each deadline for Eligible and Check awards. Nothing is sent on a day with nothing new. A reminder is recorded in `data/scholarship_state.json` only after the email was sent, so each reminder goes out once, and a failed send is retried.
+
+The first run records what it sees and does not announce all awards as "new".
+
+**Pages the daily job cannot read:** some sites answer scripts with HTTP 403 (as of 2026-12-01: the U-M College of Engineering scholarship pages, the ChemE department page, U-M Financial Aid, and AIChE's award pages, about 9 of 46). They are reported as "could not check", never as gone or changed. The monthly refresh-research session reads them in the browser pane instead, so keep their `verified:` dates current.
+
+## Statuses
+
+| Status | Meaning |
+| --- | --- |
+| Eligible | every criterion the page states matches your profile |
+| Check | something is unclear, or depends on a private field you left blank, or on a plan you have not made (join a society, declare the Italian minor...) |
+| Future | you will qualify later; the board shows what unlocks it |
+| Excluded | you do not qualify; hidden everywhere |
+
+The site and the email never show your private values or which field caused a status.
+
+## Edit your profile and the matching rules
+
+- **Public facts and rules:** `scholarships/rules.yaml`: your school, major, class year, the dates each class year starts, major aliases, keywords that raise an award's rank, reminder days (`reminder_days`), and the 30-day highlight. Change `class_year_now` to `junior` next fall and the matching follows.
+- **`requires_map`** in the same file says how each award requirement is answered: `private:<field>` (read from your private profile; blank gives Check), `plan:<name>` (always Check until you change it), `public:<name>`, or `never`. If you join SPE, change `spe_member` to `public:spe_member` and add `spe_member` to `public_facts_true`.
+- **Private facts:** `profile_private.yaml` (gitignored). Copy `profile_private.example.yaml` and fill in only what you want matched (GPA, citizenship, need, Pell, heritage...). Blank means "unknown", which gives Check, never an exclusion.
+- **The awards themselves:** `scholarships/scholarships.yaml`. Each award has an `eligibility` block (class years, majors, GPA floor, citizenship, need, `requires`). The header of the file explains every field.
+
+## Add the private profile as a GitHub secret
+
+GitHub Actions cannot see your local file, so it needs the same content as a secret named `PROFILE_PRIVATE_YAML`.
+
+1. Fill in `profile_private.yaml` locally.
+2. Either use the GitHub CLI from this folder:
+
+       gh secret set PROFILE_PRIVATE_YAML < profile_private.yaml
+
+   or in the browser: your repo → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**, name `PROFILE_PRIVATE_YAML`, paste the whole file contents, **Add secret**.
+3. To change it later, set the secret again with the new contents.
+4. Check it worked: **Actions** tab → the daily workflow → **Run workflow**. The scholarship step prints `Profile source: env`. If it prints `none`, the secret is missing and every award that depends on a private field will show Check on the published site until you add it.
+
+The secret is never printed in logs and never written to `docs/` or `data/`. `other_notes` is never read by the matcher, so you can leave it out of the secret.
+
+## Run it locally
+
+    .venv/bin/python scholarship_main.py --dry-run             # prints matches, page changes, reminders, email preview; writes and emails nothing
+    .venv/bin/python scholarship_main.py --dry-run --offline   # matching only, no web requests
+    .venv/bin/python scholarship_main.py --only goldwater --dry-run   # re-check one award's page
+    .venv/bin/python scholarship_main.py                       # real run: updates data/, docs/scholarships.json, review_queue.yaml
+    .venv/bin/python -m unittest discover -s tests             # tests (also validate scholarships.yaml)
+
+Locally, `.run/` is not committed. To test the combined email without sending it, run `python scholarship_main.py` then `python -c "import json,notify; s=json.load(open('.run/scholarship_summary.json')); print(notify.compose({'new': [], 'failed': [], 'date': s['date']}, 'https://example/', s)[1])"`.
+
+## Refresh research (monthly, inside Claude Code)
+
+The daily job cannot discover new awards or read pages it was blocked from. Once a month open Claude Code in this repo and say:
+
+> Follow scholarships/REFRESH_RESEARCH.md
+
+It runs `python scholarship_main.py --research-report` (awards with unknown or passed deadlines, stale verification dates, blocked sources, the review queue), verifies on official pages only, updates the YAML files and reports what is still unverified. It never invents an amount or deadline and does not scrape Scholarships.com, Fastweb, Niche or similar.
+
+## Scholarship files
+
+| File | What it does |
+| --- | --- |
+| `scholarships/scholarships.yaml` | every tracked award, verified on its official page |
+| `scholarships/sources.yaml` | every source page, with `read / partial / blocked / not_found` and index pages the daily job watches |
+| `scholarships/rules.yaml` | your public profile and the matching rules |
+| `scholarships/review_queue.yaml` | Needs review: leads that are not verified and not published |
+| `scholarships/REFRESH_RESEARCH.md` | the monthly research procedure |
+| `profile_private.yaml` / `.example.yaml` | private facts (gitignored) / template |
+| `scholarships/match.py`, `checker.py`, `digest.py`, `site.py` | matching, page checks, reminders and email section, board data |
+| `scholarship_main.py` | the daily job |
+| `docs/scholarships.html`, `docs/scholarships.json` | the board and its data |
+| `data/scholarship_state.json` | page hashes, auto-updates and which reminders were sent (committed by the Action) |
+
+Always confirm eligibility and deadlines on the sponsor's page before you apply.

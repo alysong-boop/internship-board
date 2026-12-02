@@ -1,4 +1,4 @@
-name: Daily internship refresh
+name: Daily internship and scholarship refresh
 
 on:
   schedule:
@@ -35,11 +35,18 @@ jobs:
       - name: Fetch, filter, merge, rebuild site
         run: python main.py
 
+      - name: Scholarships (check award pages, match, rebuild board data)
+        continue-on-error: true   # a scholarship problem must never block the internship refresh
+        env:
+          # Your private eligibility profile (GPA, citizenship, ...). Never printed, never published.
+          PROFILE_PRIVATE_YAML: ${{ secrets.PROFILE_PRIVATE_YAML }}
+        run: python scholarship_main.py
+
       - name: Commit and push if anything changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data docs
+          git add data docs scholarships/review_queue.yaml
           if git diff --cached --quiet; then
             echo "Nothing changed."
           else
@@ -54,3 +61,16 @@ jobs:
           DIGEST_TO: ${{ secrets.DIGEST_TO }}
           BOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: python notify.py
+
+      # Reminder bookkeeping is written by notify.py only after the email was sent, so a failed send is retried tomorrow.
+      - name: Commit reminder state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/scholarship_state.json
+          if git diff --cached --quiet; then
+            echo "No new reminder state."
+          else
+            git commit -m "Scholarship reminders sent $(date -u +%Y-%m-%d)"
+            git push
+          fi

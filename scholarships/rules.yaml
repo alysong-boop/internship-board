@@ -1,0 +1,88 @@
+# rules.yaml: how awards are matched to you. Edit freely; no code changes needed.
+# Public facts only. Anything private (GPA, citizenship, need, heritage...) lives in profile_private.yaml
+# (gitignored; the GitHub Action loads it from the PROFILE_PRIVATE_YAML secret).
+#
+# Each award ends up with one status:
+#   Eligible  every criterion the page states is met
+#   Check     something is unclear, or depends on a private field you left blank, or on a plan you haven't made
+#   Future    you will qualify later; the board shows what unlocks it
+#   Excluded  you do not qualify; hidden from the board
+# The board and email never say WHICH private field caused a result.
+
+profile:
+  school: University of Michigan
+  college: College of Engineering
+  major: chemical engineering
+  concentration: bioengineering
+  minors_planned: [Italian, entrepreneurship]
+  class_year_now: sophomore          # standing when you apply this cycle
+  grad_year: 2029
+  award_year: "2027-28"              # the academic year you are applying for
+  home_state: Louisiana
+  school_state: Michigan
+  out_of_state_student: true
+  phd_goal: true                     # PhD, not MD or MD-PhD
+  hometown: Lake Charles, Louisiana (Calcasieu Parish)
+  high_school: Saint Louis Catholic High School
+  today_override: null               # set a date (YYYY-MM-DD) to test; leave null normally
+
+# When each standing starts, so "Future" awards show a real date. Edit if your plans change.
+class_year_start:
+  junior: 2027-08-25
+  senior: 2028-08-25
+  grad: 2029-08-25
+
+# Words in an award's `majors` list that count as a match for your major. Case-insensitive.
+major_aliases:
+  chemical engineering: [chemical engineering, engineering, chemistry, science, materials, packaging, biochemistry, bioengineering]
+
+# Facts that are public (from the profile above). Awards `requires:` tokens listed here count as met.
+public_facts_true: [delta_gamma_member, phd_goal, research_mentor]
+
+# Tokens in an award's `requires:` list and where the answer comes from.
+#   private:<field>  read from profile_private.yaml; blank -> Check; false -> Excluded
+#   public:<name>    a public fact in this file (see public_facts_true)
+#   plan:<name>      depends on something you have not decided; always Check
+#   never            you cannot meet it; Excluded
+requires_map:
+  woman:                              private:woman
+  pell_grant:                         private:pell_grant
+  italian_heritage:                   private:italian_heritage
+  southern_italian_heritage:          private:southern_italian_heritage
+  golden_key_member:                  private:golden_key_member
+  tau_beta_pi_member:                 private:tau_beta_pi_member
+  spe_member:                         plan:join_spe_student_member        # free; join to apply
+  unico_state_or_chapter_sponsor:     plan:unico_chapter_sponsor          # LA and MI are not on UNICO's state list
+  italian_major_or_minor:             plan:declare_italian_minor
+  study_abroad_plan:                  plan:future_study_abroad
+  study_in_italy_plan:                plan:future_study_in_italy
+  study_abroad_plan_outside_western_europe: plan:future_study_abroad
+  environment_career_fit:             plan:environmental_career_statement
+  public_service_career:              plan:public_service_career
+  packaging_experience:               plan:flexible_packaging_experience
+  plastics_industry_career_intent:    plan:plastics_career
+  age_13_to_22:                       private:age_13_to_22
+  environmental_leadership:           plan:environmental_leadership
+  food_science_program_fit:           plan:confirm_ift_eligibility        # page says 'science of food' majors; ChemE not named
+  research_mentor:                    public:martens_lab                  # you work in the Martens Lab
+  aiche_member:                       plan:join_aiche_student_member
+  chapter_advisor_nomination:         plan:aiche_chapter_advisor_nomination
+  aiche_mac_member:                   plan:join_aiche_mac_community
+  italian_major_declared:             plan:declare_italian_major
+  louisiana_institution:              never                               # you attend an out-of-state school
+  transfer_student:                   never
+  cls_language_study:                 never                               # Italian is not offered
+
+# Keywords that raise an award's rank on the board (matched against name + notes). Weighted 1-3.
+interest_keywords:
+  3: [chemical engineering, research, PhD, food, packaging, sustainab, environment, microbio, biochem, bioengineering]
+  2: [Italian, Italy, study abroad, women, entrepreneur, STEM, engineering]
+  1: [leadership, service]
+
+# Reminders in the daily email (days before the deadline), Eligible and Check awards only.
+reminder_days: [30, 14, 3]
+deadline_highlight_days: 30           # board highlights deadlines within this many days
+
+# Board display
+board:
+  show_statuses: [Eligible, Check, Future]    # Excluded is always hidden

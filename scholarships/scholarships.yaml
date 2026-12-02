@@ -1,0 +1,765 @@
+# scholarships.yaml: every award on the Scholarships tab. One entry per award, verified on its official page.
+#
+# Facts only. Your private profile never appears here; the matcher (rules.yaml + profile_private.yaml)
+# decides Eligible / Check / Future / Excluded from the `eligibility` block.
+#
+# Fields
+#   deadline        ISO date of the NEXT deadline that matters to you, or null when not published.
+#   deadline_text   what the page says, with the cycle. Shown on the board.
+#   recurs          annual | rolling | once
+#   category        External | U-M | Louisiana | Org
+#   eligibility:
+#     class_years   standing at the time you APPLY (sophomore | junior | senior | grad)
+#     majors        [] = any; otherwise keywords matched against rules.yaml major aliases
+#     min_gpa       number or null (a floor the page states; "recommended" GPAs go in notes)
+#     citizenship   null | us_citizen | us_citizen_or_pr
+#     need          null | required | considered
+#     requires      other private-profile facts the page requires (see profile_private.example.yaml)
+#     in_state_only / out_of_state_ok are for Louisiana / U-M residency rules
+#   unlock          Future awards: the milestone that makes you eligible
+#   verified        date the official page was read
+#   conflict        set when two official pages disagree (shown as a note on the board)
+# amount / deadline_text use NOT STATED when the official page does not say. Nothing here is guessed.
+
+awards:
+  # ───────────── External: national / federal ─────────────
+  - id: goldwater
+    name: Barry Goldwater Scholarship
+    sponsor: Barry Goldwater Scholarship and Excellence in Education Foundation
+    category: External
+    amount: "Up to $7,500 per academic year (U-M page: $7,500)"
+    deadline: 2027-01-10
+    deadline_text: "U-M campus deadline Jan 10, 2027, 11:59 pm ET (U-M nomination required). National nomination deadline: last Friday in January, 5 pm Central."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/goldwater-scholarship.html
+    sponsor_url: https://goldwaterscholarship.gov/
+    eligibility: {class_years: [sophomore, junior], majors: [engineering, chemistry, science], min_gpa: 3.0, citizenship: us_citizen_or_pr, need: null}
+    notes: "Research-career award (PhD). U-M says most successful applicants have a 3.8+. Apply through the U-M STEM Research Career Award."
+    verified: 2026-12-01
+
+  - id: um-stem-rca
+    name: U-M STEM Research Career Award
+    sponsor: University of Michigan (ONSF)
+    category: U-M
+    amount: "$1,000 to $5,000"
+    deadline: 2027-01-10
+    deadline_text: "Jan 10, 2027, 11:59 pm. The same application selects U-M's Goldwater and Astronaut nominees."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/stem-rca.html
+    eligibility: {class_years: [sophomore, junior], majors: [], min_gpa: null, citizenship: null, need: null}
+    notes: "PhD or MD/PhD research-career track. U-M says most successful applicants have at least a 3.8."
+    verified: 2026-12-01
+
+  - id: astronaut
+    name: Astronaut Scholarship
+    sponsor: Astronaut Scholarship Foundation
+    category: External
+    amount: "Up to $15,000 (ONSF page). The College of Engineering page says $10,000."
+    deadline: 2027-01-10
+    deadline_text: "U-M deadline Jan 10, 2027 per ONSF. The College of Engineering page says 'first Monday of December, noon'. Foundation's liaison nomination deadline: Mar 29, 2027."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/astronaut-scholarship.html
+    sponsor_url: https://www.astronautscholarship.org/programs/astronaut-scholar-award/
+    eligibility: {class_years: [sophomore, junior], majors: [engineering, science], min_gpa: null, citizenship: us_citizen, need: null}
+    conflict: "ONSF and the College of Engineering list different U-M deadlines and amounts. Confirm with ONSF (Melissa Vert) before relying on either."
+    notes: "Nomination only (via the STEM Research Career Award). U-M says most successful applicants have 3.8+ and a year of sustained research."
+    verified: 2026-12-01
+
+  - id: udall
+    name: Udall Undergraduate Scholarship (Environment)
+    sponsor: Morris K. Udall and Stewart L. Udall Foundation
+    category: External
+    amount: "Up to 65 scholarships of $7,500 (udall.gov). ONSF's category list says $7,000."
+    deadline: 2027-02-14
+    deadline_text: "U-M internal deadline Feb 14, 2027, 11:59 pm ET (U-M nomination required). National application deadline Mar 4, 2027, 11:59 pm MST."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/udall-scholarship.html
+    sponsor_url: https://www.udall.gov/OurPrograms/Scholarship/ImportantDates
+    eligibility: {class_years: [sophomore, junior], majors: [], min_gpa: null, citizenship: us_citizen, need: null, requires: [environment_career_fit]}
+    notes: "Environment track: commitment to conservation, environmental stewardship or environmental policy, plus campus/community service. U-M recommends a 3.7+. Sustainable-materials work may fit; read the 2027 eligibility PDF."
+    verified: 2026-12-01
+
+  - id: gilman
+    name: Benjamin A. Gilman International Scholarship (Spring 2027 cycle)
+    sponsor: U.S. Department of State (administered by IIE)
+    category: External
+    amount: "Up to $5,000, plus up to $1,000 STEM Supplemental Award"
+    deadline: 2027-02-25
+    deadline_text: "Feb 25, 2027, 11:59 pm PT, for programs starting May 1, 2027 to Apr 30, 2028. Next cycles are announced on the site."
+    recurs: annual
+    url: https://www.gilmanscholarship.org/applicants/deadlines-and-timeline/
+    eligibility: {class_years: [sophomore, junior, senior], majors: [], min_gpa: null, citizenship: us_citizen, need: required, requires: [pell_grant]}
+    notes: "Requires receiving a Federal Pell Grant. Credit-bearing study abroad or internship abroad; destination must be Travel Advisory Level 1 or 2. One award per student."
+    verified: 2026-12-01
+
+  - id: boren
+    name: Boren Scholarship
+    sponsor: NSEP / U.S. Department of Defense (administered by IIE)
+    category: External
+    amount: "$25,000 (25-52 wks), $12,500 (12-24 wks), $8,000 (8-11 wks, STEM majors only)"
+    deadline: 2027-01-27
+    deadline_text: "National deadline Jan 27, 2027 (2027 cycle); funds programs starting Jun 2027 to Mar 1, 2028. Campus deadline may be earlier."
+    recurs: annual
+    url: https://www.borenawards.org/
+    eligibility: {class_years: [freshman, sophomore, junior], majors: [], min_gpa: null, citizenship: us_citizen, need: null, requires: [study_abroad_plan_outside_western_europe]}
+    notes: "Programs in Western Europe do not qualify, so Italy is out. Italian is not a preferred language. Chemistry and engineering are listed as preferred STEM fields. Federal-service commitment applies."
+    verified: 2026-12-01
+
+  - id: collegiate-inventors
+    name: Collegiate Inventors Competition
+    sponsor: National Inventors Hall of Fame
+    category: External
+    amount: "Cash prizes (amounts NOT STATED)"
+    deadline: null
+    deadline_text: "Applications due in June annually. 2026 entries are closed; 2027 date NOT STATED yet."
+    recurs: annual
+    url: https://www.invent.org/collegiate
+    eligibility: {class_years: [freshman, sophomore, junior, senior, grad], majors: [], min_gpa: null, citizenship: null, need: null}
+    notes: "Entrepreneurship / invention. Undergraduates and graduates at US colleges."
+    verified: 2026-12-01
+
+  - id: brower-youth
+    name: Brower Youth Awards
+    sponsor: Earth Island Institute (New Leaders Initiative)
+    category: External
+    amount: "$3,000 each (six awardees per year)"
+    deadline: null
+    deadline_text: "NOT STATED. 2026 ceremony was Oct 19, 2026."
+    recurs: annual
+    url: https://www.broweryouthawards.org/programs/brower-youth-awards/
+    eligibility: {class_years: [], majors: [], min_gpa: null, citizenship: null, need: null, requires: [age_13_to_22, environmental_leadership]}
+    notes: "Youth leaders aged 13-22 based in North America. Sustainability."
+    verified: 2026-12-01
+
+  - id: voyager
+    name: Voyager Scholarship (Obama-Chesky)
+    sponsor: Obama Foundation
+    category: External
+    amount: "Up to $50,000"
+    deadline: null
+    deadline_text: "National deadline 'March-April, 2027 (TBD)' per ONSF. The same page also lists Mar 17, 2026 (passed)."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/voyager-scholarship.html
+    eligibility: {class_years: [sophomore], majors: [], min_gpa: 3.0, citizenship: us_citizen_or_pr, need: considered, requires: [public_service_career]}
+    conflict: "ONSF page mixes a 2026 deadline with a 2027 'TBD' and still says 'Fall 2026'. Confirm the cycle with ONSF."
+    notes: "Public-service career; U-M nomination not required. Demonstrated financial need is a selection criterion."
+    verified: 2026-12-01
+
+  # ───────────── External: future (grad / senior-year) ─────────────
+  - id: nsf-grfp
+    name: NSF Graduate Research Fellowship Program (GRFP)
+    sponsor: National Science Foundation
+    category: External
+    amount: "$37,000 stipend + $16,000 cost-of-education allowance for 3 years (ONSF page)"
+    deadline: null
+    deadline_text: "National deadlines in October (varies by field). U-M page header says October 2026. No U-M internal deadline."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/nsf-grf.html
+    eligibility: {class_years: [senior, grad], majors: [], min_gpa: null, citizenship: us_citizen_or_pr}
+    unlock: "Senior year (fall 2028) or first year of a PhD program. ONSF notes eligibility changed for 2026 (solicitation NSF26-526); recheck before applying."
+    notes: "NSF's own page returned 404 on 2026-12-01; all facts from the ONSF page."
+    verified: 2026-12-01
+
+  - id: hertz
+    name: Hertz Fellowship
+    sponsor: Fannie and John Hertz Foundation
+    category: External
+    amount: "Up to five years of funding, valued at up to $250,000"
+    deadline: null
+    deadline_text: "Applications for the 2027 fellows closed Oct 30, 2026. Annual, late October."
+    recurs: annual
+    url: https://www.hertzfoundation.org/hertz-fellowship/who-can-apply/
+    eligibility: {class_years: [senior, grad], majors: [engineering, science], min_gpa: null, citizenship: us_citizen_or_pr}
+    unlock: "Apply in fall 2028 (senior year) or 2029 for a PhD start. The page describes first- or second-year PhD students in fall 2027; confirm the rule for your cycle."
+    verified: 2026-12-01
+
+  - id: doe-csgf
+    name: DOE Computational Science Graduate Fellowship
+    sponsor: U.S. Department of Energy (administered by Krell Institute)
+    category: External
+    amount: "$45,000 annual stipend plus full tuition and fees, renewable up to 4 years"
+    deadline: null
+    deadline_text: "2027 application is open; deadline NOT STATED on the page read."
+    recurs: annual
+    url: https://krellinst.org/csgf
+    eligibility: {class_years: [senior, grad], majors: [], min_gpa: null, citizenship: us_citizen_or_pr}
+    unlock: "Senior year or first PhD year. Field fit for chemical engineering not confirmed (computational science focus)."
+    verified: 2026-12-01
+
+  - id: fulbright-us
+    name: Fulbright U.S. Student Program
+    sponsor: U.S. Department of State
+    category: External
+    amount: "NOT STATED on the page read"
+    deadline: null
+    deadline_text: "2027-28 cycle closed Oct 6, 2026. 2028-29 cycle launches spring 2027; deadline NOT STATED. Enrolled students apply through the U-M Fulbright adviser."
+    recurs: annual
+    url: https://us.fulbrightonline.org/
+    eligibility: {class_years: [senior, grad], majors: [], min_gpa: null, citizenship: us_citizen}
+    unlock: "Senior year (apply fall 2028 for 2029-30) or after your bachelor's."
+    verified: 2026-12-01
+
+  - id: truman
+    name: Truman Scholarship
+    sponsor: Harry S. Truman Scholarship Foundation
+    category: External
+    amount: "Up to $30,000"
+    deadline: null
+    deadline_text: "U-M nomination deadline for the current cycle was Nov 29, 2026 (juniors). National: early February."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/truman-scholarship.html
+    eligibility: {class_years: [junior], majors: [], min_gpa: null, citizenship: us_citizen, requires: [public_service_career]}
+    unlock: "Junior year (fall 2027). Public-service leadership focus."
+    verified: 2026-12-01
+
+  - id: churchill
+    name: Churchill Scholarship
+    sponsor: Winston Churchill Foundation of the United States
+    category: External
+    amount: "NOT STATED (funds one year of STEM graduate study at Cambridge)"
+    deadline: null
+    deadline_text: "U-M nomination: final Monday of September (2026 date passed). National: early November."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/churchill-scholarship.html
+    eligibility: {class_years: [senior], majors: [], min_gpa: 3.7, citizenship: us_citizen}
+    unlock: "Senior year (September 2028). Age 19-26; bachelor's required by enrollment."
+    verified: 2026-12-01
+
+  - id: gates-cambridge
+    name: Gates Cambridge Scholarship
+    sponsor: Gates Cambridge Trust
+    category: External
+    amount: "Full cost of attendance plus living stipend"
+    deadline: null
+    deadline_text: "US citizens: early October. U-M nomination not required."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/gates-cambridge-scholarship.html
+    eligibility: {class_years: [senior, grad], majors: [], min_gpa: 3.5, citizenship: null}
+    unlock: "Senior year (fall 2028). Master's or PhD at Cambridge."
+    verified: 2026-12-01
+
+  - id: marshall
+    name: Marshall Scholarship
+    sponsor: Marshall Aid Commemoration Commission
+    category: External
+    amount: "Full cost of attendance for 1-3 years of UK graduate study"
+    deadline: null
+    deadline_text: "U-M endorsement deadline was Aug 23, 2026; national: late September."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/marshall-scholarship.html
+    eligibility: {class_years: [senior, grad], majors: [], min_gpa: 3.7, citizenship: us_citizen}
+    unlock: "Summer 2028 (U-M endorsement) before senior year."
+    verified: 2026-12-01
+
+  - id: rhodes
+    name: Rhodes Scholarship
+    sponsor: Rhodes Trust
+    category: External
+    amount: "Fully funds 2-4 years of study at Oxford"
+    deadline: null
+    deadline_text: "U-M endorsement deadline was Aug 23, 2026; national: early October."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/rhodes-scholarship.html
+    eligibility: {class_years: [senior, grad], majors: [], min_gpa: 3.7, citizenship: us_citizen}
+    unlock: "Summer 2028 (U-M endorsement) before senior year."
+    verified: 2026-12-01
+
+  # ───────────── U-M internal ─────────────
+  - id: coe-continuing
+    name: College of Engineering Need- and Merit-Based and Industry-Sponsored Scholarships
+    sponsor: U-M College of Engineering Scholarship Office
+    category: U-M
+    amount: "NOT STATED"
+    deadline: null
+    deadline_text: "One application covers both. The 2026-27 application is closed; the 2027-28 window is NOT posted yet."
+    recurs: annual
+    url: https://scholarships.engin.umich.edu/continuing-student-scholarships/
+    eligibility: {class_years: [freshman, sophomore, junior, senior], majors: [engineering], min_gpa: null, citizenship: null, need: considered}
+    notes: "Need- and merit-based awards are announced in mid-August; industry-sponsored awards as funds arrive. Contact coe.scholarships@umich.edu."
+    verified: 2026-12-01
+
+  - id: che-departmental
+    name: ChemE Departmental Scholarships (Gibson, Goddin, Kempe, Patterson, TenBroeck, Wilkes, Williams, A.H. White)
+    sponsor: U-M Department of Chemical Engineering
+    category: U-M
+    amount: "NOT STATED"
+    deadline: null
+    deadline_text: "Winter term. Application emailed to the ChE undergrad list before spring break; mid-March deadline (exact 2027 date not published)."
+    recurs: annual
+    url: https://che.engin.umich.edu/undergraduate/student-resources/scholarships/
+    eligibility: {class_years: [sophomore, junior, senior], majors: [chemical engineering], min_gpa: null, citizenship: null, need: considered}
+    notes: "Open to ChE sophomores and above. Kempe (need-based; preference for biochemical concentration) uses the same application. Wilkes and Gibson weigh outside work. Goddin Prize goes to a junior."
+    verified: 2026-12-01
+
+  - id: che-sinnott
+    name: Maurice J. Sinnott Prize in Chemical Engineering
+    sponsor: U-M Department of Chemical Engineering
+    category: U-M
+    amount: "$2,000 plus a framed citation"
+    deadline: null
+    deadline_text: "NOT STATED separately; departmental winter-term cycle."
+    recurs: annual
+    url: https://che.engin.umich.edu/undergraduate/student-resources/scholarships/
+    eligibility: {class_years: [senior], majors: [chemical engineering], min_gpa: null, citizenship: null}
+    unlock: "Senior year (2028-29)."
+    verified: 2026-12-01
+
+  - id: wang-research
+    name: Wang Chu Chien-Wen Summer Research Awards
+    sponsor: U-M College of Engineering
+    category: U-M
+    amount: "NOT STATED"
+    deadline: null
+    deadline_text: "2026 application closed; 2027 date NOT STATED."
+    recurs: annual
+    url: https://scholarships.engin.umich.edu/featured/tonywang/
+    eligibility: {class_years: [sophomore, junior], majors: [engineering], min_gpa: null, citizenship: null, need: required}
+    notes: "Faculty-mentored summer research. Domestic students must show financial need through the FAFSA."
+    verified: 2026-12-01
+
+  - id: coe-experiential
+    name: CoE Experiential Participation Fund and Study Abroad Scholarships
+    sponsor: U-M College of Engineering
+    category: U-M
+    amount: "NOT STATED"
+    deadline: null
+    deadline_text: "Request-based, no deadline stated."
+    recurs: rolling
+    url: https://scholarships.engin.umich.edu/experiential-scholarships/
+    eligibility: {class_years: [freshman, sophomore, junior, senior], majors: [engineering], min_gpa: null, citizenship: null, need: considered}
+    notes: "Funding for conferences, special programs and U-M study abroad. Study abroad awards require financial need (FAFSA) and a U-M program."
+    verified: 2026-12-01
+
+  - id: um-study-abroad-aid
+    name: U-M Study Abroad Scholarships (Breen, Helen Curtis Davis, Ginns, Coleman, Stein, May)
+    sponsor: U-M Office of Financial Aid
+    category: U-M
+    amount: "NOT STATED"
+    deadline: 2027-02-15
+    deadline_text: "Awarded automatically from your aid application; update 'My Scholarship Profile' in Wolverine Access by Feb 15 for full consideration."
+    recurs: annual
+    url: https://finaid.umich.edu/types-aid/scholarships/study-abroad
+    eligibility: {class_years: [freshman, sophomore, junior, senior], majors: [], min_gpa: null, citizenship: null, need: required, requires: [study_abroad_plan]}
+    notes: "Most are need-based; the May endowment is not. Browse programs and funding in M-Compass."
+    verified: 2026-12-01
+
+  # ───────────── Organizations ─────────────
+  - id: swe-collegiate
+    name: SWE Collegiate and Graduate Scholarships (Society-Selected)
+    sponsor: Society of Women Engineers
+    category: Org
+    amount: "Varies by award; see the application page"
+    deadline: 2027-02-01
+    deadline_text: "Feb 1, 2027 (page does not label the cycle; matches its 2027-2028 tracks)."
+    recurs: annual
+    url: https://swe.org/apply-for-a-swe-scholarship/
+    eligibility: {class_years: [sophomore, junior, senior, grad], majors: [engineering], min_gpa: 3.0, citizenship: null, need: null}
+    notes: "One application covers all eligible Society-Selected scholarships. ABET-accredited program required; one recommendation letter. Membership requirement not stated on the page read."
+    verified: 2026-12-01
+
+  - id: dg-merit
+    name: Delta Gamma Foundation Merit-Based Undergraduate Scholarships
+    sponsor: Delta Gamma Foundation
+    category: Org
+    amount: "NOT STATED (list is in a linked Google Doc)"
+    deadline: 2027-03-01
+    deadline_text: "Open Dec 1; closes Mar 1 for 2027-28. Advisory Team Chair recommendation due Mar 15."
+    recurs: annual
+    url: https://www.deltagamma.org/foundation/individual-member-support/
+    eligibility: {class_years: [freshman, sophomore, junior, senior], majors: [], min_gpa: null, citizenship: null, need: null, requires: [delta_gamma_member]}
+    notes: "Some scholarships are restricted by chapter, region or field; many are open to any initiated member. Questions: scholarshipfellowship@deltagamma.org."
+    verified: 2026-12-01
+
+  - id: dg-need
+    name: Delta Gamma Foundation Sisters Helping Sisters (need-based)
+    sponsor: Delta Gamma Foundation
+    category: Org
+    amount: "NOT STATED"
+    deadline: 2027-04-01
+    deadline_text: "Rolling while funds last; applications close Apr 1."
+    recurs: rolling
+    url: https://www.deltagamma.org/foundation/individual-member-support/
+    eligibility: {class_years: [], majors: [], min_gpa: null, citizenship: null, need: required, requires: [delta_gamma_member]}
+    notes: "Collegiate members with proven financial need and student loan debt."
+    verified: 2026-12-01
+
+  - id: goldenkey-achievement
+    name: Golden Key Undergraduate Achievement Award
+    sponsor: Golden Key International Honour Society
+    category: Org
+    amount: "$1,000"
+    deadline: 2026-12-15
+    deadline_text: "Dec 15, 2026, 12:00 am GMT/UTC."
+    recurs: annual
+    url: https://scholarships.goldenkey.org/scholarship/undergraduate-achievement-award/
+    eligibility: {class_years: [freshman, sophomore, junior, senior], majors: [], min_gpa: null, citizenship: null, requires: [golden_key_member]}
+    notes: "Golden Key members only. Needs a recommendation letter and CV."
+    verified: 2026-12-01
+
+  - id: phikappaphi-abroad
+    name: Phi Kappa Phi Study Abroad Grant
+    sponsor: Phi Kappa Phi
+    category: Org
+    amount: "$1,000 (50 per year)"
+    deadline: 2027-03-15
+    deadline_text: "Mar 15, 2027; portal opens Dec 15, 2026. Program must begin May 1, 2027 to Jun 30, 2028."
+    recurs: annual
+    url: https://www.phikappaphi.org/grants-awards/study-abroad
+    eligibility: {class_years: [freshman, sophomore, junior, senior], majors: [], min_gpa: 3.75, citizenship: null}
+    notes: "Needs an active Phi Kappa Phi chapter at your school (not stated for U-M). Membership not required."
+    verified: 2026-12-01
+
+  - id: axs-jones
+    name: Priscilla (Carney) Jones Scholar
+    sponsor: Alpha Chi Sigma Educational Foundation
+    category: Org
+    amount: "$2,500"
+    deadline: null
+    deadline_text: "NOT STATED."
+    recurs: annual
+    url: https://alphachisigma.org/awards-scholarships/
+    eligibility: {class_years: [junior, senior], majors: [chemistry, chemical engineering], min_gpa: null, citizenship: null, need: considered, requires: [woman]}
+    unlock: "Junior year (2027-28)."
+    notes: "Page says 'chemistry or a chemistry-related science'; confirm that chemical engineering counts."
+    verified: 2026-12-01
+
+  - id: tbp-scholarship
+    name: Tau Beta Pi Scholarship
+    sponsor: Tau Beta Pi Association
+    category: Org
+    amount: "$2,000 (two semesters) or $1,000 (one semester); about 250 awarded"
+    deadline: null
+    deadline_text: "Annually Apr 1, 11:59 pm EDT, for full-time senior engineering students."
+    recurs: annual
+    url: https://www.tbp.org/scholarships.cfm
+    eligibility: {class_years: [junior], majors: [engineering], min_gpa: null, citizenship: null, requires: [tau_beta_pi_member]}
+    unlock: "Apply by Apr 1, 2028 for senior year 2028-29. Must be a Tau Beta Pi member or initiated by Jun 1."
+    verified: 2026-12-01
+
+  - id: tbp-fellowship
+    name: Tau Beta Pi Fellowship (graduate study)
+    sponsor: Tau Beta Pi Association
+    category: Org
+    amount: "Up to 32 fellowships of $10,000"
+    deadline: null
+    deadline_text: "Annually Feb 1, 11:59 pm EDT (year not stated). Letters due Feb 8."
+    recurs: annual
+    url: https://www.tbp.org/fellowships.cfm
+    eligibility: {class_years: [senior, grad], majors: [engineering], min_gpa: null, citizenship: null, requires: [tau_beta_pi_member]}
+    unlock: "Apply Feb 1, 2029 in the last year of your B.S."
+    verified: 2026-12-01
+
+  - id: ift-undergrad
+    name: IFT Feeding Tomorrow Undergraduate Academic Scholarships
+    sponsor: Institute of Food Technologists
+    category: Org
+    amount: "NOT STATED"
+    deadline: null
+    deadline_text: "Opens January 2027; prior cycle closed in March (year not stated)."
+    recurs: annual
+    url: https://www.ift.org/advance-your-career/students/scholarships/
+    eligibility: {class_years: [sophomore, junior, senior], majors: [], min_gpa: 3.0, citizenship: null, need: null, requires: [food_science_program_fit]}
+    notes: "Written for 'the science of food' majors in IFT-HERB approved programs. Chemical engineering is not named; confirm eligibility with IFT. Student membership shows commitment but is not strictly required."
+    verified: 2026-12-01
+
+  - id: spe-flexpack
+    name: SPE Foundation Flexible Packaging Division Scholarship
+    sponsor: SPE Foundation
+    category: Org
+    amount: "NOT STATED"
+    deadline: null
+    deadline_text: "2027-28 application 'will reopen in December'; deadline NOT STATED."
+    recurs: annual
+    url: https://www.4spe.org/Scholarships/
+    eligibility: {class_years: [sophomore, junior, senior], majors: [engineering, science, packaging], min_gpa: 3.0, citizenship: null, requires: [spe_member, packaging_experience]}
+    notes: "Preference to juniors and seniors with a 3.0+. Must document flexible-packaging experience; essay required; SPE student membership is free."
+    verified: 2026-12-01
+
+  - id: spe-ppa
+    name: SPE Foundation Plastics Pioneers Association Scholarship
+    sponsor: Plastics Pioneers Association (via SPE Foundation)
+    category: Org
+    amount: "As many as 19 scholarships of $3,000 per year"
+    deadline: null
+    deadline_text: "2027-28 cycle reopens in December; deadline NOT STATED."
+    recurs: annual
+    url: https://www.4spe.org/Scholarships/
+    eligibility: {class_years: [freshman, sophomore, junior, senior], majors: [chemical engineering, packaging, materials], min_gpa: null, citizenship: us_citizen, requires: [spe_member]}
+    notes: "Must be an American citizen (born or naturalized); SPE student membership required."
+    verified: 2026-12-01
+
+  - id: spe-hof
+    name: SPE Foundation Plastics Hall of Fame Scholarship
+    sponsor: SPE Foundation
+    category: Org
+    amount: "$5,000 each"
+    deadline: null
+    deadline_text: "2027-28 cycle reopens in December; deadline NOT STATED."
+    recurs: annual
+    url: https://www.4spe.org/Scholarships/
+    eligibility: {class_years: [freshman, sophomore, junior, senior, grad], majors: [], min_gpa: null, citizenship: null, requires: [plastics_industry_career_intent]}
+    notes: "For students intending plastics-industry careers; good academic standing."
+    verified: 2026-12-01
+
+  - id: aic-student
+    name: American Institute of Chemists Student Awards
+    sponsor: American Institute of Chemists
+    category: Org
+    amount: "NOT STATED"
+    deadline: null
+    deadline_text: "NOT STATED."
+    recurs: annual
+    url: https://www.theaic.org/awards_student_awards.html
+    eligibility: {class_years: [senior], majors: [chemistry, chemical engineering, biochemistry], min_gpa: null, citizenship: null}
+    unlock: "Senior year (2028-29). Candidates are nominated by faculty."
+    verified: 2026-12-01
+
+  # UNICO National (all: Mar 15, 2027; online app opened Nov 15). UNICO lists 14 sponsor states (CA CT DE FL IL MA MN MO NJ NY PA TN VA WI);
+  # Louisiana and Michigan are not on it, except the Alessio award (all 50 states). Ask UNICO about chapter sponsorship.
+  - id: unico-marconi
+    name: UNICO Guglielmo Marconi Engineering Scholarship
+    sponsor: UNICO Foundation
+    category: Org
+    amount: "$1,250"
+    deadline: 2027-03-15
+    deadline_text: "Mar 15, 2027."
+    recurs: annual
+    url: https://www.unico.org/scholarships
+    eligibility: {class_years: [freshman, sophomore, junior, senior], majors: [chemical engineering, engineering], min_gpa: 3.0, citizenship: us_citizen, requires: [italian_heritage, unico_state_or_chapter_sponsor]}
+    notes: "Chemical engineering is listed. Italian descent required. UNICO membership not required."
+    verified: 2026-12-01
+
+  - id: unico-tarte
+    name: UNICO Robert J. Tarte Scholarship for Italian Studies
+    sponsor: UNICO Foundation
+    category: Org
+    amount: "$1,000"
+    deadline: 2027-03-15
+    deadline_text: "Mar 15, 2027."
+    recurs: annual
+    url: https://www.unico.org/scholarships
+    eligibility: {class_years: [freshman, sophomore, junior, senior], majors: [], min_gpa: 3.0, citizenship: us_citizen, requires: [italian_major_or_minor, unico_state_or_chapter_sponsor]}
+    notes: "Needs a major or minor in Italian Studies or Italian language; open to all ethnicities."
+    verified: 2026-12-01
+
+  - id: unico-dimattio-celli
+    name: UNICO DiMattio Celli Family Study Abroad Scholarship
+    sponsor: UNICO Foundation
+    category: Org
+    amount: "Two scholarships of $1,250"
+    deadline: 2027-03-15
+    deadline_text: "Mar 15, 2027."
+    recurs: annual
+    url: https://www.unico.org/scholarships
+    eligibility: {class_years: [freshman, sophomore, junior, senior], majors: [], min_gpa: null, citizenship: us_citizen, requires: [italian_heritage, study_in_italy_plan, unico_state_or_chapter_sponsor]}
+    notes: "For study in Italy, credit-eligible. The page does not say whether past study abroad counts."
+    verified: 2026-12-01
+
+  - id: unico-alessio
+    name: UNICO Maria and Paolo Alessio Southern Italy Scholarship
+    sponsor: UNICO Foundation
+    category: Org
+    amount: "$2,500"
+    deadline: 2027-03-15
+    deadline_text: "Mar 15, 2027. Open to all 50 states."
+    recurs: annual
+    url: https://www.unico.org/scholarships
+    eligibility: {class_years: [freshman, sophomore, junior], majors: [], min_gpa: 2.7, citizenship: us_citizen, requires: [southern_italian_heritage]}
+    notes: "At least one parent originating from Abruzzo, Basilicata, Campania, Calabria, Latium, Molise, Puglia, Sardinia or Sicily."
+    verified: 2026-12-01
+
+  - id: unico-inserra
+    name: UNICO Inserra Scholarships
+    sponsor: UNICO Foundation
+    category: Org
+    amount: "Two scholarships of $2,500"
+    deadline: 2027-03-15
+    deadline_text: "Mar 15, 2027."
+    recurs: annual
+    url: https://www.unico.org/scholarships
+    eligibility: {class_years: [freshman, sophomore, junior, senior, grad], majors: [], min_gpa: 3.0, citizenship: us_citizen, requires: [italian_heritage, unico_state_or_chapter_sponsor]}
+    verified: 2026-12-01
+
+  - id: unico-torraco-science
+    name: UNICO Louise Torraco Memorial Scholarship for Science
+    sponsor: UNICO Foundation
+    category: Org
+    amount: "Two scholarships of $2,500"
+    deadline: 2027-03-15
+    deadline_text: "Mar 15, 2027."
+    recurs: annual
+    url: https://www.unico.org/scholarships
+    eligibility: {class_years: [freshman, sophomore, junior, senior], majors: [chemistry, science], min_gpa: 3.0, citizenship: us_citizen, requires: [unico_state_or_chapter_sponsor]}
+    notes: "Physical sciences including chemistry, or life sciences. Page does not mention engineering; confirm. Open to all ethnicities."
+    verified: 2026-12-01
+
+  - id: unico-torraco-general
+    name: UNICO Ralph J. Torraco Scholarship
+    sponsor: UNICO Foundation
+    category: Org
+    amount: "Two scholarships of $2,500"
+    deadline: 2027-03-15
+    deadline_text: "Mar 15, 2027."
+    recurs: annual
+    url: https://www.unico.org/scholarships
+    eligibility: {class_years: [freshman, sophomore, junior, senior, grad], majors: [], min_gpa: 3.0, citizenship: us_citizen, requires: [unico_state_or_chapter_sponsor]}
+    notes: "Open to all ethnicities."
+    verified: 2026-12-01
+
+  # ───────────── Louisiana ─────────────
+  - id: tops
+    name: TOPS (Taylor Opportunity Program for Students)
+    sponsor: Louisiana Office of Student Financial Assistance (LOSFA)
+    category: Louisiana
+    amount: "NOT STATED on the page read"
+    deadline: null
+    deadline_text: "NOT STATED."
+    recurs: annual
+    url: https://losfa.laregents.edu/tops/
+    eligibility: {class_years: [], majors: [], min_gpa: null, citizenship: us_citizen_or_pr, requires: [louisiana_institution]}
+    notes: "The page describes TOPS for Louisiana public colleges, LCTCS schools, approved proprietary schools and LAICU members. No out-of-state schools are listed. Confirm with LOSFA whether any provision applies to you."
+    verified: 2026-12-01
+
+  - id: rockefeller
+    name: Rockefeller State Wildlife Scholarship
+    sponsor: LOSFA
+    category: Louisiana
+    amount: "$2,000 annually"
+    deadline: null
+    deadline_text: "2026-27 deadline was Aug 31, 2026 (passed)."
+    recurs: annual
+    url: https://losfa.laregents.edu/paying-for-college/scholarships-grants/rockefeller/
+    eligibility: {class_years: [], majors: [forestry, wildlife, marine science], min_gpa: 2.5, citizenship: null, requires: [louisiana_institution]}
+    notes: "Louisiana public colleges; forestry, wildlife or marine science majors."
+    verified: 2026-12-01
+
+  # ───────────── Not applicable (kept so the daily job can re-check them) ─────────────
+  - id: 1931e
+    name: Class of 1931E Scholarships
+    sponsor: U-M College of Engineering
+    category: U-M
+    amount: "2026-27: $12,000 in-state, $30,000 out-of-state"
+    deadline: null
+    deadline_text: "2027-28 application opens January 2027 for entering freshmen only."
+    recurs: annual
+    url: https://scholarships.engin.umich.edu/featured/class-1931e-scholarships/
+    eligibility: {class_years: [freshman], majors: [engineering], min_gpa: 3.5, citizenship: us_citizen_or_pr}
+    verified: 2026-12-01
+
+  - id: beckman
+    name: Beckman Scholars Program (U-M)
+    sponsor: Arnold and Mabel Beckman Foundation
+    category: U-M
+    amount: "$18,200 student stipend plus $2,800 supplies/travel"
+    deadline: null
+    deadline_text: "Program paused by U-M; no campus application."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/beckman-scholars-program.html
+    eligibility: {class_years: [], majors: [chemistry, biochemistry], min_gpa: null, citizenship: us_citizen_or_pr, requires: [transfer_student]}
+    verified: 2026-12-01
+
+  - id: cls
+    name: Critical Language Scholarship
+    sponsor: U.S. Department of State
+    category: External
+    amount: "NOT STATED"
+    deadline: null
+    deadline_text: "2027 cycle closed Nov 17, 2026. Italian is not among the CLS languages."
+    recurs: annual
+    url: https://clscholarship.org/languages
+    eligibility: {class_years: [freshman, sophomore, junior, senior, grad], majors: [], min_gpa: null, citizenship: us_citizen, requires: [cls_language_study]}
+    verified: 2026-12-01
+
+  # ───────────── Added in the gap-filling pass (2026-12-01) ─────────────
+  - id: urop-eng-summer
+    name: UROP Engineering Summer Research Fellowship
+    sponsor: U-M UROP (Undergraduate Research Opportunity Program)
+    category: U-M
+    amount: "$3,000 to $6,000 stipend for full-time participation"
+    deadline: 2027-02-08
+    deadline_text: "Application opens Dec 7, 2026; deadline Feb 8, 2027; recommendation due Feb 22; notifications begin Mar 5. Fellowship runs Jun 1 to Aug 6, 2027."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/urop/prospective-students/summer-programs/engineering-summer-research-fellowship.html
+    eligibility: {class_years: [freshman, sophomore, junior], majors: [engineering], min_gpa: null, citizenship: null, need: null}
+    notes: "Full-time summer research. Open to current U-M undergraduates who will not have graduated before the program (eligibility section was collapsed on the page; confirm). Contact urop.info@umich.edu."
+    verified: 2026-12-01
+
+  - id: urop-discovery
+    name: UROP Summer Undergraduate Research Discovery Grant
+    sponsor: U-M UROP
+    category: U-M
+    amount: "$2,000 (8-10 weeks, about 10-15 hours per week)"
+    deadline: 2027-03-19
+    deadline_text: "Applications open Feb 1, 2027 and close Mar 19, 2027; mentor letters due Mar 29, 2027."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/urop/undergraduate-research-funding/summer-undergraduate-research-discovery-grant.html
+    eligibility: {class_years: [sophomore, junior, senior], majors: [], min_gpa: null, citizenship: us_citizen, need: null, requires: [research_mentor]}
+    notes: "For a project you already do with a U-M research mentor (e.g. your lab). Cannot also be in a UROP summer fellowship or other structured U-M summer program. One grant per student. Parts of the page still show 2026 dates; the 2027 dates above are the ones it states for summer 2027."
+    verified: 2026-12-01
+
+  - id: rll-study-abroad
+    name: RLL (Romance Languages) Study Abroad Scholarships
+    sponsor: U-M Department of Romance Languages and Literatures
+    category: U-M
+    amount: "$500 to $3,000"
+    deadline: 2027-02-12
+    deadline_text: "Spring/summer programs: Jan 1 through the second Friday in February (Feb 12, 2027, computed). Fall/academic-year programs: Jan 1 through the second Friday in March (Mar 12, 2027, computed). Winter-term programs: Aug 1 to mid-October."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/rll/undergraduates/scholarships/study-abroad-funding.html
+    eligibility: {class_years: [], majors: [], min_gpa: null, citizenship: null, need: considered, requires: [study_abroad_plan, italian_major_or_minor]}
+    notes: "Most funding is limited to or prefers declared majors or minors in a Romance language, CGIS programs, and programs taught in a Romance language. Includes the Ernst Pulgram Italian Study Abroad and Vincenti scholarships. Not available to students already abroad."
+    verified: 2026-12-01
+
+  - id: rll-kozma
+    name: Jan Kozma Italian Summer Travel Scholarship
+    sponsor: U-M Department of Romance Languages and Literatures
+    category: U-M
+    amount: "$5,000 to $9,000"
+    deadline: null
+    deadline_text: "Application window Dec 1 through the second Friday in March; decisions mid-April."
+    recurs: annual
+    url: https://prod.lsa.umich.edu/rll/undergraduates/scholarships/Jan-Kozma.html
+    eligibility: {class_years: [junior], majors: [], min_gpa: 3.7, citizenship: null, need: null, requires: [italian_major_declared]}
+    unlock: "Apply as a rising senior (window Dec 2027 to Mar 2028). Needs a declared Italian major, or RLL major with Italian, and a 3.7 GPA in Italian courses above the 300 level. A minor does not qualify."
+    notes: "Summer travel to Sicily, Naples, Rome, Florence and Venice; 500-word personal statement in Italian."
+    verified: 2026-12-01
+
+  - id: aiche-mcketta
+    name: AIChE John J. McKetta Undergraduate Scholarship
+    sponsor: AIChE
+    category: Org
+    amount: "$5,000 and a certificate"
+    deadline: null
+    deadline_text: "Annually Jun 15 (the page lists Jun 15, 2026; 2027 date not posted yet)."
+    recurs: annual
+    url: https://www.aiche.org/community/awards/john-j-mcketta-undergraduate-scholarship
+    eligibility: {class_years: [sophomore, junior], majors: [chemical engineering], min_gpa: 3.0, citizenship: null, need: null, requires: [aiche_member, chapter_advisor_nomination]}
+    notes: "For students entering their third or final year, planning a career in the chemical process industries. AIChE student member; ABET-accredited school; nominated by the student chapter advisor; two recommendation letters and a 750-word essay. Awardees notified by Oct 1."
+    verified: 2026-12-01
+
+  - id: aiche-othmer
+    name: AIChE Donald F. and Mildred Topp Othmer Scholarship Awards
+    sponsor: AIChE
+    category: Org
+    amount: "$1,000 and a certificate (15 awarded per year)"
+    deadline: null
+    deadline_text: "Annually Jun 15 (the page lists Jun 15, 2026)."
+    recurs: annual
+    url: https://www.aiche.org/community/awards/donald-f-mildred-topp-othmer-scholarship-awards
+    eligibility: {class_years: [junior], majors: [chemical engineering], min_gpa: null, citizenship: null, requires: [aiche_member, chapter_advisor_nomination]}
+    unlock: "Junior standing in chemical engineering (about 50% of degree complete). The page's year wording is unclear; recheck before June 2028."
+    notes: "Nomination by the AIChE student chapter advisor; academic record and chapter involvement."
+    verified: 2026-12-01
+
+  - id: aiche-mac
+    name: AIChE Minority Affairs Community (MAC) Scholarship Awards for College Students
+    sponsor: AIChE Minority Affairs Community
+    category: Org
+    amount: "$1,000 per year, renewable; top applicant named Collins Scholar (adds conference attendance and up to $500 travel)"
+    deadline: null
+    deadline_text: "Annually Jun 15 (the page lists Jun 15, 2026)."
+    recurs: annual
+    url: https://www.aiche.org/community/awards/minority-affairs-communitys-minority-scholarship-awards-college-students
+    eligibility: {class_years: [freshman, sophomore, junior, senior], majors: [chemical engineering], min_gpa: null, citizenship: null, requires: [aiche_mac_member]}
+    notes: "Funded by the Brown Endowment for the Education of Underrepresented Chemical Engineers. Requires membership in the AIChE MAC community and service toward AIChE's IDEAL statement."
+    verified: 2026-12-01

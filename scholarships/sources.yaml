@@ -1,0 +1,85 @@
+# sources.yaml: every official page the scholarships came from, plus pages that could not be read.
+# The daily job (once approved) hashes each `index` page and queues newly linked awards as "Needs review".
+# No scraping of Scholarships.com, Fastweb, Niche or similar (their terms forbid it).
+#
+# status: read      = page loaded and facts were taken from it on `checked`
+#         partial   = loaded, but amounts/deadlines for individual awards were not on it
+#         blocked   = HTTP 403 / JavaScript-only / would not load for automated fetches (needs a person or a different route)
+#         not_found = 404, DNS failure or no official page located
+# role:   award = individual award page; index = a list page the daily job should watch for new awards
+checked: 2026-12-01
+
+sources:
+  # ───────────── External ─────────────
+  - {name: "U-M ONSF, current undergraduates", url: "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research.html", role: index, status: read, category: External}
+  - {name: "U-M ONSF, future graduate / career", url: "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience.html", role: index, status: read, category: External}
+  - {name: "U-M ONSF, additional opportunities", url: "https://prod.lsa.umich.edu/onsf/scholarships/additional-opportunities.html", role: index, status: read, category: External}
+  - {name: "Goldwater Foundation", url: "https://goldwaterscholarship.gov/", role: award, status: read}
+  - {name: "Gilman deadlines", url: "https://www.gilmanscholarship.org/applicants/deadlines-and-timeline/", role: award, status: read}
+  - {name: "Boren Awards", url: "https://www.borenawards.org/", role: award, status: read}
+  - {name: "Udall Foundation important dates", url: "https://www.udall.gov/OurPrograms/Scholarship/ImportantDates", role: award, status: read}
+  - {name: "Astronaut Scholarship Foundation", url: "https://www.astronautscholarship.org/programs/astronaut-scholar-award/", role: award, status: read}
+  - {name: "Fulbright U.S. Student", url: "https://us.fulbrightonline.org/", role: award, status: read}
+  - {name: "Hertz Foundation", url: "https://www.hertzfoundation.org/hertz-fellowship/who-can-apply/", role: award, status: read}
+  - {name: "DOE CSGF (Krell)", url: "https://krellinst.org/csgf", role: award, status: partial, note: deadline not on page}
+  - {name: "Critical Language Scholarship", url: "https://clscholarship.org/languages", role: award, status: read}
+  - {name: "Collegiate Inventors Competition", url: "https://www.invent.org/collegiate", role: award, status: read}
+  - {name: "Brower Youth Awards", url: "https://www.broweryouthawards.org/programs/brower-youth-awards/", role: award, status: partial, note: no application dates}
+  - {name: "Hult Prize", url: "https://www.hultprize.org/competition", role: award, status: partial, note: "no eligibility or deadlines on pages read; not added"}
+  - {name: "NSF GRFP", url: "https://www.nsf.gov/funding/opportunities/grfp", role: award, status: not_found, note: "404 on 2026-12-01; facts taken from ONSF"}
+  - {name: "NDSEG", url: "https://ndseg.sysplan.com", role: award, status: not_found, note: "DNS failure on 2026-12-01; not added"}
+  - {name: "Foundation for Food and Agriculture Research", url: "https://ffar.org/fellowships/", role: award, status: not_found, note: "redirect ended in 404"}
+
+  # ───────────── U-M ─────────────
+  - {name: "CoE scholarships, continuing students", url: "https://scholarships.engin.umich.edu/continuing-student-scholarships/", role: index, status: read, category: U-M}
+  - {name: "CoE scholarships, featured awards", url: "https://scholarships.engin.umich.edu/featured/", role: index, status: read, category: U-M}
+  - {name: "CoE scholarships, major national awards", url: "https://scholarships.engin.umich.edu/featured/major-national-scholarships/", role: index, status: read, category: U-M}
+  - {name: "CoE scholarships, experiential", url: "https://scholarships.engin.umich.edu/experiential-scholarships/", role: award, status: read}
+  - {name: "Class of 1931E", url: "https://scholarships.engin.umich.edu/featured/class-1931e-scholarships/", role: award, status: read}
+  - {name: "Wang Chu Chien-Wen Summer Research", url: "https://scholarships.engin.umich.edu/featured/tonywang/", role: award, status: read}
+  - {name: "ChemE department scholarships", url: "https://che.engin.umich.edu/undergraduate/student-resources/scholarships/", role: index, status: read, category: U-M}
+  - {name: "U-M Financial Aid, undergraduate scholarships", url: "https://finaid.umich.edu/types-aid/scholarships/undergraduate", role: index, status: read, category: U-M, note: "its 'scholarships requiring a separate application' list is JavaScript-loaded and was not visible"}
+  - {name: "U-M Financial Aid, study abroad", url: "https://finaid.umich.edu/types-aid/scholarships/study-abroad", role: index, status: read, category: U-M}
+  - {name: "Engineering Honors, scholarships", url: "https://honors.engin.umich.edu/scholarships/", role: index, status: read, note: "links only; no awards of its own"}
+  - {name: "LSA Romance Languages (Italian) awards", url: "https://lsa.umich.edu/romlang", role: index, status: read, note: "403 on lsa.umich.edu; read via prod.lsa.umich.edu/rll: RLL study abroad, Kozma and international internship awards"}
+  - {name: "Center for Entrepreneurship (Zell Lurie)", url: "https://zli.umich.edu/", role: index, status: partial, note: "homepage loads but /grants and /students/lead/scholarships are 404; only a 2024 Dare to Dream recipient post was read. Current grant and scholarship pages not located; in review_queue"}
+  - {name: "Weiser Center", url: "https://weiser.umich.edu", role: index, status: not_found, note: "DNS failure; find the current Weiser Center URL"}
+  - {name: "U-M Global Engagement / M-Compass funding", url: "https://finaid.umich.edu/types-aid/scholarships/study-abroad", role: index, status: partial, note: "M-Compass funding search is a logged-in app; abroad.umich.edu did not resolve"}
+  - {name: "UROP summer programs and funding", url: "https://prod.lsa.umich.edu/urop/prospective-students/summer-programs/engineering-summer-research-fellowship.html", role: index, status: read, category: U-M, note: "lsa.umich.edu is 403 but prod.lsa.umich.edu/urop works. Engineering Summer Research Fellowship and Discovery Grant added"}
+  - {name: "UROP Discovery Grant", url: "https://prod.lsa.umich.edu/urop/undergraduate-research-funding/summer-undergraduate-research-discovery-grant.html", role: award, status: read}
+  - {name: "RLL study abroad funding", url: "https://prod.lsa.umich.edu/rll/undergraduates/scholarships/study-abroad-funding.html", role: index, status: read, category: U-M}
+  - {name: "RLL Jan Kozma Italian Summer Travel Scholarship", url: "https://prod.lsa.umich.edu/rll/undergraduates/scholarships/Jan-Kozma.html", role: award, status: read}
+  - {name: "U-M International Institute funding", url: "https://ii.umich.edu/ii/funding.html", role: index, status: blocked, note: "HTTP 403 (lists Gilman/Boren/CLS/FLAS/Fulbright support)"}
+  - {name: "CEW+ funding", url: "https://www.cew.umich.edu/funding/", role: index, status: not_read}
+  - {name: "U-M Alumni Association scholarships", url: "https://alumni.umich.edu/lead-scholars-program/", role: index, status: not_read}
+
+  # ───────────── Louisiana ─────────────
+  - {name: "LOSFA scholarships and grants", url: "https://losfa.laregents.edu/paying-for-college/scholarships-grants/", role: index, status: read, category: Louisiana}
+  - {name: "LOSFA scholarship search (third-party listings)", url: "https://losfa.laregents.edu/paying-for-college/scholarships-grants/other-scholarships/", role: index, status: read, category: Louisiana, note: "sponsor pages not verified; entries go to review_queue"}
+  - {name: "TOPS", url: "https://losfa.laregents.edu/tops/", role: award, status: read}
+  - {name: "Community Foundation of Southwest Louisiana, scholarships", url: "https://www.foundationswla.org/scholarships", role: index, status: read, category: Louisiana, note: "all seven listed scholarships (AMERISAFE, Cherry Ridge Friends, Gwen Higgins English, Kyle Broussard, Millard Morris, Oneida Barton, Boisture) are for high school seniors at named schools or parishes; none apply to a college sophomore. Watch the index for new funds"}
+  - {name: "Knights of Columbus scholarships (Supreme Council)", url: "https://www.kofc.org/en/scholarships", role: index, status: blocked, note: "JavaScript-only. NOTE: kofcnl.org is Newfoundland and Labrador, not Louisiana; Louisiana State Council site not found. A third-party summary says Pro Deo et Pro Patria is for entering freshmen at Catholic colleges (unverified)"}
+  - {name: "Catholic Diocese of Lake Charles", url: "", role: index, status: not_found, note: "official URL not located"}
+  - {name: "Saint Louis Catholic High School alumni awards", url: "", role: index, status: not_found, note: "official URL not located; ask the school office"}
+  - {name: "Calcasieu / Lake Charles civic groups (Rotary, Kiwanis, Lions, Chamber, SWLA EDA, plant employers)", url: "", role: index, status: not_found, note: "no official pages located yet; candidates for a refresh-research pass"}
+
+  # ───────────── Organizations ─────────────
+  - {name: "SWE scholarships", url: "https://swe.org/apply-for-a-swe-scholarship/", role: index, status: read, category: Org, note: "only the first six Society-Selected awards were visible"}
+  - {name: "Delta Gamma Foundation, individual support", url: "https://www.deltagamma.org/foundation/individual-member-support/", role: index, status: read, category: Org}
+  - {name: "UNICO National scholarships", url: "https://www.unico.org/scholarships", role: index, status: read, category: Org}
+  - {name: "IFT scholarships", url: "https://www.ift.org/advance-your-career/students/scholarships/", role: index, status: read, category: Org}
+  - {name: "SPE Foundation scholarships", url: "https://www.4spe.org/Scholarships/", role: index, status: read, category: Org}
+  - {name: "Tau Beta Pi scholarships", url: "https://www.tbp.org/scholarships.cfm", role: index, status: read, category: Org}
+  - {name: "Tau Beta Pi fellowships", url: "https://www.tbp.org/fellowships.cfm", role: award, status: read}
+  - {name: "Alpha Chi Sigma awards and scholarships", url: "https://alphachisigma.org/awards-scholarships/", role: index, status: read, category: Org, note: "Dunlap (Rose-Hulman) and Cooper (Tennessee) are school-specific; Mathews is a loan for chapter members"}
+  - {name: "American Institute of Chemists", url: "https://www.theaic.org/awards_student_awards.html", role: award, status: read}
+  - {name: "Phi Kappa Phi study abroad grants", url: "https://www.phikappaphi.org/grants-awards/study-abroad", role: award, status: read}
+  - {name: "Golden Key scholarships", url: "https://scholarships.goldenkey.org/", role: index, status: read, category: Org}
+  - {name: "Phi Eta Sigma", url: "https://www.phietasigma.org/scholarships", role: award, status: partial, note: "members-only portal; amounts and deadlines not public; not added"}
+  - {name: "Omega Chi Epsilon", url: "https://www.omegachiepsilon.org/", role: index, status: read, note: "no student scholarship program on the site; it funds AIChE student awards"}
+  - {name: "AIChE student awards and competitions", url: "https://www.aiche.org/community/awards/student-awards-%26-competitions?title=scholarship", role: index, status: read, category: Org, note: "lists Othmer, McKetta and MAC scholarships (all read). www.aiche.org/awards is a winners list. Othmer Sophomore Academic Excellence Award, cited by third parties, is not on AIChE pages"}
+  - {name: "ACS undergraduate scholarship (successor to ACS Scholars)", url: "https://www.acs.org/education/acs-undergraduate-scholarship.html", role: award, status: blocked, note: "acs.org shows a bot-check CAPTCHA to automated browsers; not bypassed. Check by hand. In review_queue"}
+  - {name: "National Italian American Foundation scholarships", url: "https://www.niaf.org/programs/scholarships/", role: index, status: blocked, note: "page never finished rendering in the browser pane after several tries; unread. In review_queue"}
+  - {name: "Sons of Italy Foundation / OSIA", url: "https://www.osia.org/", role: index, status: not_found, note: "TLS certificate mismatch; sonsofitalyfoundation.org did not resolve"}
+  - {name: "Institute of Packaging Professionals", url: "", role: index, status: not_found, note: "official site not identified"}
+  - {name: "Phi Beta Kappa", url: "https://www.phibetakappa.org/", role: index, status: not_found, note: "connection refused"}
