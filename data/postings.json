@@ -1,6 +1,33 @@
 {
- "updated": "2026-11-30T18:21-05:00",
+ "updated": "2026-12-02T02:55-05:00",
  "postings": [
+  {
+   "id": "AbbVie::3743990017174976",
+   "job_id": "3743990017174976",
+   "first_seen": "2026-12-02",
+   "company": "AbbVie",
+   "title": "2027 AIMS BioARD Intern",
+   "industry": "pharma",
+   "location": "North Chicago, IL",
+   "remote": false,
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017174976-2027-aims-bioard-intern",
+   "posted": "2026-12-02",
+   "term": "Summer 2027",
+   "eligibility_flag": "unclear",
+   "priority": "",
+   "source": "smartrecruiters",
+   "feed": "AbbVie",
+   "matched": [
+    "R&D",
+    "research",
+    "product development",
+    "analytical",
+    "CMC"
+   ],
+   "score": 6,
+   "last_seen": "2026-12-02",
+   "status": "open"
+  },
   {
    "id": "Takeda::R0193790",
    "job_id": "R0193790",
@@ -3343,7 +3370,7 @@
     "chemical engineering"
    ],
    "score": 6,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "open",
    "priority": ""
   },
@@ -3462,7 +3489,7 @@
     "CMC"
    ],
    "score": 4,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "open",
    "priority": ""
   },
@@ -3557,7 +3584,7 @@
     "analytical"
    ],
    "score": 3,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "open",
    "priority": ""
   },
@@ -3583,7 +3610,7 @@
     "bioprocess"
    ],
    "score": 3,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "open",
    "priority": ""
   },
@@ -3699,7 +3726,7 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "status": "open",
    "priority": ""
   },
