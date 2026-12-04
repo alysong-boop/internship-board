@@ -1,19 +1,26 @@
 {
  "config_hash": "edaac5290fdf",
  "items": {
-  "AbbVie::3743990017196804": {
-   "company": "AbbVie",
-   "title": "2027 AIMS Biologics Analytical Research & Development Intern",
-   "location": "North Chicago, IL",
-   "reason": "PhD-only",
-   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017196804-2027-aims-biologics-analytical-research-development-intern"
-  },
-  "AbbVie::3743990017196926": {
+  "AbbVie::3743990017253486": {
    "company": "AbbVie",
    "title": "2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern",
    "location": "North Chicago, IL",
    "reason": "PhD-only",
-   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017196926-2027-biocmc-chemistry-manufacturing-and-control-developability-intern"
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017253486-2027-biocmc-chemistry-manufacturing-and-control-developability-intern"
+  },
+  "AbbVie::3743990017250267": {
+   "company": "AbbVie",
+   "title": "2027 Biologics Analytical Research & Development Intern",
+   "location": "North Chicago, IL",
+   "reason": "PhD-only",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017250267-2027-biologics-analytical-research-development-intern"
+  },
+  "AbbVie::3743990017248506": {
+   "company": "AbbVie",
+   "title": "2027 mRNA Process Development Intern",
+   "location": "North Chicago, IL",
+   "reason": "PhD-only",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017248506-2027-mrna-process-development-intern"
   },
   "AbbVie::3743990017189496": {
    "company": "AbbVie",
@@ -91,6 +98,13 @@
    "location": "Emeryville, California",
    "reason": "excluded word in title: software",
    "url": "https://job-boards.greenhouse.io/ginkgobioworks/jobs/5033167007"
+  },
+  "Environmental Defense Fund::aa04f716-ba64-4c51-98d2-011762d2b46a": {
+   "company": "Environmental Defense Fund",
+   "title": "Flood Resilience Intern",
+   "location": "New Orleans, LA; Remote in USA",
+   "reason": "no R&D keywords",
+   "url": "https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801"
   }
  }
 }
