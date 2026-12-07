@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-06T13:42-05:00",
+ "updated": "2026-12-07T18:47-05:00",
  "postings": [
+  {
+   "id": "AbbVie::3743990017292445",
+   "job_id": "3743990017292445",
+   "first_seen": "2026-12-07",
+   "company": "AbbVie",
+   "title": "2027 RDQA External Partner Oversight Intern",
+   "industry": "pharma",
+   "location": "North Chicago, IL",
+   "remote": false,
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017292445-2027-rdqa-external-partner-oversight-intern",
+   "posted": "2026-12-07",
+   "term": "Summer 2027",
+   "eligibility_flag": "seniors only",
+   "priority": "",
+   "source": "smartrecruiters",
+   "feed": "AbbVie",
+   "matched": [
+    "R&D",
+    "analytical"
+   ],
+   "score": 1,
+   "last_seen": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "id": "AbbVie::3743990017283554",
+   "job_id": "3743990017283554",
+   "first_seen": "2026-12-07",
+   "company": "AbbVie",
+   "title": "2027 Human Factors Center of Excellence Intern",
+   "industry": "pharma",
+   "location": "North Chicago, IL",
+   "remote": false,
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017283554-2027-human-factors-center-of-excellence-intern",
+   "posted": "2026-12-07",
+   "term": "Summer 2027",
+   "eligibility_flag": "seniors only",
+   "priority": "",
+   "source": "smartrecruiters",
+   "feed": "AbbVie",
+   "matched": [
+    "research",
+    "product development"
+   ],
+   "score": 1,
+   "last_seen": "2026-12-07",
+   "status": "open"
+  },
   {
    "id": "AbbVie::3743990017174976",
    "job_id": "3743990017174976",
@@ -3370,7 +3418,7 @@
     "chemical engineering"
    ],
    "score": 6,
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "status": "open",
    "priority": ""
   },
@@ -3489,7 +3537,7 @@
     "CMC"
    ],
    "score": 4,
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "status": "open",
    "priority": ""
   },
@@ -3584,7 +3632,7 @@
     "analytical"
    ],
    "score": 3,
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "status": "open",
    "priority": ""
   },
@@ -3610,7 +3658,7 @@
     "bioprocess"
    ],
    "score": 3,
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "status": "open",
    "priority": ""
   },
@@ -3726,7 +3774,7 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "status": "open",
    "priority": ""
   },
