@@ -1,6 +1,34 @@
 {
  "config_hash": "edaac5290fdf",
  "items": {
+  "AbbVie::3743990017319524": {
+   "company": "AbbVie",
+   "title": "2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
+   "location": "North Chicago, IL",
+   "reason": "no R&D keywords",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319524-2027-global-patient-safety-advanced-capabilities-ai-acceleration-intern"
+  },
+  "AbbVie::3743990017319561": {
+   "company": "AbbVie",
+   "title": "2027 RDQA AI Tools Intern",
+   "location": "North Chicago, IL",
+   "reason": "no R&D keywords",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319561-2027-rdqa-ai-tools-intern"
+  },
+  "AbbVie::3743990017319566": {
+   "company": "AbbVie",
+   "title": "2027 Clinical Supply Project Management Intern",
+   "location": "North Chicago, IL",
+   "reason": "no R&D keywords",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017319566-2027-clinical-supply-project-management-intern"
+  },
+  "AbbVie::3743990017317856": {
+   "company": "AbbVie",
+   "title": "2027 Global Knowledge Management & Digital Collaboration Intern",
+   "location": "North Chicago, IL",
+   "reason": "no R&D keywords",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017317856-2027-global-knowledge-management-digital-collaboration-intern"
+  },
   "AbbVie::3743990017288726": {
    "company": "AbbVie",
    "title": "2027 Customer Solutions Specialist (CSS) Intern",
@@ -140,6 +168,13 @@
    "location": "Overland Park, KS",
    "reason": "no R&D keywords",
    "url": "https://jobs.colgate.com/job/Overland-Park-Digital-Product-Management-Intern-KS-66062/1433024300/?ats=successfactors"
+  },
+  "Nestlé::35f2c989-1d86-4986-be67-77d0282e5c50": {
+   "company": "Nestlé",
+   "title": "Ecommerce Intern",
+   "location": "NYC",
+   "reason": "not US",
+   "url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors"
   }
  }
 }

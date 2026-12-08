@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-07T18:47-05:00",
+ "updated": "2026-12-08T16:55-05:00",
  "postings": [
+  {
+   "id": "AbbVie::3743990017314926",
+   "job_id": "3743990017314926",
+   "first_seen": "2026-12-08",
+   "company": "AbbVie",
+   "title": "2027 Medical Device & Combination Product Quality Intern",
+   "industry": "pharma",
+   "location": "North Chicago, IL",
+   "remote": false,
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017314926-2027-medical-device-combination-product-quality-intern",
+   "posted": "2026-12-08",
+   "term": "Summer 2027",
+   "eligibility_flag": "seniors only",
+   "priority": "",
+   "source": "smartrecruiters",
+   "feed": "AbbVie",
+   "matched": [
+    "R&D",
+    "research",
+    "product development"
+   ],
+   "score": 2,
+   "last_seen": "2026-12-08",
+   "status": "open"
+  },
+  {
+   "id": "AbbVie::3743990017318196",
+   "job_id": "3743990017318196",
+   "first_seen": "2026-12-08",
+   "company": "AbbVie",
+   "title": "2027 Audit & Inspection Intern",
+   "industry": "pharma",
+   "location": "North Chicago, IL",
+   "remote": false,
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017318196-2027-audit-inspection-intern",
+   "posted": "2026-12-08",
+   "term": "Summer 2027",
+   "eligibility_flag": "seniors only",
+   "priority": "",
+   "source": "smartrecruiters",
+   "feed": "AbbVie",
+   "matched": [
+    "R&D",
+    "research"
+   ],
+   "score": 1,
+   "last_seen": "2026-12-08",
+   "status": "open"
+  },
   {
    "id": "AbbVie::3743990017292445",
    "job_id": "3743990017292445",
@@ -22,7 +71,7 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "status": "open"
   },
   {
@@ -46,7 +95,7 @@
     "product development"
    ],
    "score": 1,
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "status": "open"
   },
   {
@@ -3418,7 +3467,7 @@
     "chemical engineering"
    ],
    "score": 6,
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "status": "open",
    "priority": ""
   },
@@ -3537,7 +3586,7 @@
     "CMC"
    ],
    "score": 4,
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "status": "open",
    "priority": ""
   },
@@ -3632,7 +3681,7 @@
     "analytical"
    ],
    "score": 3,
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "status": "open",
    "priority": ""
   },
@@ -3658,7 +3707,7 @@
     "bioprocess"
    ],
    "score": 3,
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "status": "open",
    "priority": ""
   },
@@ -3774,7 +3823,7 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "status": "open",
    "priority": ""
   },
