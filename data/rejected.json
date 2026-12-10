@@ -1,6 +1,13 @@
 {
  "config_hash": "edaac5290fdf",
  "items": {
+  "Johnson & Johnson (Innovative Medicine)::R-108433": {
+   "company": "Johnson & Johnson (Innovative Medicine)",
+   "title": "Evidence Generation Centre Intern",
+   "location": "Toronto, Ontario, Canada",
+   "reason": "not US",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Toronto-Ontario-Canada/Evidence-Generation-Centre-Intern_R-108433"
+  },
   "AbbVie::3743990017319524": {
    "company": "AbbVie",
    "title": "2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
@@ -175,6 +182,13 @@
    "location": "NYC",
    "reason": "not US",
    "url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors"
+  },
+  "Post Holdings::3f20ccc1-67d1-495b-8542-c3d6aa2307a3": {
+   "company": "Post Holdings",
+   "title": "Applied Analytics Intern",
+   "location": "St. Louis, MO",
+   "reason": "no R&D keywords",
+   "url": "https://jobs.postholdings.com/jobs/39005?icims=1&lang=en-us"
   }
  }
 }

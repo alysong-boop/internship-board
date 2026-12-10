@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-08T16:55-05:00",
+ "updated": "2026-12-09T19:51-05:00",
  "postings": [
+  {
+   "id": "AbbVie::3743990017340236",
+   "job_id": "3743990017340236",
+   "first_seen": "2026-12-09",
+   "company": "AbbVie",
+   "title": "2027 Technical Operations Intern - Drug Product Pilot Plant",
+   "industry": "pharma",
+   "location": "North Chicago, IL",
+   "remote": false,
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017340236-2027-technical-operations-intern-drug-product-pilot-plant",
+   "posted": "2026-12-09",
+   "term": "Summer 2027",
+   "eligibility_flag": "seniors only",
+   "priority": "",
+   "source": "smartrecruiters",
+   "feed": "AbbVie",
+   "matched": [
+    "drug product",
+    "R&D",
+    "formulation",
+    "process engineering",
+    "chemical engineering"
+   ],
+   "score": 7,
+   "last_seen": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "id": "AbbVie::3743990017350567",
+   "job_id": "3743990017350567",
+   "first_seen": "2026-12-09",
+   "company": "AbbVie",
+   "title": "2027 Translational Safety Pharmacology New Approach Methodologies (NAMs) Intern",
+   "industry": "pharma",
+   "location": "North Chicago, IL",
+   "remote": false,
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017350567-2027-translational-safety-pharmacology-new-approach-methodologies-nams-intern",
+   "posted": "2026-12-09",
+   "term": "Summer 2027",
+   "eligibility_flag": "unclear",
+   "priority": "",
+   "source": "smartrecruiters",
+   "feed": "AbbVie",
+   "matched": [
+    "formulation",
+    "analytical",
+    "downstream"
+   ],
+   "score": 4,
+   "last_seen": "2026-12-09",
+   "status": "open"
+  },
   {
    "id": "AbbVie::3743990017314926",
    "job_id": "3743990017314926",
@@ -23,7 +75,7 @@
     "product development"
    ],
    "score": 2,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "status": "open"
   },
   {
@@ -47,7 +99,7 @@
     "research"
    ],
    "score": 1,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "status": "open"
   },
   {
@@ -71,7 +123,7 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "status": "open"
   },
   {
@@ -95,7 +147,7 @@
     "product development"
    ],
    "score": 1,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "status": "open"
   },
   {
@@ -3467,7 +3519,7 @@
     "chemical engineering"
    ],
    "score": 6,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "status": "open",
    "priority": ""
   },
@@ -3586,7 +3638,7 @@
     "CMC"
    ],
    "score": 4,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "status": "open",
    "priority": ""
   },
@@ -3681,7 +3733,7 @@
     "analytical"
    ],
    "score": 3,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "status": "open",
    "priority": ""
   },
@@ -3707,7 +3759,7 @@
     "bioprocess"
    ],
    "score": 3,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "status": "open",
    "priority": ""
   },
@@ -3823,7 +3875,7 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "status": "open",
    "priority": ""
   },
