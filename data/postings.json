@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:21-05:00",
+ "updated": "2026-12-11T22:17-05:00",
  "postings": [
   {
    "id": "AbbVie::3743990017340236",
@@ -25,7 +25,7 @@
     "chemical engineering"
    ],
    "score": 7,
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open"
   },
   {
@@ -50,7 +50,7 @@
     "downstream"
    ],
    "score": 4,
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open"
   },
   {
@@ -75,7 +75,7 @@
     "product development"
    ],
    "score": 2,
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open"
   },
   {
@@ -99,7 +99,7 @@
     "research"
    ],
    "score": 1,
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open"
   },
   {
@@ -123,7 +123,7 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open"
   },
   {
@@ -147,7 +147,7 @@
     "product development"
    ],
    "score": 1,
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open"
   },
   {
@@ -3519,7 +3519,7 @@
     "chemical engineering"
    ],
    "score": 6,
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open",
    "priority": ""
   },
@@ -3638,7 +3638,7 @@
     "CMC"
    ],
    "score": 4,
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open",
    "priority": ""
   },
@@ -3733,7 +3733,7 @@
     "analytical"
    ],
    "score": 3,
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open",
    "priority": ""
   },
@@ -3759,7 +3759,7 @@
     "bioprocess"
    ],
    "score": 3,
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open",
    "priority": ""
   },
@@ -3875,7 +3875,7 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "status": "open",
    "priority": ""
   },
