@@ -52,6 +52,8 @@ def _add_detail(p, info):
         p["location"] = "; ".join(dict.fromkeys(locs))
     p["country"] = (info.get("country") or {}).get("descriptor")
     p["posted"] = info.get("startDate")
+    p["deadline"] = (info.get("endDate") or "")[:10] or None  # "Posting end date" set by the company; often blank
+    p["can_apply"] = info.get("canApply", True)
     p["description"] = strip_html(info.get("jobDescription"))
     p["remote_hint"] = "remote" in (info.get("remoteType") or "").lower()
     p["_detail"] = True

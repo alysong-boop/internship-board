@@ -1,16 +1,23 @@
 """Rebuilds docs/data.json, the single file the static board (docs/index.html) reads."""
 import json
 from collections import Counter
+from datetime import date
 from pathlib import Path
 
 import yaml
+
+from merge import past_deadline
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "docs" / "data.json"
 
 
-def build(store, companies, failed=()):
-    open_posts = [p for p in store["postings"] if p.get("status") == "open"]
+def build(store, companies, failed=(), today=None):
+    today = today or date.today().isoformat()
+    # Postings whose application deadline has passed are left off the board entirely
+    # (data/postings.json still keeps them, so they are never re-announced as new).
+    shown = [p for p in store["postings"] if not past_deadline(p, today)]
+    open_posts = [p for p in shown if p.get("status") == "open"]
     manual = [
         {"name": c["name"], "industry": c.get("industry"), "url": c.get("careers_url"), "note": c.get("note", ""),
          "area": c.get("area", "")}
@@ -19,7 +26,7 @@ def build(store, companies, failed=()):
     data = {
         "updated": store.get("updated"),
         "counts": dict(Counter(p["industry"] for p in open_posts)),
-        "postings": store["postings"],
+        "postings": shown,
         "manual": manual,
         "failed": sorted(failed),
     }

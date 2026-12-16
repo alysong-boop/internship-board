@@ -57,6 +57,26 @@ In `companies.yaml`:
 The SimplifyJobs list also adds any company's posting in these areas, even companies not in
 `companies.yaml`.
 
+## Application deadlines
+
+Many Workday postings carry a "posting end date". The board saves it, shows an **apply by** tag
+(orange in the last 14 days), and offers a **Deadline soonest** sort. Once the date has passed the
+posting disappears from the board: the daily run closes it, and the page itself also hides it
+the next morning even if a refresh fails. `data/postings.json` keeps the record, so it is never
+re-announced as new.
+
+The daily run only reads details for postings it hasn't seen before. To look up deadlines for
+older postings, and to close ones the company has taken down, run this from home (GitHub's
+servers are blocked by Workday's rate limit):
+
+```bash
+.venv/bin/python recheck.py          # open Workday postings with no deadline yet
+.venv/bin/python recheck.py --all    # every open Workday posting
+```
+
+Then commit and push `data/` and `docs/`. Postings without an end date (many companies leave it
+blank, and Greenhouse/SmartRecruiters don't publish one) stay until they are taken down.
+
 ## Workday rate limit
 
 All Workday companies share one rate limit per network, so Workday requests go out one at a time

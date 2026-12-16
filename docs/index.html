@@ -84,7 +84,7 @@
       <option value="interested">Interested</option><option value="applied">Applied</option><option value="notfit">Not a fit</option>
     </select>
     <select id="sort" aria-label="Sort">
-      <option value="nola">New Orleans first</option><option value="new">Newest first</option><option value="score">Best match first</option><option value="company">Company A–Z</option>
+      <option value="nola">New Orleans first</option><option value="deadline">Deadline soonest</option><option value="new">Newest first</option><option value="score">Best match first</option><option value="company">Company A–Z</option>
     </select>
     <label class="check"><input type="checkbox" id="remote"> Remote only</label>
     <label class="check"><input type="checkbox" id="week"> New in last 7 days</label>
@@ -146,6 +146,7 @@ function render() {
   rows.sort((a, b) =>
     sort === "nola" ? (TIER[b.priority] || 0) - (TIER[a.priority] || 0) || b.first_seen.localeCompare(a.first_seen) || (b.score || 0) - (a.score || 0) :
     sort === "score" ? (b.score || 0) - (a.score || 0) :
+    sort === "deadline" ? (a.deadline || "9999").localeCompare(b.deadline || "9999") || b.first_seen.localeCompare(a.first_seen) :
     sort === "company" ? a.company.localeCompare(b.company) || a.title.localeCompare(b.title) :
     b.first_seen.localeCompare(a.first_seen) || (b.score || 0) - (a.score || 0));
 
@@ -168,6 +169,7 @@ function card(p) {
         <span class="pill ${eligClass}">${esc(p.eligibility_flag)}</span>
         <span class="pill plain">${esc(p.term)}</span>
         ${p.remote ? '<span class="pill plain">remote</span>' : ""}
+        ${p.deadline && p.status === "open" ? `<span class="pill ${daysUntil(p.deadline) <= 14 ? "warn" : "plain"}">apply by ${esc(p.deadline)}${daysUntil(p.deadline) <= 14 ? " · " + (daysUntil(p.deadline) === 0 ? "today" : daysUntil(p.deadline) + "d left") : ""}</span>` : ""}
         ${p.status === "closed" ? '<span class="pill plain">closed</span>' : ""}
       </div>
     </div>
@@ -191,7 +193,15 @@ for (const id of ["q", "industry", "company", "elig", "state", "mine", "sort", "
   $(id).addEventListener(id === "q" ? "input" : "change", render);
 }
 
+// Local calendar date as YYYY-MM-DD, so a deadline disappears the morning after it passes
+// even if the daily refresh hasn't run.
+const TODAY = (() => { const t = new Date(); return new Date(t - t.getTimezoneOffset() * 60000).toISOString().slice(0, 10); })();
+const daysUntil = iso => Math.round((new Date(iso + "T00:00:00") - new Date(TODAY + "T00:00:00")) / 86400000);
+
 fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  d.postings = d.postings.filter(p => !(p.deadline && p.deadline < TODAY));
+  d.counts = {};
+  for (const p of d.postings) if (p.status === "open") d.counts[p.industry] = (d.counts[p.industry] || 0) + 1;
   DATA = d;
   const when = d.updated ? new Date(d.updated) : null;
   $("updated").textContent = when

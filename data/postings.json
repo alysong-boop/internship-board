@@ -1249,7 +1249,8 @@
    "score": 9,
    "last_seen": "2026-11-28",
    "status": "open",
-   "priority": ""
+   "priority": "",
+   "deadline": "2027-03-31"
   },
   {
    "id": "Merck::R413123",
@@ -1403,7 +1404,8 @@
    "score": 8,
    "last_seen": "2026-11-28",
    "status": "open",
-   "priority": ""
+   "priority": "",
+   "deadline": "2026-12-31"
   },
   {
    "id": "IFF::R22871",
@@ -3290,7 +3292,8 @@
    ],
    "score": 11,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed",
+   "closed_reason": "removed from company site"
   },
   {
    "id": "Mondelez::R-175411",
@@ -3568,7 +3571,9 @@
    ],
    "score": 6,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "closed",
+   "deadline": "2026-12-02",
+   "closed_reason": "deadline passed"
   },
   {
    "id": "Vertex::REQ-31306",

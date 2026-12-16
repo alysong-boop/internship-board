@@ -1,6 +1,7 @@
 """Run with:  python -m unittest discover -s tests"""
 import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -152,6 +153,37 @@ class Merge(unittest.TestCase):
         store, _ = merge.merge({"postings": []}, [self.kept("1")], set(), {"Acme"}, "2026-11-01")
         store, new = merge.merge(store, [self.kept("99")], set(), {"Acme"}, "2026-11-02")
         self.assertEqual((len(store["postings"]), new, store["postings"][0]["id"]), (1, [], "Acme::99"))
+
+    def test_deadline_passed_closes_even_if_still_listed(self):
+        k = dict(self.kept(), deadline="2026-12-10")
+        store, _ = merge.merge({"postings": []}, [k], set(), {"Acme"}, "2026-12-10")
+        self.assertEqual(store["postings"][0]["status"], "open")  # the deadline day itself is still open
+        store, _ = merge.merge(store, [], {"Acme::1"}, {"Acme"}, "2026-12-11")
+        p = store["postings"][0]
+        self.assertEqual((p["status"], p["closed_reason"]), ("closed", "deadline passed"))
+
+    def test_refetch_without_details_keeps_known_deadline(self):
+        store, _ = merge.merge({"postings": []}, [dict(self.kept(), deadline="2027-01-31")], set(), {"Acme"}, "2026-12-01")
+        store, _ = merge.merge(store, [self.kept()], set(), {"Acme"}, "2026-12-02")
+        self.assertEqual(store["postings"][0]["deadline"], "2027-01-31")
+
+    def test_board_leaves_out_past_deadlines(self):
+        import build_site
+        store = {"postings": [dict(self.kept("1"), id="Acme::1", status="open", deadline="2026-12-01"),
+                              dict(self.kept("2"), id="Acme::2", status="open", deadline="2027-01-15"),
+                              dict(self.kept("3"), id="Acme::3", status="open", deadline=None)]}
+        real_out, build_site.OUT = build_site.OUT, Path(tempfile.mkdtemp()) / "data.json"
+        try:
+            data = build_site.build(store, [], today="2026-12-16")
+        finally:
+            build_site.OUT = real_out
+        self.assertEqual([p["id"] for p in data["postings"]], ["Acme::2", "Acme::3"])
+        self.assertEqual(data["counts"], {"food": 2})
+
+    def test_recheck_builds_detail_url(self):
+        import recheck
+        self.assertEqual(recheck.detail_api("https://pg.wd5.myworkdayjobs.com/1000/job/Mason/RD-Intern_R1"),
+                         "https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/job/Mason/RD-Intern_R1")
 
 
 if __name__ == "__main__":

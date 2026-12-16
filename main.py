@@ -137,7 +137,7 @@ def main():
 
     merge.save(new_store)
     REJECTS.write_text(json.dumps({"config_hash": config_hash, "items": rejects}, indent=1, ensure_ascii=False) + "\n")
-    build_site.build(new_store, companies, failed)
+    build_site.build(new_store, companies, failed, today)
     SUMMARY.parent.mkdir(exist_ok=True)
     SUMMARY.write_text(json.dumps(summary, indent=1))
     print("Wrote data/postings.json, data/rejected.json, docs/data.json")
