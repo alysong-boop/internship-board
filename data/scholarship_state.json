@@ -1,0 +1,1018 @@
+{
+ "baselined": "2026-12-16",
+ "indexes": {
+  "https://alphachisigma.org/awards-scholarships/": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://alphachisigma.org/Docs/Foundation/Beta%20Eta%20award.pdf",
+    "https://alphachisigma.org/Docs/Foundation/Cooper%20Award.pdf",
+    "https://alphachisigma.org/Docs/Foundation/Gamma%20Eta%20Scholarship%20Award.pdf",
+    "https://alphachisigma.org/Docs/Foundation/Priscilla%20Carney%20Jones%20Scholarship.pdf",
+    "https://alphachisigma.org/awards-scholarships",
+    "https://alphachisigma.org/axsigmascholaraward",
+    "https://www.acs.org/funding/awards/acs-award-in-pure-chemistry.html",
+    "https://www.aiche.org/community/awards/alpha-chi-sigma-award-chemical-engineering-research"
+   ]
+  },
+  "https://che.engin.umich.edu/undergraduate/student-resources/scholarships/": {
+   "last_error": "HTTP 403"
+  },
+  "https://finaid.umich.edu/types-aid/scholarships/study-abroad": {
+   "last_error": "HTTP 403"
+  },
+  "https://finaid.umich.edu/types-aid/scholarships/undergraduate": {
+   "last_error": "HTTP 403"
+  },
+  "https://honors.engin.umich.edu/scholarships/": {
+   "last_error": "HTTP 403"
+  },
+  "https://losfa.laregents.edu/paying-for-college/scholarships-grants/": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://losfa.laregents.edu/applications/award-system",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/bese-tuition-program-for-teachers",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/chafee",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/go-grant",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/john-r-justice",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/louisiana-geaux-teach-program",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/louisiana-national-guard-patriot-scholarship",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/mjfoster",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/other-scholarships",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/regional-contract-program-rcp",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/rockefeller",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/step",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/ycp-go-youth-challenge-program",
+    "https://losfa.laregents.edu/scholarship-search",
+    "https://losfa.laregents.edu/tops/the-tops-excellence-award",
+    "https://losfa.laregents.edu/tops/the-tops-honors-award",
+    "https://losfa.laregents.edu/tops/the-tops-opportunity-award",
+    "https://losfa.laregents.edu/tops/the-tops-performance-award",
+    "https://losfa.laregents.edu/tops/tops-tech",
+    "https://www.osfa.la.gov:8181/AwardSystemADF/faces/common/pages/UIShell.jsf;jsessionid=8bc807aa5f4bd9d3cb9f9e073bf1?fosterpromiseonlineapp=true"
+   ]
+  },
+  "https://losfa.laregents.edu/paying-for-college/scholarships-grants/other-scholarships/": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://accessscholarships.com/1k-too-cool-to-pay-for-school",
+    "https://admission.tulane.edu/tuition-aid/merit-scholarships",
+    "https://forms.gle/HewSooC77LHsGNXg6",
+    "https://forms.gle/c5RyHrHgBvNCjEpz6",
+    "https://franu.edu/offices-services/office-of-financial-aid/scholarships",
+    "https://hoshizakiicemaker.com/apply-for-stem-scholarship",
+    "https://lcuniversity.edu/admissions/grants-scholarships",
+    "https://losfa.laregents.edu/applications/award-system",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/bese-tuition-program-for-teachers",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/chafee",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/go-grant",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/john-r-justice",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/louisiana-geaux-teach-program",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/louisiana-national-guard-patriot-scholarship",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/mjfoster",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/other-scholarships",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/regional-contract-program-rcp",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/rockefeller",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/step",
+    "https://losfa.laregents.edu/paying-for-college/scholarships-grants/ycp-go-youth-challenge-program",
+    "https://losfa.laregents.edu/scholarship-search",
+    "https://losfa.laregents.edu/tops/the-tops-excellence-award",
+    "https://losfa.laregents.edu/tops/the-tops-honors-award",
+    "https://losfa.laregents.edu/tops/the-tops-opportunity-award",
+    "https://losfa.laregents.edu/tops/the-tops-performance-award",
+    "https://losfa.laregents.edu/tops/tops-tech",
+    "https://louisiana.edu/directory/scholarships",
+    "https://rehabseekers.com/resources/student-scholarship",
+    "https://uhcno.edu/finaid/scholarships.php",
+    "https://webportalapp.com/sp/login/kidschance-lbf",
+    "https://www.1fbusascholarship.com",
+    "https://www.bpccfoundation.org/scholarships",
+    "https://www.careeronestop.org/toolkit/training/find-scholarships.aspx?&curPage=1&studyplacefilter=Louisiana",
+    "https://www.centenary.edu/admission/tuition-aid/types-of-aid/academic-scholarships",
+    "https://www.cltcc.edu/financial-aid/scholarships",
+    "https://www.dcc.edu/student-services/financial-aid/types-of-aid/scholarships/default.aspx",
+    "https://www.digitalresponsibility.org/dont-text-and-drive-scholarship",
+    "https://www.dillard.edu/financial-aid/institutional-scholarships",
+    "https://www.fastweb.com/college-scholarships",
+    "https://www.ladelta.edu/admissions/financial-aid/foundation-scholarships",
+    "https://www.latech.edu/admissions/scholarships",
+    "https://www.loyno.edu/admissions/tuition-financial-aid/scholarships",
+    "https://www.lsu.edu/financialaid/scholarships/index.php",
+    "https://www.lsue.edu/financialaid/scholarships.php",
+    "https://www.lsuneworleans.edu/financial-aid/types/scholarships-and-awards",
+    "https://www.lsus.edu/scholarships",
+    "https://www.mcneese.edu/student-central/scholarships",
+    "https://www.mybrcc.edu/financial-aid/typesofaid/scholarships.php",
+    "https://www.nationalmerit.org/s/1758/interior.aspx?sid=1758&gid=2&pgid=1879",
+    "https://www.niche.com/colleges/scholarships",
+    "https://www.nicholls.edu/financial-aid/scholarships",
+    "https://www.nltcc.edu/financial-aid/scholarships",
+    "https://www.northshorecollege.edu/financial-aid/ntcc-scholarships",
+    "https://www.nsula.edu/financial-aid/grants-scholarships",
+    "https://www.nunez.edu/scholarships/index",
+    "https://www.osfa.la.gov:8181/AwardSystemADF/faces/common/pages/UIShell.jsf;jsessionid=8bc807aa5f4bd9d3cb9f9e073bf1?fosterpromiseonlineapp=true",
+    "https://www.petersons.com/scholarship-search.aspx",
+    "https://www.rpcc.edu/financial-aid/rpcc-scholarships",
+    "https://www.scholarships.com/financial-aid/college-scholarships/scholarships-by-state/louisiana-scholarships",
+    "https://www.solacc.edu/financial-aid/scholarships/index",
+    "https://www.southeastern.edu/admin/fin_aid/scholarships/index.html",
+    "https://www.sowela.edu/admissions/financial-aid/scholarships",
+    "https://www.subr.edu/page/external-internal-scholarships",
+    "https://www.suno.edu/page/scholarships",
+    "https://www.uno.edu/financial-aid/types/scholarships-and-awards",
+    "https://www.xula.edu/financialaid/scholarships/index.html"
+   ]
+  },
+  "https://lsa.umich.edu/romlang": {
+   "last_error": "HTTP 403"
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/additional-opportunities.html": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://bmifoundation.org/by-application/bmicomposerawards",
+    "https://careers.state.gov/interns-fellows/foreign-service-fellowships/thomas-r-pickering-foreign-affairs-graduate-fellowship-program",
+    "https://eliewieselfoundation.org/prize-in-ethics",
+    "https://foundation.caionline.org/scholarships/recent-fellowship-recipients/hanke",
+    "https://newcombefoundation.org/fellowships",
+    "https://prod.lsa.umich.edu/onsf",
+    "https://prod.lsa.umich.edu/onsf/scholarships.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/additional-opportunities.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience.html",
+    "https://rangelprogram.org/graduate-fellowship-program",
+    "https://standrewsny.org/page/Scholarship",
+    "https://www.blakemorefoundation.org/blakemorefreeman",
+    "https://www.blakemorefoundation.org/blakemorekingfisher",
+    "https://www.ciee.org/go-abroad/college-study-abroad/scholarships/douglass-oconnell-global-internship",
+    "https://www.davisputter.org",
+    "https://www.faoschwarzfellowship.org",
+    "https://www.hertzfoundation.org/the-fellowship",
+    "https://www.interexchange.org/programs/travel-experiences-for-u-s-residents/christianson-fellowship",
+    "https://www.lib.umich.edu/research-and-scholarship/awards-and-grants/library-data-grant-program",
+    "https://www.linkedin.com/showcase/office-of-national-scholarships-and-fellowships",
+    "https://www.maldef.org/resources/scholarship-resources",
+    "https://www.quadfellowship.org",
+    "https://www.sheffield.ac.uk/international/fees-and-funding/us/siddall-scholarship"
+   ]
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research.html": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/astronaut-scholarship.html",
+    "https://lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/beckman-scholars-program.html",
+    "https://lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/goldwater-scholarship.html",
+    "https://lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/stem-rca.html",
+    "https://lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/udall-scholarship.html",
+    "https://lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/voyager-scholarship.html",
+    "https://prod.lsa.umich.edu/onsf",
+    "https://prod.lsa.umich.edu/onsf/scholarships.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/additional-opportunities.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/astronaut-scholarship.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/beckman-scholars-program.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/goldwater-scholarship.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/stem-rca.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/udall-scholarship.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/voyager-scholarship.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience.html",
+    "https://www.linkedin.com/showcase/office-of-national-scholarships-and-fellowships"
+   ]
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience.html": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/beinecke-scholarship.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/churchill-scholarship.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/gaither-fellows.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/gates-cambridge-scholarship.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/knight-hennessy.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/marshall-scholarship.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/mccall-macbain-scholarship.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/michele-david-weill.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/mitchell-scholarship.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/nih-oxford-cambridge-scholars-program.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/nsf-grf.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/pd-soros-fellowship.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/rhodes-scholarship.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/schwarzman-scholars.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/truman-scholarship.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/wallenberg-fellowship.html",
+    "https://lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/yenching-scholars.html",
+    "https://prod.lsa.umich.edu/onsf",
+    "https://prod.lsa.umich.edu/onsf/scholarships.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/additional-opportunities.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/beinecke-scholarship.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/churchill-scholarship.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/gaither-fellows.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/gates-cambridge-scholarship.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/knight-hennessy.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/luce-scholars-program.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/marshall-scholarship.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/mccall-macbain-scholarship.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/michele-david-weill.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/mitchell-scholarship.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/nih-oxford-cambridge-scholars-program.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/nsf-grf.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/pd-soros-fellowship.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/rhodes-scholarship.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/schwarzman-scholars.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/truman-scholarship.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/wallenberg-fellowship.html",
+    "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/yenching-scholars.html",
+    "https://www.linkedin.com/showcase/office-of-national-scholarships-and-fellowships"
+   ]
+  },
+  "https://prod.lsa.umich.edu/rll/undergraduates/scholarships/study-abroad-funding.html": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://forms.gle/fHX7aHudZXrtQusL7",
+    "https://prod.lsa.umich.edu/rll/gender-resources/nini-grant-sept-2022-dec-2023.html",
+    "https://prod.lsa.umich.edu/rll/undergraduates/awards.html",
+    "https://prod.lsa.umich.edu/rll/undergraduates/scholarships.html",
+    "https://prod.lsa.umich.edu/rll/undergraduates/scholarships/Jan-Kozma.html",
+    "https://prod.lsa.umich.edu/rll/undergraduates/scholarships/international-internship-funding.html",
+    "https://prod.lsa.umich.edu/rll/undergraduates/scholarships/study-abroad-funding.html"
+   ]
+  },
+  "https://prod.lsa.umich.edu/urop/prospective-students/summer-programs/engineering-summer-research-fellowship.html": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://prod.lsa.umich.edu/urop",
+    "https://prod.lsa.umich.edu/urop/prospective-students/summer-programs/biomedical---life-sciences-summer-fellowship.html",
+    "https://prod.lsa.umich.edu/urop/prospective-students/summer-programs/community-college-summer-research-fellowship.html",
+    "https://prod.lsa.umich.edu/urop/prospective-students/summer-programs/engineering-summer-research-fellowship.html",
+    "https://prod.lsa.umich.edu/urop/prospective-students/summer-programs/summer-research-fellowship-in-women-and-gender-studies.html",
+    "https://prod.lsa.umich.edu/urop/research-mentors/outstanding-research-mentor-awards.html",
+    "https://prod.lsa.umich.edu/urop/undergraduate-research-funding/bridge-grant-.html",
+    "https://prod.lsa.umich.edu/urop/undergraduate-research-funding/nexus-grant.html",
+    "https://prod.lsa.umich.edu/urop/undergraduate-research-funding/student-travel-grant.html",
+    "https://prod.lsa.umich.edu/urop/undergraduate-research-funding/summer-undergraduate-research-discovery-grant.html",
+    "https://prod.lsa.umich.edu/urop/undergraduate-research-funding/urop-student-success-grant.html",
+    "https://webapps.lsa.umich.edu/UROP/App/Summer.aspx"
+   ]
+  },
+  "https://scholarships.engin.umich.edu/continuing-student-scholarships/": {
+   "last_error": "HTTP 403"
+  },
+  "https://scholarships.engin.umich.edu/featured/": {
+   "last_error": "HTTP 403"
+  },
+  "https://scholarships.engin.umich.edu/featured/major-national-scholarships/": {
+   "last_error": "HTTP 403"
+  },
+  "https://scholarships.goldenkey.org/": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://scholarships.goldenkey.org",
+    "https://scholarships.goldenkey.org/login",
+    "https://scholarships.goldenkey.org/register",
+    "https://scholarships.goldenkey.org/scholarship/golden-key-apac-equity-bursary",
+    "https://scholarships.goldenkey.org/scholarship/golden-key-graduate-scholar-award",
+    "https://scholarships.goldenkey.org/scholarship/golden-key-humanitarian-service-response-award",
+    "https://scholarships.goldenkey.org/scholarship/golden-key-outstanding-member-award",
+    "https://scholarships.goldenkey.org/scholarship/golden-key-professional-development-award",
+    "https://scholarships.goldenkey.org/scholarship/johnson-insurance-community-service-scholarship",
+    "https://scholarships.goldenkey.org/scholarship/undergraduate-achievement-award",
+    "https://scholarships.goldenkey.org/sources",
+    "https://scholarships.goldenkey.org/wp-login.php?loginSocial=facebook&redirect=%2F",
+    "https://scholarships.goldenkey.org/wp-login.php?loginSocial=google&redirect=%2F"
+   ]
+  },
+  "https://swe.org/apply-for-a-swe-scholarship/": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://swe.org/apply-for-a-swe-scholarship",
+    "https://swe.org/awards",
+    "https://swe.org/awards/certificates-of-merit-or-achievement",
+    "https://swe.org/awards/collegiate-competitions",
+    "https://swe.org/awards/swe-awards-program",
+    "https://swe.org/awards/swe-recognition-program",
+    "https://swe.org/awards/we-local-awards",
+    "https://swe.org/donate-to-endowed-scholarships",
+    "https://swe.org/india/scholarships",
+    "https://swe.org/outreach/invent-it-build-it",
+    "https://swe.org/outreach/swenext-awards",
+    "https://swe.org/partner/pg-scholarships",
+    "https://swe.org/scholarship-faq/i-am-a-graduate-student-and-my-program-is-not-abet-accredited-am-i-eligible",
+    "https://swe.org/scholarships-knowledgebase",
+    "https://swe.org/scholarships-overview",
+    "https://swe.org/scholarships-timeline",
+    "https://swe.org/scholarships/scholarships-knowledge-base",
+    "https://swe.org/scholarships/swe-scholarships-by-section",
+    "https://swe.org/society-selected-scholarships",
+    "https://swe.org/support-swe/donate-to-endowed-scholarships",
+    "https://swe.org/support-swe/foundation-supporters",
+    "https://swe.org/support-swe/program-development-grants",
+    "https://swe.org/volunteer-for-the-swe-scholarship-program",
+    "https://twitter.com/intent/tweet?text=Apply+for+a+SWE+Scholarship&url=https%3A%2F%2Fswe.org%2Fapply-for-a-swe-scholarship%2F&via=SWETalk",
+    "https://www.facebook.com/share.php?u=https%3A%2F%2Fswe.org%2Fapply-for-a-swe-scholarship%2F",
+    "https://www.linkedin.com/cws/share?url=https%3A%2F%2Fswe.org%2Fapply-for-a-swe-scholarship%2F"
+   ]
+  },
+  "https://www.4spe.org/Scholarships/": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://4spe.org/files/foundation/scholarship/PPA_Applicant_Guidelines_2023.pdf",
+    "https://4spe.org/files/foundation/scholarship/WPP_Applicant_Guidelines_Document_2023.pdf",
+    "https://www.4spe.org/Awards",
+    "https://www.4spe.org/ChapterSponsoredAwards",
+    "https://www.4spe.org/Grants",
+    "https://www.4spe.org/SPE-Foundation-2016-Scholarship-Award-Recipients-Announced",
+    "https://www.4spe.org/SPE-Foundation-2017-Scholarship-Award-Recipients-Announced",
+    "https://www.4spe.org/SPE-Foundation-Grant-Award-for-Girl-Scouts",
+    "https://www.4spe.org/Scholarships",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageID=3590",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageID=3591",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageID=4440",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageID=4939",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageID=6203",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageID=6890",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageID=9021",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageid=7896",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageid=8451",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageid=9021",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageid=9701",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageid=9824",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageid=9825",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageid=9826",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageid=9827",
+    "https://www.4spe.org/i4a/pages/index.cfm?pageid=9828",
+    "https://www.4spe.org/spe-foundation-2026-scholarship-award-recipients-announced"
+   ]
+  },
+  "https://www.aiche.org/community/awards/student-awards-%26-competitions?title=scholarship": {
+   "last_error": "HTTP 403"
+  },
+  "https://www.deltagamma.org/foundation/individual-member-support/": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://app.smarterselect.com/programs/110796-Delta-Gamma-Foundation",
+    "https://app.smarterselect.com/programs/114185-Delta-Gamma-Foundation",
+    "https://app.smarterselect.com/programs/114186-Delta-Gamma-Foundation"
+   ]
+  },
+  "https://www.foundationswla.org/scholarships": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://www.foundationswla.org/amerisafe-community-scholarship",
+    "https://www.foundationswla.org/cherry-ridge-friends-scholarship",
+    "https://www.foundationswla.org/gwen-higgins-english-scholarship",
+    "https://www.foundationswla.org/gwen-higgins-english-scholarship-fund",
+    "https://www.foundationswla.org/kyle-broussard-memorial-fund",
+    "https://www.foundationswla.org/millard-morris-founders-scholarship",
+    "https://www.foundationswla.org/oneida-fay-pevoto-barton-scholarship",
+    "https://www.foundationswla.org/richard-o-and-frances-e-boisture-scholarship",
+    "https://www.foundationswla.org/san-miguel",
+    "https://www.foundationswla.org/scholarships",
+    "https://www.foundationswla.org/scholarships-grants"
+   ]
+  },
+  "https://www.ift.org/advance-your-career/students/scholarships/": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://www.ift.org/advance-your-career/students/scholarships/scholarship-recipients",
+    "https://www.ift.org/events-and-community/awards-and-recognition",
+    "https://www6.ift.org/oauth/connect/Authorize?redirect_uri=https%3A%2F%2Fwww.ift.org%2Fadvance-your-career%2Fstudents%2Fscholarships%2F"
+   ]
+  },
+  "https://www.omegachiepsilon.org/": {
+   "baselined": "2026-12-16",
+   "links": []
+  },
+  "https://www.tbp.org/scholarships.cfm": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://www.tbp.org/Applications",
+    "https://www.tbp.org/awards.cfm",
+    "https://www.tbp.org/fellowships.cfm",
+    "https://www.tbp.org/loans-and-grants.cfm",
+    "https://www.tbp.org/memb/Scholar sample news release.doc",
+    "https://www.tbp.org/scholarship-recipients.cfm",
+    "https://www.tbp.org/scholarships.cfm",
+    "https://www.tbp.org/static/docs/2019-20 Fellowship Recognition.pdf",
+    "https://www.tbp.org/static/docs/2021-22 Fellowship Recognition.pdf",
+    "https://www.tbp.org/static/docs/2022-23 Fellowship Recognition.pdf"
+   ]
+  },
+  "https://www.unico.org/scholarships": {
+   "baselined": "2026-12-16",
+   "links": [
+    "https://app.smarterselect.com/programs/112034-Unico-National",
+    "https://app.smarterselect.com/programs/112048-Unico-National",
+    "https://app.smarterselect.com/programs/112053-Unico-National",
+    "https://app.smarterselect.com/programs/112311-Unico-National",
+    "https://app.smarterselect.com/programs/112312-Unico-National",
+    "https://app.smarterselect.com/programs/112334-Unico-National",
+    "https://app.smarterselect.com/programs/112349-Unico-National",
+    "https://app.smarterselect.com/programs/112354-Unico-National",
+    "https://app.smarterselect.com/programs/112392-Unico-National",
+    "https://app.smarterselect.com/programs/112394-Unico-National",
+    "https://app.smarterselect.com/programs/112496-Unico-National",
+    "https://app.smarterselect.com/programs/112499-Unico-National",
+    "https://app.smarterselect.com/programs/112502-Unico-National",
+    "https://app.smarterselect.com/programs/112513-Unico-National",
+    "https://app.smarterselect.com/programs/112515-Unico-National",
+    "https://app.smarterselect.com/programs/112524-Unico-National",
+    "https://app.smarterselect.com/programs/112553-Unico-National",
+    "https://app.smarterselect.com/programs/112555-Unico-National",
+    "https://app.smarterselect.com/programs/112575-Unico-National",
+    "https://app.smarterselect.com/programs/112589-Unico-National",
+    "https://app.smarterselect.com/programs/112591-Unico-National",
+    "https://www.unico.org/national-awards",
+    "https://www.unico.org/scholarships"
+   ]
+  },
+  "https://zli.umich.edu/": {
+   "last_error": "HTTP 403"
+  }
+ },
+ "known_ids": [
+  "1931e",
+  "aic-student",
+  "aiche-mac",
+  "aiche-mcketta",
+  "aiche-othmer",
+  "astronaut",
+  "axs-jones",
+  "beckman",
+  "boren",
+  "brower-youth",
+  "che-departmental",
+  "che-sinnott",
+  "churchill",
+  "cls",
+  "coe-continuing",
+  "coe-experiential",
+  "collegiate-inventors",
+  "dg-merit",
+  "dg-need",
+  "doe-csgf",
+  "fulbright-us",
+  "gates-cambridge",
+  "gilman",
+  "goldenkey-achievement",
+  "goldwater",
+  "hertz",
+  "ift-undergrad",
+  "marshall",
+  "nsf-grfp",
+  "phikappaphi-abroad",
+  "rhodes",
+  "rll-kozma",
+  "rll-study-abroad",
+  "rockefeller",
+  "spe-flexpack",
+  "spe-hof",
+  "spe-ppa",
+  "swe-collegiate",
+  "tbp-fellowship",
+  "tbp-scholarship",
+  "tops",
+  "truman",
+  "udall",
+  "um-stem-rca",
+  "um-study-abroad-aid",
+  "unico-alessio",
+  "unico-dimattio-celli",
+  "unico-inserra",
+  "unico-marconi",
+  "unico-tarte",
+  "unico-torraco-general",
+  "unico-torraco-science",
+  "urop-discovery",
+  "urop-eng-summer",
+  "voyager",
+  "wang-research"
+ ],
+ "last_deadlines": {
+  "astronaut": "2027-01-10",
+  "boren": "2027-01-27",
+  "dg-merit": "2027-03-01",
+  "dg-need": "2027-04-01",
+  "gilman": "2027-02-25",
+  "goldwater": "2027-01-10",
+  "phikappaphi-abroad": "2027-03-15",
+  "rll-study-abroad": "2027-02-12",
+  "swe-collegiate": "2027-02-01",
+  "udall": "2027-02-14",
+  "um-stem-rca": "2027-01-10",
+  "um-study-abroad-aid": "2027-02-15",
+  "unico-alessio": "2027-03-15",
+  "unico-dimattio-celli": "2027-03-15",
+  "unico-inserra": "2027-03-15",
+  "unico-marconi": "2027-03-15",
+  "unico-tarte": "2027-03-15",
+  "unico-torraco-general": "2027-03-15",
+  "unico-torraco-science": "2027-03-15",
+  "urop-discovery": "2027-03-19",
+  "urop-eng-summer": "2027-02-08"
+ },
+ "overlay": {},
+ "pages": {
+  "https://alphachisigma.org/awards-scholarships/": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2007-08-05"
+   ],
+   "fails": 0,
+   "hash": "c0799e4d72dd2e11",
+   "money": [
+    "$1,000",
+    "$2,000",
+    "$2,500",
+    "$5,000",
+    "$500",
+    "$5000",
+    "$6,000"
+   ],
+   "status": "ok"
+  },
+  "https://che.engin.umich.edu/undergraduate/student-resources/scholarships/": {
+   "checked": "2026-12-16",
+   "fails": 0,
+   "status": "blocked"
+  },
+  "https://clscholarship.org/languages": {
+   "checked": "2026-12-16",
+   "dates": [],
+   "fails": 0,
+   "hash": "72a4780c27c07734",
+   "money": [],
+   "status": "ok"
+  },
+  "https://finaid.umich.edu/types-aid/scholarships/study-abroad": {
+   "checked": "2026-12-16",
+   "fails": 0,
+   "status": "blocked"
+  },
+  "https://krellinst.org/csgf": {
+   "checked": "2026-12-16",
+   "dates": [],
+   "fails": 0,
+   "hash": "23cfeaf8998529aa",
+   "money": [
+    "$45,000"
+   ],
+   "status": "ok"
+  },
+  "https://losfa.laregents.edu/paying-for-college/scholarships-grants/rockefeller/": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2026-08-31"
+   ],
+   "fails": 0,
+   "hash": "50ba659526a6ff15",
+   "money": [
+    "$12,000",
+    "$2,000",
+    "$3,000"
+   ],
+   "status": "ok"
+  },
+  "https://losfa.laregents.edu/tops/": {
+   "checked": "2026-12-16",
+   "dates": [],
+   "fails": 0,
+   "hash": "5cf9c34a805d5844",
+   "money": [],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/astronaut-scholarship.html": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2027-01-10"
+   ],
+   "fails": 0,
+   "hash": "05be46d6ff56343f",
+   "money": [
+    "$15,000"
+   ],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/beckman-scholars-program.html": {
+   "checked": "2026-12-16",
+   "dates": [],
+   "fails": 0,
+   "hash": "3484c02d5f69cd69",
+   "money": [
+    "$18,200",
+    "$2,800",
+    "$5,000"
+   ],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/goldwater-scholarship.html": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2027-01-10"
+   ],
+   "fails": 0,
+   "hash": "41ee9946945f58f3",
+   "money": [
+    "$7500"
+   ],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/stem-rca.html": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2027-01-10"
+   ],
+   "fails": 0,
+   "hash": "addea9cd8ea4cb15",
+   "money": [
+    "$1,000",
+    "$5,000"
+   ],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/udall-scholarship.html": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2027-02-14"
+   ],
+   "fails": 0,
+   "hash": "3bf41a15e6250a7e",
+   "money": [
+    "$7,500"
+   ],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/voyager-scholarship.html": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2026-03-17"
+   ],
+   "fails": 0,
+   "hash": "d4a691c98a4496fc",
+   "money": [
+    "$50,000"
+   ],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/churchill-scholarship.html": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2026-09-20"
+   ],
+   "fails": 0,
+   "hash": "eaa8e4cdbac9b243",
+   "money": [],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/gates-cambridge-scholarship.html": {
+   "checked": "2026-12-16",
+   "dates": [],
+   "fails": 0,
+   "hash": "d0575ae073e884c3",
+   "money": [],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/marshall-scholarship.html": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2026-08-23"
+   ],
+   "fails": 0,
+   "hash": "3951db140020f577",
+   "money": [],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/nsf-grf.html": {
+   "checked": "2026-12-16",
+   "dates": [],
+   "fails": 0,
+   "hash": "7b7cd22ffc44965a",
+   "money": [
+    "$159,000",
+    "$16,000",
+    "$37,000"
+   ],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/rhodes-scholarship.html": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2026-08-23"
+   ],
+   "fails": 0,
+   "hash": "e00e7a0dd01bedd2",
+   "money": [],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/truman-scholarship.html": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2026-11-29"
+   ],
+   "fails": 0,
+   "hash": "d283da14d0adc0de",
+   "money": [
+    "$30,000"
+   ],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/rll/undergraduates/scholarships/Jan-Kozma.html": {
+   "checked": "2026-12-16",
+   "dates": [],
+   "fails": 0,
+   "hash": "d4ae654cbfa8d4af",
+   "money": [
+    "$5,000",
+    "$9,000"
+   ],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/rll/undergraduates/scholarships/study-abroad-funding.html": {
+   "checked": "2026-12-16",
+   "dates": [],
+   "fails": 0,
+   "hash": "43a18db0da88e3c1",
+   "money": [
+    "$3,000",
+    "$500"
+   ],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/urop/prospective-students/summer-programs/engineering-summer-research-fellowship.html": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2026-12-07",
+    "2027-02-08",
+    "2027-02-22",
+    "2027-03-05",
+    "2027-06-01",
+    "2027-08-06"
+   ],
+   "fails": 0,
+   "hash": "8e5293459b403c2a",
+   "money": [
+    "$3,000",
+    "$6,000"
+   ],
+   "status": "ok"
+  },
+  "https://prod.lsa.umich.edu/urop/undergraduate-research-funding/summer-undergraduate-research-discovery-grant.html": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2026-03-30",
+    "2027-02-01",
+    "2027-03-19",
+    "2027-03-29",
+    "2027-04-05",
+    "2027-08-13"
+   ],
+   "fails": 0,
+   "hash": "a124f2dacd308215",
+   "money": [
+    "$2,000"
+   ],
+   "status": "ok"
+  },
+  "https://scholarships.engin.umich.edu/continuing-student-scholarships/": {
+   "checked": "2026-12-16",
+   "fails": 0,
+   "status": "blocked"
+  },
+  "https://scholarships.engin.umich.edu/experiential-scholarships/": {
+   "checked": "2026-12-16",
+   "fails": 0,
+   "status": "blocked"
+  },
+  "https://scholarships.engin.umich.edu/featured/class-1931e-scholarships/": {
+   "checked": "2026-12-16",
+   "fails": 0,
+   "status": "blocked"
+  },
+  "https://scholarships.engin.umich.edu/featured/tonywang/": {
+   "checked": "2026-12-16",
+   "fails": 0,
+   "status": "blocked"
+  },
+  "https://scholarships.goldenkey.org/scholarship/undergraduate-achievement-award/": {
+   "checked": "2026-12-16",
+   "dates": [],
+   "fails": 0,
+   "hash": "7f330aede2fb11b1",
+   "money": [
+    "$10,000",
+    "$1000",
+    "$5,000"
+   ],
+   "status": "ok"
+  },
+  "https://swe.org/apply-for-a-swe-scholarship/": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2027-02-01",
+    "2027-02-08",
+    "2027-03-31"
+   ],
+   "fails": 0,
+   "hash": "d42b44eb064716ef",
+   "money": [
+    "$1.7"
+   ],
+   "status": "ok"
+  },
+  "https://us.fulbrightonline.org/": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2026-10-06"
+   ],
+   "fails": 0,
+   "hash": "fdc1fd48bb91794d",
+   "money": [],
+   "status": "ok"
+  },
+  "https://www.4spe.org/Scholarships/": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2016-10-03",
+    "2017-09-19",
+    "2018-12-12",
+    "2019-08-29",
+    "2020-09-22",
+    "2021-08-18",
+    "2022-09-15",
+    "2023-09-25",
+    "2024-09-23",
+    "2025-10-15",
+    "2026-09-02",
+    "2027-03-15",
+    "2027-05-31"
+   ],
+   "fails": 0,
+   "hash": "c237673b2aa3b904",
+   "money": [
+    "$266,625",
+    "$3,000"
+   ],
+   "status": "ok"
+  },
+  "https://www.aiche.org/community/awards/donald-f-mildred-topp-othmer-scholarship-awards": {
+   "checked": "2026-12-16",
+   "fails": 0,
+   "status": "blocked"
+  },
+  "https://www.aiche.org/community/awards/john-j-mcketta-undergraduate-scholarship": {
+   "checked": "2026-12-16",
+   "fails": 0,
+   "status": "blocked"
+  },
+  "https://www.aiche.org/community/awards/minority-affairs-communitys-minority-scholarship-awards-college-students": {
+   "checked": "2026-12-16",
+   "fails": 0,
+   "status": "blocked"
+  },
+  "https://www.borenawards.org/": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2027-01-20",
+    "2027-01-27",
+    "2028-03-01"
+   ],
+   "fails": 0,
+   "hash": "8c669097b85292f9",
+   "money": [
+    "$12,500",
+    "$25,000",
+    "$8,000"
+   ],
+   "status": "ok"
+  },
+  "https://www.broweryouthawards.org/programs/brower-youth-awards/": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2026-10-19"
+   ],
+   "fails": 0,
+   "hash": "8f4e80cb1fc533a9",
+   "money": [
+    "$3,000"
+   ],
+   "status": "ok"
+  },
+  "https://www.deltagamma.org/foundation/individual-member-support/": {
+   "checked": "2026-12-16",
+   "dates": [],
+   "fails": 0,
+   "hash": "6592288105685758",
+   "money": [],
+   "status": "ok"
+  },
+  "https://www.gilmanscholarship.org/applicants/deadlines-and-timeline/": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2026-10-01",
+    "2026-10-08",
+    "2026-12-01",
+    "2027-01-05",
+    "2027-01-12",
+    "2027-02-01",
+    "2027-02-25",
+    "2027-03-04",
+    "2027-05-01",
+    "2027-10-31",
+    "2028-04-30"
+   ],
+   "fails": 0,
+   "hash": "60f219f6f442ebfe",
+   "money": [],
+   "status": "ok"
+  },
+  "https://www.hertzfoundation.org/hertz-fellowship/who-can-apply/": {
+   "checked": "2026-12-16",
+   "dates": [],
+   "fails": 0,
+   "hash": "09309db0f0922d3a",
+   "money": [
+    "$250,000"
+   ],
+   "status": "ok"
+  },
+  "https://www.ift.org/advance-your-career/students/scholarships/": {
+   "checked": "2026-12-16",
+   "dates": [],
+   "fails": 0,
+   "hash": "7305b33c3d69fab5",
+   "money": [],
+   "status": "ok"
+  },
+  "https://www.invent.org/collegiate": {
+   "checked": "2026-12-16",
+   "dates": [],
+   "fails": 0,
+   "hash": "7147ea844ab17fc0",
+   "money": [
+    "$2,000"
+   ],
+   "status": "ok"
+  },
+  "https://www.phikappaphi.org/grants-awards/study-abroad": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2026-12-15",
+    "2027-03-15",
+    "2027-05-01",
+    "2028-06-30"
+   ],
+   "fails": 0,
+   "hash": "91cb8c30f0544112",
+   "money": [
+    "$1,000"
+   ],
+   "status": "ok"
+  },
+  "https://www.tbp.org/fellowships.cfm": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2025-12-15"
+   ],
+   "fails": 0,
+   "hash": "efbfa12d68f2bd01",
+   "money": [],
+   "status": "ok"
+  },
+  "https://www.tbp.org/scholarships.cfm": {
+   "checked": "2026-12-16",
+   "dates": [],
+   "fails": 0,
+   "hash": "d31540fe38f1c6e3",
+   "money": [
+    "$1,000",
+    "$2,000"
+   ],
+   "status": "ok"
+  },
+  "https://www.theaic.org/awards_student_awards.html": {
+   "checked": "2026-12-16",
+   "fails": 0,
+   "status": "error"
+  },
+  "https://www.unico.org/scholarships": {
+   "checked": "2026-12-16",
+   "dates": [
+    "2027-03-15"
+   ],
+   "fails": 0,
+   "hash": "c4fdb6376417b4af",
+   "money": [
+    "$1,000",
+    "$1,250",
+    "$1,500",
+    "$10,000",
+    "$2,000",
+    "$2,500",
+    "$3,000",
+    "$5,000",
+    "$6,000"
+   ],
+   "status": "ok"
+  }
+ },
+ "updated": "2026-12-16"
+}
