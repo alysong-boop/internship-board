@@ -91,6 +91,7 @@
       <option value="nola">New Orleans first</option><option value="deadline">Deadline soonest</option><option value="new">Newest first</option><option value="score">Best match first</option><option value="company">Company A–Z</option>
     </select>
     <label class="check"><input type="checkbox" id="remote"> Remote only</label>
+    <label class="check"><input type="checkbox" id="hasdl"> Has a deadline</label>
     <label class="check"><input type="checkbox" id="week"> New in last 7 days</label>
     <label class="check"><input type="checkbox" id="nola"> New Orleans area only</label>
   </div>
@@ -129,7 +130,7 @@ function render() {
   const q = $("q").value.trim().toLowerCase();
   const f = { industry: $("industry").value, company: $("company").value, elig: $("elig").value,
               state: $("state").value, mine: $("mine").value, remote: $("remote").checked, week: $("week").checked,
-              nola: $("nola").checked };
+              nola: $("nola").checked, hasdl: $("hasdl").checked };
   let rows = DATA.postings.filter(p => {
     if (f.industry && p.industry !== f.industry) return false;
     if (f.company && p.company !== f.company) return false;
@@ -138,6 +139,7 @@ function render() {
     if (f.remote && !p.remote) return false;
     if (f.week && ageDays(p.first_seen) > 7) return false;
     if (f.nola && !p.priority) return false;
+    if (f.hasdl && !p.deadline) return false;
     const mine = STATUS[p.id] || "none";
     if (f.mine && mine !== f.mine) return false;
     if (q) {
@@ -173,7 +175,7 @@ function card(p) {
         <span class="pill ${eligClass}">${esc(p.eligibility_flag)}</span>
         <span class="pill plain">${esc(p.term)}</span>
         ${p.remote ? '<span class="pill plain">remote</span>' : ""}
-        ${p.deadline && p.status === "open" ? `<span class="pill ${daysUntil(p.deadline) <= 14 ? "warn" : "plain"}">apply by ${esc(p.deadline)}${daysUntil(p.deadline) <= 14 ? " · " + (daysUntil(p.deadline) === 0 ? "today" : daysUntil(p.deadline) + "d left") : ""}</span>` : ""}
+        ${p.deadline && p.status === "open" ? `<span class="pill ${daysUntil(p.deadline) <= 14 ? "warn" : "plain"}">apply by ${esc(niceDate(p.deadline))}${daysUntil(p.deadline) <= 14 ? " · " + (daysUntil(p.deadline) === 0 ? "today" : daysUntil(p.deadline) + "d left") : ""}</span>` : ""}
         ${p.status === "closed" ? '<span class="pill plain">closed</span>' : ""}
       </div>
     </div>
@@ -181,7 +183,7 @@ function card(p) {
       <select data-id="${esc(p.id)}" aria-label="My status for this posting">
         ${opt("", "No status")}${opt("interested", "Interested")}${opt("applied", "Applied")}${opt("notfit", "Not a fit")}
       </select>
-      <div class="meta">${p.status === "closed" ? "Last seen " + esc(p.last_seen) : "First seen " + esc(p.first_seen)}${p.posted ? "<br>Posted " + esc(p.posted) : ""}</div>
+      <div class="meta">${p.status === "closed" ? "Last seen " + esc(p.last_seen) : "First seen " + esc(p.first_seen)}${p.posted ? "<br>Posted " + esc(p.posted) : ""}${p.status === "open" ? (p.deadline ? "<br><b>Deadline " + esc(niceDate(p.deadline)) + "</b>" : '<br><span title="The company did not publish a closing date. Internships often fill on a rolling basis, so earlier is better.">No deadline posted</span>') : ""}</div>
     </div>
   </div>`;
 }
@@ -193,13 +195,14 @@ $("list").addEventListener("change", e => {
   saveStatus(STATUS);
   render();
 });
-for (const id of ["q", "industry", "company", "elig", "state", "mine", "sort", "remote", "week", "nola"]) {
+for (const id of ["q", "industry", "company", "elig", "state", "mine", "sort", "remote", "week", "nola", "hasdl"]) {
   $(id).addEventListener(id === "q" ? "input" : "change", render);
 }
 
 // Local calendar date as YYYY-MM-DD, so a deadline disappears the morning after it passes
 // even if the daily refresh hasn't run.
 const TODAY = (() => { const t = new Date(); return new Date(t - t.getTimezoneOffset() * 60000).toISOString().slice(0, 10); })();
+const niceDate = iso => new Date(iso + "T00:00:00").toLocaleDateString([], { month: "short", day: "numeric", year: "numeric" });
 const daysUntil = iso => Math.round((new Date(iso + "T00:00:00") - new Date(TODAY + "T00:00:00")) / 86400000);
 
 fetch("data.json", { cache: "no-store" }).then(r => r.json()).then(d => {

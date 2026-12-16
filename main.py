@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 import yaml
 
 import build_site
+from deadlines import parse_deadline
 import merge
 import notify
 from fetchers import FETCHERS, simplify
@@ -111,6 +112,8 @@ def main():
             if res["keep"] and p["company"] in local_only and not res["priority"]:
                 res = {"keep": False, "reason": "outside Louisiana area (company tracked for its local sites only)"}
             if res["keep"]:
+                # Workday's own end date wins; otherwise look for one written in the description.
+                p["deadline"] = p.get("deadline") or parse_deadline(p.get("description"), p.get("posted") or today)
                 kept.append({**p, **res})
                 n_kept += 1
             else:

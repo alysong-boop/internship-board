@@ -186,5 +186,24 @@ class Merge(unittest.TestCase):
                          "https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/job/Mason/RD-Intern_R1")
 
 
+class Deadlines(unittest.TestCase):
+    def test_reads_deadline_phrases(self):
+        from deadlines import parse_deadline as P
+        ref = "2026-11-20"
+        self.assertEqual(P("Applications close on January 15, 2027.", ref), "2027-01-15")
+        self.assertEqual(P("Application Deadline: Jan. 31", ref), "2027-01-31")  # no year: next Jan 31
+        self.assertEqual(P("Please submit your application by 2/1/2027.", ref), "2027-02-01")
+        self.assertEqual(P("We are accepting applications until February 28th.", ref), "2027-02-28")
+        self.assertEqual(P("Applications will be accepted through 3/15/27.", ref), "2027-03-15")
+
+    def test_ignores_dates_that_are_not_deadlines(self):
+        from deadlines import parse_deadline as P
+        ref = "2026-11-20"
+        self.assertIsNone(P("Must meet deadlines. Internship runs May 26 - August 14, 2027.", ref))
+        self.assertIsNone(P("Graduating by May 2029. Start date June 1, 2027.", ref))
+        self.assertIsNone(P("Applications may close early due to volume.", ref))
+        self.assertIsNone(P("Application deadline: January 15, 2024.", ref))  # stale boilerplate
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -38,11 +38,12 @@ def compose(summary, board_url, sch=None):
         text.append(f"\n{label.upper()} ({len(group)})")
         parts.append(f"<h3 style='margin:18px 0 6px'>{html.escape(label)} ({len(group)})</h3><ul style='padding-left:18px'>")
         for p in group:
-            text.append(f"- {p['company']}: {p['title']} | {p['location']} | {p['eligibility_flag']}\n  {p['url']}")
+            due = f"apply by {p['deadline']}" if p.get("deadline") else "no deadline posted"
+            text.append(f"- {p['company']}: {p['title']} | {p['location']} | {p['eligibility_flag']} | {due}\n  {p['url']}")
             parts.append(
-                "<li style='margin-bottom:6px'><b>%s</b>: <a href='%s'>%s</a><br><span style='color:#555'>%s · %s</span></li>"
+                "<li style='margin-bottom:6px'><b>%s</b>: <a href='%s'>%s</a><br><span style='color:#555'>%s · %s · %s</span></li>"
                 % tuple(html.escape(str(x), quote=True) for x in
-                        (p["company"], p["url"], p["title"], p["location"], p["eligibility_flag"])))
+                        (p["company"], p["url"], p["title"], p["location"], p["eligibility_flag"], due)))
         parts.append("</ul>")
     text.append(f"\nBoard: {board_url}")
     parts.append(f"<p><a href='{html.escape(board_url, quote=True)}'>Open the board</a></p>")

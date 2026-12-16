@@ -23,7 +23,8 @@
    ],
    "score": 4,
    "last_seen": "2026-12-15",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-16"
   },
   {
    "id": "AbbVie::3743990017340236",
@@ -50,7 +51,8 @@
    ],
    "score": 7,
    "last_seen": "2026-12-15",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-16"
   },
   {
    "id": "AbbVie::3743990017350567",
@@ -75,7 +77,8 @@
    ],
    "score": 4,
    "last_seen": "2026-12-15",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-16"
   },
   {
    "id": "AbbVie::3743990017314926",
@@ -100,7 +103,8 @@
    ],
    "score": 2,
    "last_seen": "2026-12-15",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-16"
   },
   {
    "id": "AbbVie::3743990017318196",
@@ -124,7 +128,8 @@
    ],
    "score": 1,
    "last_seen": "2026-12-15",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-16"
   },
   {
    "id": "AbbVie::3743990017292445",
@@ -148,7 +153,8 @@
    ],
    "score": 1,
    "last_seen": "2026-12-15",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-16"
   },
   {
    "id": "AbbVie::3743990017283554",
@@ -172,7 +178,8 @@
    ],
    "score": 1,
    "last_seen": "2026-12-15",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-16"
   },
   {
    "id": "AbbVie::3743990017174976",
@@ -300,7 +307,8 @@
    ],
    "score": 8,
    "last_seen": "2026-11-28",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-16"
   },
   {
    "id": "Takeda::R0193726",
@@ -544,7 +552,9 @@
    ],
    "score": 5,
    "last_seen": "2026-11-28",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-16",
+   "deadline": "2027-01-31"
   },
   {
    "id": "IFF::R23238",
