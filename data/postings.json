@@ -752,7 +752,8 @@
    ],
    "score": 7,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-17"
   },
   {
    "id": "Amgen::R-259397",
@@ -845,7 +846,8 @@
    ],
    "score": 6,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-17"
   },
   {
    "id": "Amgen::R-260620",
@@ -868,7 +870,8 @@
    ],
    "score": 6,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-17"
   },
   {
    "id": "Amgen::R-260585",
@@ -891,7 +894,8 @@
    ],
    "score": 6,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-17"
   },
   {
    "id": "Amgen::R-254515",
@@ -916,7 +920,8 @@
    ],
    "score": 5,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-17"
   },
   {
    "id": "Amgen::R-259574",
@@ -940,7 +945,8 @@
    ],
    "score": 5,
    "last_seen": "2026-11-15",
-   "status": "open"
+   "status": "open",
+   "deadline_checked": "2026-12-17"
   },
   {
    "id": "Amgen::R-258090",
