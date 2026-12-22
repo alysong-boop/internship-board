@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-21T14:47-05:00",
+ "updated": "2026-12-22T12:30-05:00",
  "postings": [
+  {
+   "id": "Entergy::b894bcf8-a7d1-498c-8afe-d3e2a576a6df",
+   "job_id": "b894bcf8-a7d1-498c-8afe-d3e2a576a6df",
+   "first_seen": "2026-12-22",
+   "company": "Entergy",
+   "title": "Student Intern - Data Scientist/Engineering",
+   "industry": "adjacent",
+   "location": "New Orleans, LA",
+   "remote": false,
+   "url": "https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors",
+   "posted": "2026-12-21",
+   "term": "Summer 2027",
+   "eligibility_flag": "unclear",
+   "priority": "priority",
+   "source": "simplify",
+   "feed": "SimplifyJobs list",
+   "matched": [
+    "scientist"
+   ],
+   "score": 19,
+   "deadline": null,
+   "last_seen": "2026-12-22",
+   "status": "open"
+  },
   {
    "id": "AbbVie::3743990017461776",
    "job_id": "3743990017461776",
@@ -22,7 +46,7 @@
     "analytical"
    ],
    "score": 4,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "status": "open",
    "deadline_checked": "2026-12-16"
   },
@@ -50,7 +74,7 @@
     "chemical engineering"
    ],
    "score": 7,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "status": "open",
    "deadline_checked": "2026-12-16"
   },
@@ -76,7 +100,7 @@
     "downstream"
    ],
    "score": 4,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "status": "open",
    "deadline_checked": "2026-12-16"
   },
@@ -102,7 +126,7 @@
     "product development"
    ],
    "score": 2,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "status": "open",
    "deadline_checked": "2026-12-16"
   },
@@ -127,7 +151,7 @@
     "research"
    ],
    "score": 1,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "status": "open",
    "deadline_checked": "2026-12-16"
   },
@@ -152,7 +176,7 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "status": "open",
    "deadline_checked": "2026-12-16"
   },
@@ -177,7 +201,7 @@
     "product development"
    ],
    "score": 1,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "status": "open",
    "deadline_checked": "2026-12-16"
   },
@@ -3562,7 +3586,7 @@
     "chemical engineering"
    ],
    "score": 6,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "status": "open",
    "priority": ""
   },
@@ -3683,7 +3707,7 @@
     "CMC"
    ],
    "score": 4,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "status": "open",
    "priority": ""
   },
@@ -3805,7 +3829,7 @@
     "bioprocess"
    ],
    "score": 3,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "status": "open",
    "priority": ""
   },
@@ -3921,7 +3945,7 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "status": "open",
    "priority": ""
   },
