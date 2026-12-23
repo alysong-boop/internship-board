@@ -87,6 +87,19 @@ class Locations(unittest.TestCase):
         self.assertFalse(is_us("Cambridge", "United Kingdom"))
 
 
+class FoodQuality(unittest.TestCase):
+    def test_quality_titles_kept_only_at_food_companies(self):
+        base = {"location": "Chicago, IL", "description": "Support the plant team this summer."}
+        for title in ["Quality Intern", "Food Safety Intern", "FSQA Intern", "QA Co-op"]:
+            self.assertTrue(evaluate({**base, "title": title, "industry": "food"}, CFG)["keep"], title)
+            self.assertFalse(evaluate({**base, "title": title, "industry": "pharma"}, CFG)["keep"], title)
+
+    def test_exclusions_and_term_still_apply(self):
+        base = {"location": "Chicago, IL", "description": "", "industry": "food"}
+        for title in ["Software Quality Intern", "Quality Intern Fall 2027", "Quality Engineer"]:
+            self.assertFalse(evaluate({**base, "title": title}, CFG)["keep"], title)
+
+
 class NewOrleansPriority(unittest.TestCase):
     def test_location_tier(self):
         cases = {

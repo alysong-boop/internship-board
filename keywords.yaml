@@ -34,6 +34,15 @@ include:
   - sensory
   - nutrition science
 
+# Food companies only (industry: food in companies.yaml): any of these in the TITLE also counts.
+food_title_include:
+  - quality
+  - food safety
+  - FSQA
+  - FSQ
+  - QA
+  - QC
+
 # ── Location priority ──────────────────────────────────────────────────────────────
 # Postings in these places get a ★ badge, sort to the top of the board and lead the daily
 # email. They are also kept with a looser keyword test: a word from priority_extra_include in

@@ -39,7 +39,8 @@ How a posting is kept:
 
 - its **title** says intern / internship / co-op;
 - it is in the US (or remote);
-- an R&D keyword is in the title, or at least `description_min_hits` different ones are in the description;
+- an R&D keyword is in the title, or at least `description_min_hits` different ones are in the description
+  (at food companies, a `food_title_include` word such as "quality" or "food safety" in the title also counts);
 - no excluded word is in the title, and it is not PhD-only;
 - it does not clearly target a different term than `profile.target_term`.
 

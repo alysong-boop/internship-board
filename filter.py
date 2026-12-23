@@ -148,6 +148,8 @@ def evaluate(p, cfg):
     loc = p.get("location", "")
     tier = location_tier(loc, cfg)
     title_hits, desc_hits = hits(title, cfg["include"]), hits(desc, cfg["include"])
+    if p.get("industry") == "food":  # food quality / food safety roles count even without an R&D keyword
+        title_hits += hits(title, cfg.get("food_title_include"))
     if not title_hits and len(desc_hits) < int(cfg.get("description_min_hits", 1)):
         # New Orleans-area postings get a looser test: a technical word in the title, or any one
         # R&D keyword in the description, is enough.
