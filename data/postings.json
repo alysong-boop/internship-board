@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:13-05:00",
+ "updated": "2026-12-24T12:13-05:00",
  "postings": [
   {
    "id": "Entergy::b894bcf8-a7d1-498c-8afe-d3e2a576a6df",
@@ -22,7 +22,7 @@
    ],
    "score": 19,
    "deadline": null,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open"
   },
   {
@@ -46,9 +46,10 @@
     "analytical"
    ],
    "score": 4,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
-   "deadline_checked": "2026-12-16"
+   "deadline_checked": "2026-12-16",
+   "deadline": null
   },
   {
    "id": "AbbVie::3743990017340236",
@@ -74,9 +75,10 @@
     "chemical engineering"
    ],
    "score": 7,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
-   "deadline_checked": "2026-12-16"
+   "deadline_checked": "2026-12-16",
+   "deadline": null
   },
   {
    "id": "AbbVie::3743990017350567",
@@ -100,9 +102,10 @@
     "downstream"
    ],
    "score": 4,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
-   "deadline_checked": "2026-12-16"
+   "deadline_checked": "2026-12-16",
+   "deadline": null
   },
   {
    "id": "AbbVie::3743990017314926",
@@ -126,9 +129,10 @@
     "product development"
    ],
    "score": 2,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
-   "deadline_checked": "2026-12-16"
+   "deadline_checked": "2026-12-16",
+   "deadline": null
   },
   {
    "id": "AbbVie::3743990017318196",
@@ -151,9 +155,10 @@
     "research"
    ],
    "score": 1,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
-   "deadline_checked": "2026-12-16"
+   "deadline_checked": "2026-12-16",
+   "deadline": null
   },
   {
    "id": "AbbVie::3743990017292445",
@@ -176,9 +181,10 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
-   "deadline_checked": "2026-12-16"
+   "deadline_checked": "2026-12-16",
+   "deadline": null
   },
   {
    "id": "AbbVie::3743990017283554",
@@ -201,9 +207,10 @@
     "product development"
    ],
    "score": 1,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
-   "deadline_checked": "2026-12-16"
+   "deadline_checked": "2026-12-16",
+   "deadline": null
   },
   {
    "id": "AbbVie::3743990017174976",
@@ -3586,9 +3593,10 @@
     "chemical engineering"
    ],
    "score": 6,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
-   "priority": ""
+   "priority": "",
+   "deadline": null
   },
   {
    "id": "AstraZeneca::R-264093",
@@ -3707,9 +3715,10 @@
     "CMC"
    ],
    "score": 4,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
-   "priority": ""
+   "priority": "",
+   "deadline": null
   },
   {
    "id": "AstraZeneca::R-263845",
@@ -3829,9 +3838,10 @@
     "bioprocess"
    ],
    "score": 3,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
-   "priority": ""
+   "priority": "",
+   "deadline": null
   },
   {
    "id": "Mars::R166740",
@@ -3945,9 +3955,10 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "status": "open",
-   "priority": ""
+   "priority": "",
+   "deadline": null
   },
   {
    "id": "Biogen::REQ24427",
