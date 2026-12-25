@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:13-05:00",
+ "updated": "2026-12-25T12:12-05:00",
  "postings": [
   {
    "id": "Entergy::b894bcf8-a7d1-498c-8afe-d3e2a576a6df",
@@ -22,7 +22,7 @@
    ],
    "score": 19,
    "deadline": null,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "open"
   },
   {
@@ -46,7 +46,7 @@
     "analytical"
    ],
    "score": 4,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "open",
    "deadline_checked": "2026-12-16",
    "deadline": null
@@ -75,7 +75,7 @@
     "chemical engineering"
    ],
    "score": 7,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "open",
    "deadline_checked": "2026-12-16",
    "deadline": null
@@ -102,7 +102,7 @@
     "downstream"
    ],
    "score": 4,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "open",
    "deadline_checked": "2026-12-16",
    "deadline": null
@@ -129,7 +129,7 @@
     "product development"
    ],
    "score": 2,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "open",
    "deadline_checked": "2026-12-16",
    "deadline": null
@@ -155,7 +155,7 @@
     "research"
    ],
    "score": 1,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "open",
    "deadline_checked": "2026-12-16",
    "deadline": null
@@ -181,7 +181,7 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "open",
    "deadline_checked": "2026-12-16",
    "deadline": null
@@ -207,7 +207,7 @@
     "product development"
    ],
    "score": 1,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "open",
    "deadline_checked": "2026-12-16",
    "deadline": null
@@ -3593,7 +3593,7 @@
     "chemical engineering"
    ],
    "score": 6,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "open",
    "priority": "",
    "deadline": null
@@ -3715,7 +3715,7 @@
     "CMC"
    ],
    "score": 4,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "open",
    "priority": "",
    "deadline": null
@@ -3838,7 +3838,7 @@
     "bioprocess"
    ],
    "score": 3,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "open",
    "priority": "",
    "deadline": null
@@ -3955,7 +3955,7 @@
     "analytical"
    ],
    "score": 1,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "open",
    "priority": "",
    "deadline": null
