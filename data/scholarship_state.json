@@ -55,7 +55,6 @@
   "https://losfa.laregents.edu/paying-for-college/scholarships-grants/other-scholarships/": {
    "baselined": "2026-12-16",
    "links": [
-    "https://accessscholarships.com/1k-too-cool-to-pay-for-school",
     "https://admission.tulane.edu/tuition-aid/merit-scholarships",
     "https://forms.gle/HewSooC77LHsGNXg6",
     "https://forms.gle/c5RyHrHgBvNCjEpz6",
@@ -83,7 +82,6 @@
     "https://losfa.laregents.edu/tops/the-tops-performance-award",
     "https://losfa.laregents.edu/tops/tops-tech",
     "https://louisiana.edu/directory/scholarships",
-    "https://rehabseekers.com/resources/student-scholarship",
     "https://uhcno.edu/finaid/scholarships.php",
     "https://webportalapp.com/sp/login/kidschance-lbf",
     "https://www.1fbusascholarship.com",
@@ -314,6 +312,7 @@
   },
   "https://www.4spe.org/Scholarships/": {
    "baselined": "2026-12-16",
+   "last_error": "ConnectTimeout",
    "links": [
     "https://4spe.org/files/foundation/scholarship/PPA_Applicant_Guidelines_2023.pdf",
     "https://4spe.org/files/foundation/scholarship/WPP_Applicant_Guidelines_Document_2023.pdf",
@@ -513,7 +512,7 @@
  "overlay": {},
  "pages": {
   "https://alphachisigma.org/awards-scholarships/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2007-08-05"
    ],
@@ -531,12 +530,12 @@
    "status": "ok"
   },
   "https://che.engin.umich.edu/undergraduate/student-resources/scholarships/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "status": "blocked"
   },
   "https://clscholarship.org/languages": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [],
    "fails": 0,
    "hash": "674f68bd2155ce7e",
@@ -544,22 +543,22 @@
    "status": "ok"
   },
   "https://finaid.umich.edu/types-aid/scholarships/study-abroad": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "status": "blocked"
   },
   "https://krellinst.org/csgf": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [],
    "fails": 0,
-   "hash": "9833a0edbf518be3",
+   "hash": "de5ab4b934060d6a",
    "money": [
     "$45,000"
    ],
    "status": "ok"
   },
   "https://losfa.laregents.edu/paying-for-college/scholarships-grants/rockefeller/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2026-08-31"
    ],
@@ -573,7 +572,7 @@
    "status": "ok"
   },
   "https://losfa.laregents.edu/tops/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [],
    "fails": 0,
    "hash": "5cf9c34a805d5844",
@@ -581,7 +580,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/astronaut-scholarship.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2027-01-10"
    ],
@@ -593,7 +592,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/beckman-scholars-program.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [],
    "fails": 0,
    "hash": "3484c02d5f69cd69",
@@ -605,7 +604,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/goldwater-scholarship.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2027-01-10"
    ],
@@ -617,7 +616,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/stem-rca.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2027-01-10"
    ],
@@ -630,7 +629,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/udall-scholarship.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2027-02-14"
    ],
@@ -642,7 +641,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/onsf/scholarships/current-undergraduate-tuition-research/voyager-scholarship.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2026-03-17"
    ],
@@ -654,7 +653,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/churchill-scholarship.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2026-09-20"
    ],
@@ -664,7 +663,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/gates-cambridge-scholarship.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [],
    "fails": 0,
    "hash": "d0575ae073e884c3",
@@ -672,7 +671,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/marshall-scholarship.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2026-08-23"
    ],
@@ -682,7 +681,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/nsf-grf.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [],
    "fails": 0,
    "hash": "7b7cd22ffc44965a",
@@ -694,7 +693,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/rhodes-scholarship.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2026-08-23"
    ],
@@ -704,7 +703,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/onsf/scholarships/future-graduate-program-career-experience/truman-scholarship.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2026-11-29"
    ],
@@ -716,7 +715,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/rll/undergraduates/scholarships/Jan-Kozma.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [],
    "fails": 0,
    "hash": "d4ae654cbfa8d4af",
@@ -727,7 +726,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/rll/undergraduates/scholarships/study-abroad-funding.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [],
    "fails": 0,
    "hash": "43a18db0da88e3c1",
@@ -738,7 +737,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/urop/prospective-students/summer-programs/engineering-summer-research-fellowship.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2026-12-07",
     "2027-02-08",
@@ -756,7 +755,7 @@
    "status": "ok"
   },
   "https://prod.lsa.umich.edu/urop/undergraduate-research-funding/summer-undergraduate-research-discovery-grant.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2026-03-30",
     "2027-02-01",
@@ -773,27 +772,27 @@
    "status": "ok"
   },
   "https://scholarships.engin.umich.edu/continuing-student-scholarships/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "status": "blocked"
   },
   "https://scholarships.engin.umich.edu/experiential-scholarships/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "status": "blocked"
   },
   "https://scholarships.engin.umich.edu/featured/class-1931e-scholarships/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "status": "blocked"
   },
   "https://scholarships.engin.umich.edu/featured/tonywang/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "status": "blocked"
   },
   "https://scholarships.goldenkey.org/scholarship/undergraduate-achievement-award/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [],
    "fails": 0,
    "hash": "7f330aede2fb11b1",
@@ -805,7 +804,7 @@
    "status": "ok"
   },
   "https://swe.org/apply-for-a-swe-scholarship/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2027-02-01",
     "2027-02-08",
@@ -819,7 +818,7 @@
    "status": "ok"
   },
   "https://us.fulbrightonline.org/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2026-10-06"
    ],
@@ -829,7 +828,7 @@
    "status": "ok"
   },
   "https://www.4spe.org/Scholarships/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2016-10-03",
     "2017-09-19",
@@ -851,25 +850,25 @@
     "$266,625",
     "$3,000"
    ],
-   "status": "ok"
+   "status": "error"
   },
   "https://www.aiche.org/community/awards/donald-f-mildred-topp-othmer-scholarship-awards": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "status": "blocked"
   },
   "https://www.aiche.org/community/awards/john-j-mcketta-undergraduate-scholarship": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "status": "blocked"
   },
   "https://www.aiche.org/community/awards/minority-affairs-communitys-minority-scholarship-awards-college-students": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "status": "blocked"
   },
   "https://www.borenawards.org/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2027-01-20",
     "2027-01-27",
@@ -885,7 +884,7 @@
    "status": "ok"
   },
   "https://www.broweryouthawards.org/programs/brower-youth-awards/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2026-10-19"
    ],
@@ -897,7 +896,7 @@
    "status": "ok"
   },
   "https://www.deltagamma.org/foundation/individual-member-support/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [],
    "fails": 0,
    "hash": "6592288105685758",
@@ -905,7 +904,7 @@
    "status": "ok"
   },
   "https://www.gilmanscholarship.org/applicants/deadlines-and-timeline/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2026-10-01",
     "2026-10-08",
@@ -925,7 +924,7 @@
    "status": "ok"
   },
   "https://www.hertzfoundation.org/hertz-fellowship/who-can-apply/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [],
    "fails": 0,
    "hash": "09309db0f0922d3a",
@@ -935,7 +934,7 @@
    "status": "ok"
   },
   "https://www.ift.org/advance-your-career/students/scholarships/": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [],
    "fails": 0,
    "hash": "7305b33c3d69fab5",
@@ -943,7 +942,7 @@
    "status": "ok"
   },
   "https://www.invent.org/collegiate": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [],
    "fails": 0,
    "hash": "7147ea844ab17fc0",
@@ -953,7 +952,7 @@
    "status": "ok"
   },
   "https://www.phikappaphi.org/grants-awards/study-abroad": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2026-12-15",
     "2027-03-15",
@@ -968,7 +967,7 @@
    "status": "ok"
   },
   "https://www.tbp.org/fellowships.cfm": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2025-12-15"
    ],
@@ -978,7 +977,7 @@
    "status": "ok"
   },
   "https://www.tbp.org/scholarships.cfm": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [],
    "fails": 0,
    "hash": "d31540fe38f1c6e3",
@@ -989,12 +988,12 @@
    "status": "ok"
   },
   "https://www.theaic.org/awards_student_awards.html": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "fails": 0,
    "status": "error"
   },
   "https://www.unico.org/scholarships": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "dates": [
     "2027-03-15"
    ],
@@ -1023,5 +1022,5 @@
   "um-stem-rca|2027-01-10|14": "2026-12-27",
   "um-stem-rca|2027-01-10|30": "2026-12-27"
  },
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }
